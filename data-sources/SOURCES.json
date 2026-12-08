@@ -1815,6 +1815,140 @@
       "attribution": "Source: Central Statistics Office, Ireland. NAMAE aggregates published annual counts from VSA50 and VSA60 (1964–2025) and VSA110 (2023–2025). Suppressed counts are omitted."
     },
     {
+      "id": "vietnam-surnames-university-applicants-2006",
+      "name": "Nguyen 2024 — Vietnamese surnames in 2006 university entrance records",
+      "url": "https://doi.org/10.3390/genealogy8010016",
+      "datasets": [
+        "VN/surname"
+      ],
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "redistributionStatus": "permitted",
+      "attribution": "Viet Khoa Nguyen (2024), Toward an Onomastic Account of Vietnamese Surnames, Genealogy 8(1), 16, Appendix B Table A2, DOI 10.3390/genealogy8010016, CC BY 4.0. NAMAE uses the national surname counts for 883,835 university entrance candidates in 2006. The sample is not a full population census or a current national prevalence ranking."
+    },
+    {
+      "id": "jersey-registrar-baby-names-2025",
+      "name": "Jersey Superintendent Registrar — 2025 baby names",
+      "url": "https://www.gov.je/SiteCollectionDocuments/Government%20and%20administration/SIR%20Annual%20Statement%202025.pdf",
+      "datasets": [
+        "JE/given_name"
+      ],
+      "licenseName": "Published statistical facts (names and ranks only)",
+      "licenseUrl": "https://www.gov.je/Pages/Terms.aspx",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Government of Jersey, Superintendent Registrar's Annual Statement for 2025, section 1.3. NAMAE reproduces only the listed names and ordinal positions for 2025; no report text or artwork is included."
+    },
+    {
+      "id": "philippines-psa-baby-names-2024",
+      "name": "Philippine Statistics Authority — Most Common Baby Names of 2024",
+      "url": "https://psa.gov.ph/sites/default/files/infographics/Infographics_2024%20Most%20Common%20Baby%20Names-signed.pdf",
+      "datasets": [
+        "PH/given_name",
+        "PH/surname"
+      ],
+      "licenseName": "Published statistical facts (names, counts and ranks only)",
+      "licenseUrl": "https://psa.gov.ph/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Philippine Statistics Authority, Most Common Baby Names of 2024. NAMAE uses the listed names, exact-match counts and positions from registered births in 2024; these are newborn registrations, not a whole-population ranking. No report text or artwork is reproduced."
+    },
+    {
+      "id": "argentina-renaper-given-2012-2024",
+      "name": "RENAPER — national annual top given names among Argentina-born children",
+      "url": "https://datos.gob.ar/dataset/renaper-nombres-propios-argentina",
+      "datasets": [
+        "AR/given_name"
+      ],
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Dirección Nacional de Población del RENAPER, Nombres propios en Argentina. NAMAE uses only provincia_id 99 / Total país rows of the official 2012–2024 birth-name CSV. The 2024 top 20 per sex retain published counts and positions; historical top-20-only names fill estimated application positions. Each given-name component is counted separately."
+    },
+    {
+      "id": "argentina-renaper-surnames-2021",
+      "name": "RENAPER — surname counts by Argentine province, December 2021",
+      "url": "https://datos.gob.ar/dataset/renaper-distribucion-apellidos-argentina",
+      "datasets": [
+        "AR/surname"
+      ],
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Dirección Nacional de Población del RENAPER, Distribución de apellidos en Argentina, December 2021. NAMAE sums the published provincial resident counts by surname and retains names with at least 500 listed residents across at least three provinces. Province-level small counts are suppressed, so national totals and application positions are estimates; residence does not establish citizenship."
+    },
+    {
+      "id": "mexico-city-civil-registry-given-2000-2022",
+      "name": "Mexico City Civil Registry — registered given-name components",
+      "url": "https://datos.cdmx.gob.mx/dataset/nombres-registrados-en-actas-del-registro-civil",
+      "datasets": [
+        "MX/given_name"
+      ],
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Dirección General del Registro Civil de la Ciudad de México, Nombres registrados en actas del Registro Civil, CSV resource 7f31d33b-45b2-46c4-8801-22aa0261a6dd, archived 2024-09-27 at https://web.archive.org/web/20240927195046id_/https://datos.cdmx.gob.mx/dataset/9b7274b1-921a-430c-8c24-bb179928807a/resource/7f31d33b-45b2-46c4-8801-22aa0261a6dd/download/nombres_anio_sexo_2000_2023.csv. NAMAE sums published annual sex-specific given-name component counts for 2000–2022, excludes partial 2023 and unknown sex, and keeps names with at least 200 occurrences over at least five years. Scope is Mexico City registrations, not national Mexican population or unique babies; all application positions are estimates."
+    },
+    {
+      "id": "indonesia-dukcapil-baby-names-2024",
+      "name": "Indonesian Directorate General of Population and Civil Registration — common 2024 registered baby names",
+      "url": "https://dinpendukcapil.purbalinggakab.go.id/blog/tren-nama-bayi-di-indonesia-2024-panjang-unik-dan-dipengaruhi-oleh-internet",
+      "datasets": [
+        "ID/given_name"
+      ],
+      "licenseName": "Published statistical facts (names, counts and ordinal positions only)",
+      "licenseUrl": "https://dinpendukcapil.purbalinggakab.go.id/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Purbalingga Population and Civil Registration Office, reporting national Ditjen Dukcapil 2024 baby-name figures. NAMAE uses the listed full registered names and counts, excluding the abbreviated 'M. Raffasya Elvano' because its spelling is incomplete. The retained male list therefore skips source position 7. These are 2024 baby registrations, not an all-age population ranking."
+    },
+    {
+      "id": "bangladesh-go-kim-names-2020-2023",
+      "name": "Go and Kim — Bangladeshi first-name research table, 2020–2023",
+      "url": "https://ans-names.pitt.edu/ans/article/download/2738/2527",
+      "datasets": [
+        "BD/given_name"
+      ],
+      "licenseName": "Published statistical facts (name spellings and ordinal positions only)",
+      "licenseUrl": "https://ans-names.pitt.edu/ans/article/download/2738/2527",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Go and Kim, Names (2026), with supplemental top-name table at https://github.com/phonomastics/Names-Feminization . NAMAE retains 20 male and only the first 8 female 2020–2023 rows because later female English/Bengali columns appear misaligned. The paper describes government records, but NAMAE could not independently verify the underlying government data or exact collection method. The positions are estimates, not a national population ranking; no counts are inferred."
+    },
+    {
+      "id": "vietnam-hoten-sg01-first-names",
+      "name": "Họ Tên Người Việt — SG01 first-name frequency sample",
+      "url": "https://hoten.org/",
+      "datasets": [
+        "VN/given_name"
+      ],
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Họ Tên Người Việt by Nguyễn Đức Anh, SG01 sample of 124,823 male and 116,189 female first names, primarily Ho Chi Minh City and nearby areas. Male ranking: https://hoten.org/100-ten-nam-pho-bien-vietnam/ . Female ranking: https://hoten.org/100-ten-nu-gioi-pho-bien/ . NAMAE transcribes 100 ranked names per sex and marks application positions as estimates because the sample is regional, dated and not a national population census. CC BY 4.0."
+    },
+    {
+      "id": "pakistan-rahman-punjab-names-1990s",
+      "name": "Tariq Rahman — Punjab first-name sample, late 1990s",
+      "url": "https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/75",
+      "datasets": [
+        "PK/given_name"
+      ],
+      "licenseName": "Published statistical facts (names and counts only)",
+      "licenseUrl": "https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/75",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Tariq Rahman, Personal Names and the Islamic Identity in Pakistan, Islamic Studies 52 (2013), annexure G6. The 65,331 male and 65,532 female first-name samples come from Punjab in the late 1990s. NAMAE transcribes the ten most frequent names and counts for each sex. Application positions are estimates because the sample is regional, dated and not representative of the entire population of Pakistan."
+    },
+    {
+      "id": "south-africa-statssa-registered-births-2024",
+      "name": "Statistics South Africa — 2024 registered baby first names and surnames",
+      "url": "https://www.statssa.gov.za/publications/P0305/P03052024.pdf",
+      "datasets": [
+        "ZA/given_name",
+        "ZA/surname"
+      ],
+      "licenseName": "Published statistical facts (names, counts and ordinal positions only)",
+      "licenseUrl": "https://www.statssa.gov.za/",
+      "redistributionStatus": "permitted",
+      "attribution": "Source: Statistics South Africa, Recorded live births 2024, P0305, Table 12. NAMAE transcribes only the top ten first forenames by sex and top ten surnames with published counts. Second forenames are excluded. These are 2024 registered births, not an all-age population ranking."
+    },
+    {
       "id": "thai-names-corpus",
       "name": "Thai Names Corpus — Korkeat Wannapat and contributors",
       "url": "https://github.com/korkeatw/thai-names-corpus",

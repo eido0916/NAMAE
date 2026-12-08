@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-08",
+  "source": "https://www.wikidata.org/wiki/Special:EntityData/",
+  "familyNameType": "Q101352",
+  "notes": "These P735 given-name observations point to items explicitly typed as family names. Preserve a spelling if an independent published given-name table attests it.",
+  "records": [
+    { "name": "三浦", "entity": "Q16877243", "person": "Q11356399", "instanceOf": ["Q19914123", "Q101352"] },
+    { "name": "岩永", "entity": "Q26216224", "person": "Q6374875", "instanceOf": ["Q101352"] },
+    { "name": "服部", "entity": "Q24090479", "person": "Q840752", "instanceOf": ["Q101352", "Q19914123", "Q829026"] },
+    { "name": "鈴木", "entity": "Q1533615", "person": "Q128809953", "instanceOf": ["Q101352", "Q19914123"] },
+    { "name": "森田", "entity": "Q24090416", "person": "Q435680", "instanceOf": ["Q101352", "Q19914123"] },
+    { "name": "武内", "entity": "Q26215383", "person": "Q108777005", "instanceOf": ["Q19914123", "Q101352"] }
+  ]
+}

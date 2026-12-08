@@ -7,8 +7,9 @@ import { writeDataFile } from './write-data-file.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const country = process.argv[2];
-if (!/^[A-Z]{2}$/.test(country ?? '') || process.argv.length !== 3)
-  throw Error('Usage: npm run data:refresh:app-country -- NZ');
+const refreshObserved = process.argv[3] === '--refresh-observed';
+if (!/^[A-Z]{2}$/.test(country ?? '') || process.argv.length !== (refreshObserved ? 4 : 3))
+  throw Error('Usage: npm run data:refresh:app-country -- NZ [--refresh-observed]');
 
 const outputRoot = join(root, 'public/data');
 const manifestPath = join(outputRoot, 'manifest.json');
@@ -21,8 +22,12 @@ if (!selected.length || manifest.appRankings.filter(entry => entry.country === c
 
 // Recreate only this country's ignored observed shards from the committed raw snapshots.
 const regenerated = exportObservedRankings(root, outputRoot, { entries: selected, writeCoverage: false });
-if (JSON.stringify(selected) !== JSON.stringify(regenerated))
+if (!refreshObserved && JSON.stringify(selected) !== JSON.stringify(regenerated))
   throw Error(`Observed rankings changed for ${country}; run npm run data:build`);
+if (refreshObserved) {
+  const replacements = new Map(regenerated.map(entry => [entry.country + '/' + entry.type, entry]));
+  manifest.observedRankings = manifest.observedRankings.map(entry => replacements.get(entry.country + '/' + entry.type) ?? entry);
+}
 
 const { entries, report } = await exportApplicationRankings(root, outputRoot, manifest, undefined,
   { country, skipReport: true, returnReport: true });

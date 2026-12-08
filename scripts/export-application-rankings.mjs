@@ -9,6 +9,8 @@ import { referenceLookupBucket, referenceLookupKey } from '../src/lib/reference-
 import { normalizePinyin } from '../src/lib/chinese-surnames.mjs';
 import { loadCoverageTargets } from './application-coverage-targets.mjs';
 import { manifestSourcesFromLedger, publicManifestVersion } from './public-manifest-version.mjs';
+import { unsupportedJapaneseGivenSpellings } from './japanese-surname-evidence.mjs';
+import { confirmedWikidataFamilyNameMislinks } from './wikidata-family-name-mislinks.mjs';
 
 const hash = value => createHash('sha256').update(value).digest('hex');
 export function exportAppLookup(outputRoot, entry, records, lookupVersion) {
@@ -45,6 +47,8 @@ export async function exportApplicationRankings(root, outputRoot, manifest, rele
     const parts = (entry.path ? [entry] : entry.chunks).map(file => JSON.parse(readFileSync(join(release?.inputRoot ?? outputRoot, file.path.replace('/data/', '')), 'utf8')));
     return { meta: parts[0].meta, records: parts.flatMap(part => part.records) };
   };
+  const japaneseSurnameOnly = unsupportedJapaneseGivenSpellings(root);
+  const confirmedMislinks = confirmedWikidataFamilyNameMislinks(root);
   const entries = [];
   const coverage = [];
   const excluded = new Map();
@@ -53,9 +57,14 @@ export async function exportApplicationRankings(root, outputRoot, manifest, rele
     const rejected = [];
     const published = load(primary);
     const extra = supplements(source.country, source.type);
+    const blockedGiven = source.type === 'given_name'
+      ? new Set([...(source.country === 'JP' ? japaneseSurnameOnly : []),
+        ...(source.country === 'JP' ? [] : confirmedMislinks.get(source.country)?.keys() ?? [])])
+      : new Set();
     const dataset = buildApplicationRanking(
       published && (!release || release.permits(published.meta.sourceUrl)) ? published : undefined,
-      load(source), release ? extra.filter(item => release.permits(item.meta.sourceUrl)) : extra, rejected);
+      load(source), release ? extra.filter(item => release.permits(item.meta.sourceUrl)) : extra, rejected,
+      blockedGiven);
     for (const row of rejected) {
       const key = JSON.stringify([source.country, source.type, row.gender, row.source, row.reason,
         row.reason === 'placeholder' ? row.name : undefined]);

@@ -1,9 +1,9 @@
 {
   "policy": "Distinct native spellings with positive source frequency counts. Given names count separately for each gender. No dictionary positions or public-person observations are promoted to population ranks. National sources retain priority.",
-  "countriesExpanded": 29,
-  "categoriesExpanded": 54,
-  "addedGivenNames": 3982,
-  "addedSurnames": 6889,
+  "countriesExpanded": 30,
+  "categoriesExpanded": 56,
+  "addedGivenNames": 3988,
+  "addedSurnames": 6892,
   "rows": [
     {
       "country": "AE",
@@ -2794,12 +2794,12 @@
         "surname": 0
       },
       "after": {
-        "male": 0,
+        "male": 6,
         "female": 1,
         "surname": 0
       },
       "delta": {
-        "male": 0,
+        "male": 6,
         "female": 0,
         "surname": 0
       },
@@ -2816,12 +2816,12 @@
       "after": {
         "male": 0,
         "female": 0,
-        "surname": 0
+        "surname": 3
       },
       "delta": {
         "male": 0,
         "female": 0,
-        "surname": 0
+        "surname": 3
       },
       "source": "https://onomaverse.com/datasets/surname-frequency"
     },

@@ -1,0 +1,31 @@
+{
+  "country": "PK",
+  "period": "late 1990s",
+  "sourceUrl": "https://journals.iiu.edu.pk/index.php/islamicstudies/article/view/75",
+  "sampleMale": 65331,
+  "sampleFemale": 65532,
+  "male": [
+    { "name": "Muhammad", "count": 21209 },
+    { "name": "Ali", "count": 8713 },
+    { "name": "Ahmad", "count": 5361 },
+    { "name": "Hussain", "count": 2119 },
+    { "name": "Usman", "count": 1727 },
+    { "name": "Raza", "count": 1693 },
+    { "name": "Hassan", "count": 1545 },
+    { "name": "Bilal", "count": 1267 },
+    { "name": "Iqbal", "count": 1065 },
+    { "name": "Abbas", "count": 1038 }
+  ],
+  "female": [
+    { "name": "Iqra", "count": 2465 },
+    { "name": "Ayesha", "count": 2162 },
+    { "name": "Amina", "count": 2014 },
+    { "name": "Saba", "count": 1437 },
+    { "name": "Anam", "count": 1432 },
+    { "name": "Sidra", "count": 1208 },
+    { "name": "Rabia", "count": 1194 },
+    { "name": "Mariam", "count": 1147 },
+    { "name": "Kiran", "count": 939 },
+    { "name": "Sadia", "count": 932 }
+  ]
+}

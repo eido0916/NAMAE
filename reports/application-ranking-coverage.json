@@ -212,35 +212,38 @@
       "country": "AR",
       "type": "given_name",
       "gender": "male",
-      "names": 1885,
+      "names": 1883,
       "target": 7500,
-      "shortfall": 5615,
+      "shortfall": 5617,
       "evidence": {
-        "country_frequency": 248,
-        "public_people": 1637
+        "published": 34,
+        "country_frequency": 226,
+        "public_people": 1623
       }
     },
     {
       "country": "AR",
       "type": "given_name",
       "gender": "female",
-      "names": 1264,
+      "names": 1267,
       "target": 7500,
-      "shortfall": 6236,
+      "shortfall": 6233,
       "evidence": {
-        "country_frequency": 297,
-        "public_people": 967
+        "published": 35,
+        "country_frequency": 282,
+        "public_people": 950
       }
     },
     {
       "country": "AR",
       "type": "surname",
-      "names": 10915,
+      "names": 14522,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
-        "country_frequency": 277,
-        "public_people": 10638
+        "published": 6917,
+        "country_frequency": 68,
+        "public_people": 7537
       }
     },
     {
@@ -417,24 +420,26 @@
       "country": "BD",
       "type": "given_name",
       "gender": "male",
-      "names": 194,
+      "names": 205,
       "target": 20000,
-      "shortfall": 19806,
+      "shortfall": 19795,
       "evidence": {
-        "country_frequency": 7,
-        "public_people": 187
+        "published": 20,
+        "country_frequency": 6,
+        "public_people": 179
       }
     },
     {
       "country": "BD",
       "type": "given_name",
       "gender": "female",
-      "names": 90,
+      "names": 98,
       "target": 20000,
-      "shortfall": 19910,
+      "shortfall": 19902,
       "evidence": {
-        "public_people": 89,
-        "country_frequency": 1
+        "published": 8,
+        "country_frequency": 1,
+        "public_people": 89
       }
     },
     {
@@ -464,12 +469,12 @@
       "country": "BE",
       "type": "given_name",
       "gender": "female",
-      "names": 7738,
+      "names": 7737,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 7275,
-        "public_people": 463
+        "public_people": 462
       }
     },
     {
@@ -697,24 +702,24 @@
       "country": "BR",
       "type": "given_name",
       "gender": "male",
-      "names": 61965,
+      "names": 61959,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
         "published": 60954,
-        "public_people": 1011
+        "public_people": 1005
       }
     },
     {
       "country": "BR",
       "type": "given_name",
       "gender": "female",
-      "names": 73831,
+      "names": 73828,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
         "published": 73361,
-        "public_people": 470
+        "public_people": 467
       }
     },
     {
@@ -799,24 +804,24 @@
       "country": "CA",
       "type": "given_name",
       "gender": "male",
-      "names": 12913,
+      "names": 12912,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 8668,
-        "public_people": 4245
+        "public_people": 4244
       }
     },
     {
       "country": "CA",
       "type": "given_name",
       "gender": "female",
-      "names": 13879,
+      "names": 13878,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 11952,
-        "public_people": 1927
+        "public_people": 1926
       }
     },
     {
@@ -847,13 +852,13 @@
       "country": "CH",
       "type": "given_name",
       "gender": "female",
-      "names": 25919,
+      "names": 25918,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 25642,
         "country_frequency": 77,
-        "public_people": 200
+        "public_people": 199
       }
     },
     {
@@ -941,52 +946,52 @@
       "country": "CN",
       "type": "given_name",
       "gender": "male",
-      "names": 26781,
+      "names": 26271,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
-        "published": 16,
-        "public_people": 2427,
+        "published": 10,
+        "public_people": 1903,
         "country_association": 243,
-        "country_frequency": 24095
+        "country_frequency": 24115
       }
     },
     {
       "country": "CN",
       "type": "given_name",
       "gender": "female",
-      "names": 25877,
+      "names": 25525,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
-        "published": 13,
-        "public_people": 1337,
+        "published": 10,
+        "public_people": 961,
         "country_association": 133,
-        "country_frequency": 24394
+        "country_frequency": 24421
       }
     },
     {
       "country": "CN",
       "type": "surname",
-      "names": 1493,
+      "names": 826,
       "target": 2500,
-      "shortfall": 1007,
+      "shortfall": 1674,
       "evidence": {
         "published": 100,
-        "public_people": 1300,
-        "country_association": 93
+        "public_people": 634,
+        "country_association": 92
       }
     },
     {
       "country": "CO",
       "type": "given_name",
       "gender": "male",
-      "names": 1644,
+      "names": 1643,
       "target": 10000,
-      "shortfall": 8356,
+      "shortfall": 8357,
       "evidence": {
         "country_frequency": 841,
-        "public_people": 803
+        "public_people": 802
       }
     },
     {
@@ -1150,12 +1155,12 @@
       "country": "DE",
       "type": "given_name",
       "gender": "male",
-      "names": 10106,
+      "names": 10103,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 5232,
-        "public_people": 4874
+        "public_people": 4871
       }
     },
     {
@@ -1430,24 +1435,24 @@
       "country": "ES",
       "type": "given_name",
       "gender": "male",
-      "names": 32954,
+      "names": 32947,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 31119,
-        "public_people": 1835
+        "public_people": 1828
       }
     },
     {
       "country": "ES",
       "type": "given_name",
       "gender": "female",
-      "names": 33402,
+      "names": 33401,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 32321,
-        "public_people": 1081
+        "public_people": 1080
       }
     },
     {
@@ -1497,24 +1502,24 @@
       "country": "FI",
       "type": "given_name",
       "gender": "male",
-      "names": 11350,
+      "names": 11347,
       "target": 3000,
       "shortfall": 0,
       "evidence": {
         "published": 10987,
-        "public_people": 363
+        "public_people": 360
       }
     },
     {
       "country": "FI",
       "type": "given_name",
       "gender": "female",
-      "names": 14437,
+      "names": 14436,
       "target": 3000,
       "shortfall": 0,
       "evidence": {
         "published": 14305,
-        "public_people": 132
+        "public_people": 131
       }
     },
     {
@@ -1602,24 +1607,24 @@
       "country": "FR",
       "type": "given_name",
       "gender": "male",
-      "names": 26056,
+      "names": 26047,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 23648,
-        "public_people": 2408
+        "public_people": 2399
       }
     },
     {
       "country": "FR",
       "type": "given_name",
       "gender": "female",
-      "names": 28791,
+      "names": 28786,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 28003,
-        "public_people": 788
+        "public_people": 783
       }
     },
     {
@@ -1637,24 +1642,24 @@
       "country": "GB",
       "type": "given_name",
       "gender": "male",
-      "names": 21591,
+      "names": 21547,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 18160,
-        "public_people": 3431
+        "public_people": 3387
       }
     },
     {
       "country": "GB",
       "type": "given_name",
       "gender": "female",
-      "names": 25386,
+      "names": 25372,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 24185,
-        "public_people": 1201
+        "public_people": 1187
       }
     },
     {
@@ -1748,12 +1753,12 @@
       "country": "GH",
       "type": "given_name",
       "gender": "female",
-      "names": 512,
+      "names": 511,
       "target": 7500,
-      "shortfall": 6988,
+      "shortfall": 6989,
       "evidence": {
         "country_frequency": 118,
-        "public_people": 394
+        "public_people": 393
       }
     },
     {
@@ -2110,10 +2115,11 @@
       "country": "ID",
       "type": "given_name",
       "gender": "male",
-      "names": 2206,
+      "names": 2215,
       "target": 20000,
-      "shortfall": 17794,
+      "shortfall": 17785,
       "evidence": {
+        "published": 9,
         "country_frequency": 42,
         "public_people": 2085,
         "country_association": 79
@@ -2123,10 +2129,11 @@
       "country": "ID",
       "type": "given_name",
       "gender": "female",
-      "names": 1727,
+      "names": 1737,
       "target": 20000,
-      "shortfall": 18273,
+      "shortfall": 18263,
       "evidence": {
+        "published": 10,
         "country_frequency": 36,
         "public_people": 1655,
         "country_association": 36
@@ -2255,12 +2262,12 @@
       "country": "IN",
       "type": "given_name",
       "gender": "male",
-      "names": 26083,
+      "names": 26081,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
         "country_frequency": 23231,
-        "public_people": 2612,
+        "public_people": 2610,
         "country_association": 240
       }
     },
@@ -2398,24 +2405,24 @@
       "country": "IT",
       "type": "given_name",
       "gender": "male",
-      "names": 63190,
+      "names": 63188,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 60189,
-        "public_people": 3001
+        "public_people": 2999
       }
     },
     {
       "country": "IT",
       "type": "given_name",
       "gender": "female",
-      "names": 58904,
+      "names": 58903,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 57767,
-        "public_people": 1137
+        "public_people": 1136
       }
     },
     {
@@ -2433,21 +2440,23 @@
       "country": "JE",
       "type": "given_name",
       "gender": "male",
-      "names": 205,
+      "names": 213,
       "target": 1000,
-      "shortfall": 795,
+      "shortfall": 787,
       "evidence": {
-        "public_people": 205
+        "published": 10,
+        "public_people": 203
       }
     },
     {
       "country": "JE",
       "type": "given_name",
       "gender": "female",
-      "names": 87,
+      "names": 97,
       "target": 1000,
-      "shortfall": 913,
+      "shortfall": 903,
       "evidence": {
+        "published": 10,
         "public_people": 87
       }
     },
@@ -2535,12 +2544,12 @@
       "country": "JP",
       "type": "given_name",
       "gender": "male",
-      "names": 7372,
+      "names": 7368,
       "target": 20000,
-      "shortfall": 12628,
+      "shortfall": 12632,
       "evidence": {
         "published": 1133,
-        "public_people": 6179,
+        "public_people": 6175,
         "country_association": 60
       }
     },
@@ -2548,12 +2557,12 @@
       "country": "JP",
       "type": "given_name",
       "gender": "female",
-      "names": 2970,
+      "names": 2968,
       "target": 20000,
-      "shortfall": 17030,
+      "shortfall": 17032,
       "evidence": {
         "published": 816,
-        "public_people": 2121,
+        "public_people": 2119,
         "country_association": 33
       }
     },
@@ -2637,12 +2646,12 @@
       "country": "KR",
       "type": "given_name",
       "gender": "male",
-      "names": 36460,
+      "names": 36459,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "country_frequency": 36103,
-        "public_people": 356,
+        "public_people": 355,
         "country_association": 1
       }
     },
@@ -2650,13 +2659,13 @@
       "country": "KR",
       "type": "given_name",
       "gender": "female",
-      "names": 28916,
+      "names": 28915,
       "target": 10000,
       "shortfall": 0,
       "evidence": {
         "published": 33,
         "country_frequency": 28660,
-        "public_people": 223
+        "public_people": 222
       }
     },
     {
@@ -3345,26 +3354,28 @@
       "country": "MX",
       "type": "given_name",
       "gender": "male",
-      "names": 2064,
+      "names": 2303,
       "target": 20000,
-      "shortfall": 17936,
+      "shortfall": 17697,
       "evidence": {
-        "country_frequency": 680,
-        "public_people": 1350,
-        "country_association": 34
+        "published": 679,
+        "country_frequency": 372,
+        "public_people": 1220,
+        "country_association": 32
       }
     },
     {
       "country": "MX",
       "type": "given_name",
       "gender": "female",
-      "names": 1901,
+      "names": 2371,
       "target": 20000,
-      "shortfall": 18099,
+      "shortfall": 17629,
       "evidence": {
-        "country_frequency": 858,
-        "public_people": 1004,
-        "country_association": 39
+        "published": 1134,
+        "country_frequency": 405,
+        "public_people": 801,
+        "country_association": 31
       }
     },
     {
@@ -3383,24 +3394,24 @@
       "country": "MY",
       "type": "given_name",
       "gender": "male",
-      "names": 1725,
+      "names": 1723,
       "target": 7500,
-      "shortfall": 5775,
+      "shortfall": 5777,
       "evidence": {
         "country_frequency": 878,
-        "public_people": 847
+        "public_people": 845
       }
     },
     {
       "country": "MY",
       "type": "given_name",
       "gender": "female",
-      "names": 1219,
+      "names": 1214,
       "target": 7500,
-      "shortfall": 6281,
+      "shortfall": 6286,
       "evidence": {
         "country_frequency": 776,
-        "public_people": 443
+        "public_people": 438
       }
     },
     {
@@ -3418,24 +3429,24 @@
       "country": "NG",
       "type": "given_name",
       "gender": "male",
-      "names": 2056,
+      "names": 2053,
       "target": 20000,
-      "shortfall": 17944,
+      "shortfall": 17947,
       "evidence": {
         "country_frequency": 829,
-        "public_people": 1227
+        "public_people": 1224
       }
     },
     {
       "country": "NG",
       "type": "given_name",
       "gender": "female",
-      "names": 1274,
+      "names": 1270,
       "target": 20000,
-      "shortfall": 18726,
+      "shortfall": 18730,
       "evidence": {
         "country_frequency": 563,
-        "public_people": 711
+        "public_people": 707
       }
     },
     {
@@ -3488,24 +3499,24 @@
       "country": "NO",
       "type": "given_name",
       "gender": "male",
-      "names": 2666,
+      "names": 2663,
       "target": 3000,
-      "shortfall": 334,
+      "shortfall": 337,
       "evidence": {
         "published": 987,
-        "public_people": 1679
+        "public_people": 1676
       }
     },
     {
       "country": "NO",
       "type": "given_name",
       "gender": "female",
-      "names": 2088,
+      "names": 2085,
       "target": 3000,
-      "shortfall": 912,
+      "shortfall": 915,
       "evidence": {
         "published": 1098,
-        "public_people": 990
+        "public_people": 987
       }
     },
     {
@@ -3726,12 +3737,13 @@
       "country": "PH",
       "type": "given_name",
       "gender": "male",
-      "names": 1487,
+      "names": 1490,
       "target": 20000,
-      "shortfall": 18513,
+      "shortfall": 18510,
       "evidence": {
+        "published": 10,
         "country_frequency": 93,
-        "public_people": 1390,
+        "public_people": 1383,
         "country_association": 4
       }
     },
@@ -3739,12 +3751,13 @@
       "country": "PH",
       "type": "given_name",
       "gender": "female",
-      "names": 1117,
+      "names": 1118,
       "target": 20000,
-      "shortfall": 18883,
+      "shortfall": 18882,
       "evidence": {
-        "country_frequency": 86,
-        "public_people": 1026,
+        "published": 10,
+        "country_frequency": 84,
+        "public_people": 1019,
         "country_association": 5
       }
     },
@@ -3755,7 +3768,8 @@
       "target": 20000,
       "shortfall": 17320,
       "evidence": {
-        "country_frequency": 103,
+        "published": 5,
+        "country_frequency": 98,
         "public_people": 2561,
         "country_association": 16
       }
@@ -3764,56 +3778,61 @@
       "country": "PK",
       "type": "given_name",
       "gender": "male",
-      "names": 409,
+      "names": 656,
       "target": 20000,
-      "shortfall": 19591,
+      "shortfall": 19344,
       "evidence": {
-        "public_people": 409
+        "published": 10,
+        "country_frequency": 6,
+        "public_people": 640
       }
     },
     {
       "country": "PK",
       "type": "given_name",
       "gender": "female",
-      "names": 184,
+      "names": 359,
       "target": 20000,
-      "shortfall": 19816,
+      "shortfall": 19641,
       "evidence": {
-        "public_people": 184
+        "published": 10,
+        "country_frequency": 1,
+        "public_people": 348
       }
     },
     {
       "country": "PK",
       "type": "surname",
-      "names": 290,
+      "names": 650,
       "target": 20000,
-      "shortfall": 19710,
+      "shortfall": 19350,
       "evidence": {
-        "public_people": 290
+        "country_frequency": 3,
+        "public_people": 647
       }
     },
     {
       "country": "PL",
       "type": "given_name",
       "gender": "male",
-      "names": 47872,
+      "names": 47870,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 47234,
-        "public_people": 638
+        "public_people": 636
       }
     },
     {
       "country": "PL",
       "type": "given_name",
       "gender": "female",
-      "names": 30298,
+      "names": 30297,
       "target": 7500,
       "shortfall": 0,
       "evidence": {
         "published": 30088,
-        "public_people": 210
+        "public_people": 209
       }
     },
     {
@@ -3902,12 +3921,12 @@
       "country": "PT",
       "type": "given_name",
       "gender": "male",
-      "names": 1453,
+      "names": 1451,
       "target": 7500,
-      "shortfall": 6047,
+      "shortfall": 6049,
       "evidence": {
         "country_frequency": 186,
-        "public_people": 1267
+        "public_people": 1265
       }
     },
     {
@@ -4215,24 +4234,24 @@
       "country": "SG",
       "type": "given_name",
       "gender": "male",
-      "names": 731,
+      "names": 729,
       "target": 3000,
-      "shortfall": 2269,
+      "shortfall": 2271,
       "evidence": {
         "country_frequency": 346,
-        "public_people": 385
+        "public_people": 383
       }
     },
     {
       "country": "SG",
       "type": "given_name",
       "gender": "female",
-      "names": 577,
+      "names": 575,
       "target": 3000,
-      "shortfall": 2423,
+      "shortfall": 2425,
       "evidence": {
         "country_frequency": 281,
-        "public_people": 296
+        "public_people": 294
       }
     },
     {
@@ -4592,12 +4611,12 @@
       "country": "TR",
       "type": "given_name",
       "gender": "male",
-      "names": 3523,
+      "names": 3521,
       "target": 10000,
-      "shortfall": 6477,
+      "shortfall": 6479,
       "evidence": {
         "country_frequency": 1457,
-        "public_people": 2066
+        "public_people": 2064
       }
     },
     {
@@ -4697,24 +4716,24 @@
       "country": "US",
       "type": "given_name",
       "gender": "male",
-      "names": 51651,
+      "names": 51552,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
         "published": 46445,
-        "public_people": 5206
+        "public_people": 5107
       }
     },
     {
       "country": "US",
       "type": "given_name",
       "gender": "female",
-      "names": 75829,
+      "names": 75788,
       "target": 20000,
       "shortfall": 0,
       "evidence": {
         "published": 73717,
-        "public_people": 2112
+        "public_people": 2071
       }
     },
     {
@@ -4838,35 +4857,37 @@
       "country": "VN",
       "type": "given_name",
       "gender": "male",
-      "names": 554,
+      "names": 579,
       "target": 20000,
-      "shortfall": 19446,
+      "shortfall": 19421,
       "evidence": {
+        "published": 100,
         "country_frequency": 1,
-        "public_people": 534,
-        "country_association": 19
+        "public_people": 463,
+        "country_association": 15
       }
     },
     {
       "country": "VN",
       "type": "given_name",
       "gender": "female",
-      "names": 307,
+      "names": 338,
       "target": 20000,
-      "shortfall": 19693,
+      "shortfall": 19662,
       "evidence": {
-        "public_people": 301,
+        "published": 100,
+        "public_people": 232,
         "country_association": 6
       }
     },
     {
       "country": "VN",
       "type": "surname",
-      "names": 516,
+      "names": 537,
       "target": 20000,
-      "shortfall": 19484,
+      "shortfall": 19463,
       "evidence": {
-        "country_frequency": 1,
+        "country_frequency": 22,
         "public_people": 493,
         "country_association": 22
       }
@@ -4942,24 +4963,26 @@
       "country": "ZA",
       "type": "given_name",
       "gender": "male",
-      "names": 2551,
+      "names": 2556,
       "target": 10000,
-      "shortfall": 7449,
+      "shortfall": 7444,
       "evidence": {
-        "country_frequency": 1061,
-        "public_people": 1490
+        "published": 10,
+        "country_frequency": 1057,
+        "public_people": 1489
       }
     },
     {
       "country": "ZA",
       "type": "given_name",
       "gender": "female",
-      "names": 2187,
+      "names": 2192,
       "target": 10000,
-      "shortfall": 7813,
+      "shortfall": 7808,
       "evidence": {
-        "country_frequency": 1144,
-        "public_people": 1043
+        "published": 10,
+        "country_frequency": 1141,
+        "public_people": 1041
       }
     },
     {
@@ -4969,7 +4992,8 @@
       "target": 10000,
       "shortfall": 4465,
       "evidence": {
-        "country_frequency": 1047,
+        "published": 10,
+        "country_frequency": 1037,
         "public_people": 4488
       }
     }
@@ -5058,6 +5082,14 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 3
+    },
+    {
+      "country": "AR",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 1
     },
@@ -5117,7 +5149,7 @@
       "gender": "male",
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
-      "rows": 718
+      "rows": 720
     },
     {
       "country": "BD",
@@ -5125,7 +5157,7 @@
       "gender": "male",
       "source": "Wikidata — observed people with recorded names",
       "reason": "invalid_display_name",
-      "rows": 4
+      "rows": 5
     },
     {
       "country": "BD",
@@ -5133,7 +5165,7 @@
       "gender": "male",
       "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
-      "rows": 4
+      "rows": 5
     },
     {
       "country": "BD",
@@ -5149,6 +5181,14 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 786
+    },
+    {
+      "country": "BE",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "BE",
@@ -5210,6 +5250,22 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 386
+    },
+    {
+      "country": "BR",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 6
+    },
+    {
+      "country": "BR",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 3
     },
     {
       "country": "BR",
@@ -5353,6 +5409,14 @@
     {
       "country": "CA",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "CA",
+      "type": "given_name",
       "gender": "female",
       "source": "Statistics Canada — Table 17-10-0147-01",
       "reason": "placeholder",
@@ -5369,6 +5433,14 @@
       "rows": 2
     },
     {
+      "country": "CA",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
       "country": "CH",
       "type": "given_name",
       "gender": "male",
@@ -5382,6 +5454,14 @@
       "gender": "male",
       "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
+      "rows": 1
+    },
+    {
+      "country": "CH",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
       "rows": 1
     },
     {
@@ -5415,6 +5495,99 @@
       "source": "guaguas / Registro Civil de Chile",
       "reason": "invalid_display_name",
       "rows": 14
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — observed people with recorded names",
+      "reason": "translated_foreign_name",
+      "rows": 515
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "translated_foreign_name",
+      "rows": 294
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "translated_foreign_name",
+      "rows": 279
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — observed people with recorded names",
+      "reason": "translated_foreign_name",
+      "rows": 366
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "translated_foreign_name",
+      "rows": 248
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "translated_foreign_name",
+      "rows": 242
+    },
+    {
+      "country": "CN",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "CN",
+      "type": "surname",
+      "source": "Wikidata — observed people with recorded names",
+      "reason": "translated_foreign_name",
+      "rows": 666
+    },
+    {
+      "country": "CN",
+      "type": "surname",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "translated_foreign_name",
+      "rows": 129
+    },
+    {
+      "country": "CN",
+      "type": "surname",
+      "source": "Wikidata — citizenship",
+      "reason": "translated_foreign_name",
+      "rows": 131
+    },
+    {
+      "country": "CO",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "CY",
@@ -5454,6 +5627,14 @@
       "source": "Wikidata — observed people with recorded names",
       "reason": "invalid_display_name",
       "rows": 1
+    },
+    {
+      "country": "DE",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     },
     {
       "country": "DE",
@@ -5612,8 +5793,24 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 7
+    },
+    {
+      "country": "ES",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 3
+    },
+    {
+      "country": "ES",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "ET",
@@ -5649,10 +5846,26 @@
     {
       "country": "FI",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "FI",
+      "type": "given_name",
       "gender": "female",
       "source": "Digi- ja väestötietovirasto (DVV)",
       "reason": "invalid_display_name",
       "rows": 46
+    },
+    {
+      "country": "FI",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "FR",
@@ -5667,8 +5880,24 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 9
+    },
+    {
+      "country": "FR",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 3
+    },
+    {
+      "country": "FR",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 5
     },
     {
       "country": "FR",
@@ -5734,10 +5963,26 @@
     {
       "country": "GB",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 43
+    },
+    {
+      "country": "GB",
+      "type": "given_name",
       "gender": "female",
       "source": "Office for National Statistics",
       "reason": "invalid_display_name",
       "rows": 126
+    },
+    {
+      "country": "GB",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 14
     },
     {
       "country": "GE",
@@ -5761,6 +6006,14 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 18
+    },
+    {
+      "country": "GH",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "GR",
@@ -5964,7 +6217,23 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "IN",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship and name records",
       "reason": "invalid_display_name",
+      "rows": 2
+    },
+    {
+      "country": "IN",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
       "rows": 2
     },
     {
@@ -6057,10 +6326,26 @@
     {
       "country": "IT",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "IT",
+      "type": "given_name",
       "gender": "female",
       "source": "Istat — Conta nomi",
       "reason": "invalid_display_name",
       "rows": 2144
+    },
+    {
+      "country": "IT",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "JO",
@@ -6100,6 +6385,38 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 252
+    },
+    {
+      "country": "JP",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 4
+    },
+    {
+      "country": "JP",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 4
+    },
+    {
+      "country": "JP",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "JP",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     },
     {
       "country": "KG",
@@ -6143,11 +6460,43 @@
     {
       "country": "KR",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "KR",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "KR",
+      "type": "given_name",
       "gender": "female",
       "source": "아기이름 — 전체 이름 순위",
       "reason": "placeholder",
       "name": "미상",
       "rows": 2
+    },
+    {
+      "country": "KR",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "KR",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "KW",
@@ -6396,7 +6745,31 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "MY",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
+      "rows": 3
+    },
+    {
+      "country": "MY",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 3
+    },
+    {
+      "country": "NG",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
       "rows": 3
     },
     {
@@ -6412,6 +6785,14 @@
       "type": "given_name",
       "gender": "female",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 4
+    },
+    {
+      "country": "NG",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 1
     },
@@ -6446,6 +6827,22 @@
       "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 1
+    },
+    {
+      "country": "NO",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "NO",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     },
     {
       "country": "NZ",
@@ -6511,12 +6908,20 @@
       "rows": 2
     },
     {
-      "country": "PK",
+      "country": "PH",
       "type": "given_name",
-      "gender": "male",
-      "source": "Onomaverse Global Name Frequency",
-      "reason": "invalid_display_name",
-      "rows": 12
+      "gender": "female",
+      "source": "Wikidata — citizenship and name records",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "PH",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "PK",
@@ -6538,14 +6943,6 @@
       "country": "PK",
       "type": "given_name",
       "gender": "female",
-      "source": "Onomaverse Global Name Frequency",
-      "reason": "invalid_display_name",
-      "rows": 2
-    },
-    {
-      "country": "PK",
-      "type": "given_name",
-      "gender": "female",
       "source": "Wikidata — observed people with recorded names",
       "reason": "invalid_display_name",
       "rows": 2
@@ -6557,13 +6954,6 @@
       "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 2
-    },
-    {
-      "country": "PK",
-      "type": "surname",
-      "source": "Onomaverse Global Name Frequency",
-      "reason": "invalid_display_name",
-      "rows": 6
     },
     {
       "country": "PL",
@@ -6576,10 +6966,26 @@
     {
       "country": "PL",
       "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "PL",
+      "type": "given_name",
       "gender": "female",
       "source": "Ministerstwo Cyfryzacji — PESEL",
       "reason": "invalid_display_name",
       "rows": 4
+    },
+    {
+      "country": "PL",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "PL",
@@ -6610,6 +7016,14 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 314
+    },
+    {
+      "country": "PT",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
     },
     {
       "country": "PY",
@@ -6806,8 +7220,24 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
+    },
+    {
+      "country": "SG",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 1
+    },
+    {
+      "country": "SG",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     },
     {
       "country": "SY",
@@ -6896,6 +7326,14 @@
       "source": "Onomaverse Global Name Frequency",
       "reason": "invalid_display_name",
       "rows": 1972
+    },
+    {
+      "country": "TR",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     },
     {
       "country": "UA",
@@ -7077,6 +7515,14 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 99
+    },
+    {
+      "country": "US",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "placeholder",
       "name": "Baby",
       "rows": 1
@@ -7229,6 +7675,14 @@
       "type": "given_name",
       "gender": "female",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 41
+    },
+    {
+      "country": "US",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
       "reason": "placeholder",
       "name": "Baby",
       "rows": 1
@@ -7350,8 +7804,24 @@
       "type": "given_name",
       "gender": "male",
       "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 1
+    },
+    {
+      "country": "ZA",
+      "type": "given_name",
+      "gender": "male",
+      "source": "Wikidata — citizenship",
       "reason": "invalid_display_name",
       "rows": 1
+    },
+    {
+      "country": "ZA",
+      "type": "given_name",
+      "gender": "female",
+      "source": "Wikidata — citizenship",
+      "reason": "surname_only",
+      "rows": 2
     }
   ]
 }

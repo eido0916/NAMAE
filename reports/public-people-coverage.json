@@ -3,7 +3,7 @@
   "policy": "Distinct people in Wikidata, not population or birth statistics. Native source spellings only. Competition ranks are calculated from distinct people after grouping source-linked native labels. Counts, ties and observation dates remain explicit.",
   "countries": 144,
   "countriesWithNames": 143,
-  "totalNames": 1051093,
+  "totalNames": 1051536,
   "coverage": [
     {
       "country": "AD",
@@ -104,8 +104,8 @@
     {
       "country": "AR",
       "type": "given_name",
-      "names": 2962,
-      "male": 1805,
+      "names": 2959,
+      "male": 1802,
       "female": 1157,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ414%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -216,9 +216,9 @@
     {
       "country": "BE",
       "type": "given_name",
-      "names": 4910,
+      "names": 4909,
       "male": 2837,
-      "female": 2073,
+      "female": 2072,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ31%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -328,9 +328,9 @@
     {
       "country": "BR",
       "type": "given_name",
-      "names": 5604,
-      "male": 3419,
-      "female": 2185,
+      "names": 5595,
+      "male": 3413,
+      "female": 2182,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ155%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ155%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ155%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -376,9 +376,9 @@
     {
       "country": "CA",
       "type": "given_name",
-      "names": 11620,
-      "male": 7019,
-      "female": 4601,
+      "names": 11618,
+      "male": 7018,
+      "female": 4600,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ16%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -392,9 +392,9 @@
     {
       "country": "CH",
       "type": "given_name",
-      "names": 5390,
+      "names": 5389,
       "male": 3317,
-      "female": 2073,
+      "female": 2072,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ39%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -440,9 +440,9 @@
     {
       "country": "CN",
       "type": "given_name",
-      "names": 3770,
-      "male": 2432,
-      "female": 1338,
+      "names": 3749,
+      "male": 2421,
+      "female": 1328,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ148%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ148%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ148%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -456,8 +456,8 @@
     {
       "country": "CO",
       "type": "given_name",
-      "names": 1907,
-      "male": 1215,
+      "names": 1906,
+      "male": 1214,
       "female": 692,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ739%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -536,8 +536,8 @@
     {
       "country": "DE",
       "type": "given_name",
-      "names": 12352,
-      "male": 7357,
+      "names": 12349,
+      "male": 7354,
       "female": 4995,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ183%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ183%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ183%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -664,9 +664,9 @@
     {
       "country": "ES",
       "type": "given_name",
-      "names": 6965,
-      "male": 4084,
-      "female": 2881,
+      "names": 6957,
+      "male": 4077,
+      "female": 2880,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ29%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ29%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ29%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -696,9 +696,9 @@
     {
       "country": "FI",
       "type": "given_name",
-      "names": 3854,
-      "male": 2233,
-      "female": 1621,
+      "names": 3850,
+      "male": 2230,
+      "female": 1620,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ33%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ33%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ33%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -744,9 +744,9 @@
     {
       "country": "FR",
       "type": "given_name",
-      "names": 10331,
-      "male": 6403,
-      "female": 3928,
+      "names": 10317,
+      "male": 6394,
+      "female": 3923,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ142%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -760,9 +760,9 @@
     {
       "country": "GB",
       "type": "given_name",
-      "names": 10382,
-      "male": 6561,
-      "female": 3821,
+      "names": 10324,
+      "male": 6517,
+      "female": 3807,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ145%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -808,9 +808,9 @@
     {
       "country": "GH",
       "type": "given_name",
-      "names": 1111,
+      "names": 1110,
       "male": 661,
-      "female": 450,
+      "female": 449,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ117%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1048,8 +1048,8 @@
     {
       "country": "IN",
       "type": "given_name",
-      "names": 4703,
-      "male": 3011,
+      "names": 4701,
+      "male": 3009,
       "female": 1692,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ668%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ668%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ668%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -1112,9 +1112,9 @@
     {
       "country": "IT",
       "type": "given_name",
-      "names": 7826,
-      "male": 5078,
-      "female": 2748,
+      "names": 7823,
+      "male": 5076,
+      "female": 2747,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ38%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ38%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ38%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1176,9 +1176,9 @@
     {
       "country": "JP",
       "type": "given_name",
-      "names": 9488,
-      "male": 6938,
-      "female": 2550,
+      "names": 9482,
+      "male": 6934,
+      "female": 2548,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ17%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ17%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ17%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1224,9 +1224,9 @@
     {
       "country": "KR",
       "type": "given_name",
-      "names": 6200,
-      "male": 4407,
-      "female": 1793,
+      "names": 6198,
+      "male": 4406,
+      "female": 1792,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ884%20%7D%20UNION%20%7B%20%3Fperson%20wdt%3AP19%2F(wdt%3AP17%7Cwdt%3AP131*)%20wd%3AQ884%20%7D%20UNION%20%7B%20%3Fperson%20wdt%3AP551%2F(wdt%3AP17%7Cwdt%3AP131*)%20wd%3AQ884%20%7D%20%3Fperson%20wdt%3AP31%20wd%3AQ5%3B%20wdt%3AP735%20%3Fname.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1560,8 +1560,8 @@
     {
       "country": "MX",
       "type": "given_name",
-      "names": 3262,
-      "male": 1777,
+      "names": 3259,
+      "male": 1774,
       "female": 1485,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ96%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ96%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ96%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -1576,9 +1576,9 @@
     {
       "country": "MY",
       "type": "given_name",
-      "names": 1811,
-      "male": 1164,
-      "female": 647,
+      "names": 1804,
+      "male": 1162,
+      "female": 642,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ833%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ833%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ833%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1592,9 +1592,9 @@
     {
       "country": "NG",
       "type": "given_name",
-      "names": 2834,
-      "male": 1791,
-      "female": 1043,
+      "names": 2827,
+      "male": 1788,
+      "female": 1039,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ1033%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1624,9 +1624,9 @@
     {
       "country": "NO",
       "type": "given_name",
-      "names": 4165,
-      "male": 2403,
-      "female": 1762,
+      "names": 4159,
+      "male": 2400,
+      "female": 1759,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ20%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ20%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ20%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1736,9 +1736,9 @@
     {
       "country": "PH",
       "type": "given_name",
-      "names": 2471,
+      "names": 2470,
       "male": 1418,
-      "female": 1053,
+      "female": 1052,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ928%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ928%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ928%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1752,15 +1752,15 @@
     {
       "country": "PK",
       "type": "given_name",
-      "names": 608,
-      "male": 422,
-      "female": 186,
+      "names": 1010,
+      "male": 656,
+      "female": 354,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ843%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
       "country": "PK",
       "type": "surname",
-      "names": 290,
+      "names": 648,
       "male": 0,
       "female": 0,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ843%3B%20wdt%3AP734%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%20%7D"
@@ -1768,9 +1768,9 @@
     {
       "country": "PL",
       "type": "given_name",
-      "names": 4633,
-      "male": 2895,
-      "female": 1738,
+      "names": 4630,
+      "male": 2893,
+      "female": 1737,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ36%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ36%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ36%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -1816,8 +1816,8 @@
     {
       "country": "PT",
       "type": "given_name",
-      "names": 2207,
-      "male": 1366,
+      "names": 2205,
+      "male": 1364,
       "female": 841,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ45%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ45%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ45%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -1960,9 +1960,9 @@
     {
       "country": "SG",
       "type": "given_name",
-      "names": 876,
-      "male": 500,
-      "female": 376,
+      "names": 872,
+      "male": 498,
+      "female": 374,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ334%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -2136,8 +2136,8 @@
     {
       "country": "TR",
       "type": "given_name",
-      "names": 4424,
-      "male": 2885,
+      "names": 4422,
+      "male": 2883,
       "female": 1539,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ43%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ43%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ43%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
@@ -2184,9 +2184,9 @@
     {
       "country": "US",
       "type": "given_name",
-      "names": 24192,
-      "male": 14467,
-      "female": 9725,
+      "names": 24052,
+      "male": 14368,
+      "female": 9684,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%3Fperson%20wdt%3AP27%20wd%3AQ30%3B%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {
@@ -2296,9 +2296,9 @@
     {
       "country": "ZA",
       "type": "given_name",
-      "names": 3540,
-      "male": 2022,
-      "female": 1518,
+      "names": 3537,
+      "male": 2021,
+      "female": 1516,
       "sourceUrl": "https://query.wikidata.org/#SELECT%20DISTINCT%20%3Fperson%20%3Fname%20%3Fsex%20WHERE%20%7B%20hint%3AQuery%20hint%3Aoptimizer%20%22None%22.%20%7B%20%7B%20%3Fperson%20wdt%3AP27%20wd%3AQ258%20%7D%20UNION%20%7B%20VALUES%20%3FbirthCountry%20%7B%20wd%3AQ258%20%7D%20%3FbirthPlace%20wdt%3AP17%20%3FbirthCountry.%20%3Fperson%20wdt%3AP19%20%3FbirthPlace%20%7D%20UNION%20%7B%20VALUES%20%3FresidenceCountry%20%7B%20wd%3AQ258%20%7D%20%3FresidencePlace%20wdt%3AP17%20%3FresidenceCountry.%20%3Fperson%20wdt%3AP551%20%3FresidencePlace%20%7D%20%7D%20%3Fperson%20wdt%3AP735%20%3Fname%3B%20wdt%3AP31%20wd%3AQ5.%20%3Fperson%20wdt%3AP21%20%3Fsex.%20FILTER(%3Fsex%20IN%20(wd%3AQ6581097%2C%20wd%3AQ6581072))%20%7D"
     },
     {

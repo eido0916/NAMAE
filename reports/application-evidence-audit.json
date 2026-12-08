@@ -1,0 +1,4946 @@
+{
+  "basedOn": "reports/application-ranking-coverage.json",
+  "baselineBeforeFiltering": true,
+  "caution": "This is the pre-filter baseline. Published counts measure evidence categories, not pronunciation or cultural appropriateness. Weak evidence cannot establish a country rank.",
+  "countriesChecked": 144,
+  "countriesWithoutPublishedOrFrequencyEvidence": [
+    "TH",
+    "UA",
+    "LV",
+    "CU",
+    "GE",
+    "DO",
+    "SR",
+    "BY",
+    "BA",
+    "PY",
+    "HK",
+    "SV",
+    "CY",
+    "XK",
+    "ME",
+    "SM",
+    "FJ",
+    "PK",
+    "MC",
+    "LI",
+    "AD",
+    "ML",
+    "GQ",
+    "JE",
+    "KG",
+    "AM",
+    "GI",
+    "GG",
+    "TJ",
+    "IM",
+    "PF",
+    "MK",
+    "AW",
+    "MO",
+    "LK",
+    "NP",
+    "MN",
+    "ET",
+    "KH",
+    "MV"
+  ],
+  "countries": [
+    {
+      "country": "TH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 7144,
+          "target": 10000,
+          "shortfall": 2856,
+          "verified": 0,
+          "weak": 7144
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 5105,
+          "target": 10000,
+          "shortfall": 4895,
+          "verified": 0,
+          "weak": 5105
+        },
+        {
+          "type": "surname",
+          "records": 9869,
+          "target": 10000,
+          "shortfall": 131,
+          "verified": 0,
+          "weak": 9869
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 22118,
+      "totalRows": 22118
+    },
+    {
+      "country": "UA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 441,
+          "target": 7500,
+          "shortfall": 7059,
+          "verified": 0,
+          "weak": 441
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 283,
+          "target": 7500,
+          "shortfall": 7217,
+          "verified": 0,
+          "weak": 283
+        },
+        {
+          "type": "surname",
+          "records": 3667,
+          "target": 7500,
+          "shortfall": 3833,
+          "verified": 0,
+          "weak": 3667
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 4391,
+      "totalRows": 4391
+    },
+    {
+      "country": "LV",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 720,
+          "target": 3000,
+          "shortfall": 2280,
+          "verified": 0,
+          "weak": 720
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 548,
+          "target": 3000,
+          "shortfall": 2452,
+          "verified": 0,
+          "weak": 548
+        },
+        {
+          "type": "surname",
+          "records": 2293,
+          "target": 3000,
+          "shortfall": 707,
+          "verified": 0,
+          "weak": 2293
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 3561,
+      "totalRows": 3561
+    },
+    {
+      "country": "CU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 839,
+          "target": 7500,
+          "shortfall": 6661,
+          "verified": 0,
+          "weak": 839
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 587,
+          "target": 7500,
+          "shortfall": 6913,
+          "verified": 0,
+          "weak": 587
+        },
+        {
+          "type": "surname",
+          "records": 1607,
+          "target": 7500,
+          "shortfall": 5893,
+          "verified": 0,
+          "weak": 1607
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 3033,
+      "totalRows": 3033
+    },
+    {
+      "country": "GE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 255,
+          "target": 3000,
+          "shortfall": 2745,
+          "verified": 0,
+          "weak": 255
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 110,
+          "target": 3000,
+          "shortfall": 2890,
+          "verified": 0,
+          "weak": 110
+        },
+        {
+          "type": "surname",
+          "records": 2068,
+          "target": 3000,
+          "shortfall": 932,
+          "verified": 0,
+          "weak": 2068
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 2433,
+      "totalRows": 2433
+    },
+    {
+      "country": "DO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 695,
+          "target": 7500,
+          "shortfall": 6805,
+          "verified": 0,
+          "weak": 695
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 375,
+          "target": 7500,
+          "shortfall": 7125,
+          "verified": 0,
+          "weak": 375
+        },
+        {
+          "type": "surname",
+          "records": 840,
+          "target": 7500,
+          "shortfall": 6660,
+          "verified": 0,
+          "weak": 840
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1910,
+      "totalRows": 1910
+    },
+    {
+      "country": "SR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 613,
+          "target": 1000,
+          "shortfall": 387,
+          "verified": 0,
+          "weak": 613
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 332,
+          "target": 1000,
+          "shortfall": 668,
+          "verified": 0,
+          "weak": 332
+        },
+        {
+          "type": "surname",
+          "records": 959,
+          "target": 1000,
+          "shortfall": 41,
+          "verified": 0,
+          "weak": 959
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1904,
+      "totalRows": 1904
+    },
+    {
+      "country": "BY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 293,
+          "target": 3000,
+          "shortfall": 2707,
+          "verified": 0,
+          "weak": 293
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 188,
+          "target": 3000,
+          "shortfall": 2812,
+          "verified": 0,
+          "weak": 188
+        },
+        {
+          "type": "surname",
+          "records": 1362,
+          "target": 3000,
+          "shortfall": 1638,
+          "verified": 0,
+          "weak": 1362
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1843,
+      "totalRows": 1843
+    },
+    {
+      "country": "BA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 496,
+          "target": 3000,
+          "shortfall": 2504,
+          "verified": 0,
+          "weak": 496
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 232,
+          "target": 3000,
+          "shortfall": 2768,
+          "verified": 0,
+          "weak": 232
+        },
+        {
+          "type": "surname",
+          "records": 837,
+          "target": 3000,
+          "shortfall": 2163,
+          "verified": 0,
+          "weak": 837
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1565,
+      "totalRows": 1565
+    },
+    {
+      "country": "PY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 565,
+          "target": 3000,
+          "shortfall": 2435,
+          "verified": 0,
+          "weak": 565
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 267,
+          "target": 3000,
+          "shortfall": 2733,
+          "verified": 0,
+          "weak": 267
+        },
+        {
+          "type": "surname",
+          "records": 686,
+          "target": 3000,
+          "shortfall": 2314,
+          "verified": 0,
+          "weak": 686
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1518,
+      "totalRows": 1518
+    },
+    {
+      "country": "HK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 475,
+          "target": 3000,
+          "shortfall": 2525,
+          "verified": 0,
+          "weak": 475
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 469,
+          "target": 3000,
+          "shortfall": 2531,
+          "verified": 0,
+          "weak": 469
+        },
+        {
+          "type": "surname",
+          "records": 406,
+          "target": 3000,
+          "shortfall": 2594,
+          "verified": 0,
+          "weak": 406
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1350,
+      "totalRows": 1350
+    },
+    {
+      "country": "SV",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 443,
+          "target": 3000,
+          "shortfall": 2557,
+          "verified": 0,
+          "weak": 443
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 262,
+          "target": 3000,
+          "shortfall": 2738,
+          "verified": 0,
+          "weak": 262
+        },
+        {
+          "type": "surname",
+          "records": 592,
+          "target": 3000,
+          "shortfall": 2408,
+          "verified": 0,
+          "weak": 592
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1297,
+      "totalRows": 1297
+    },
+    {
+      "country": "CY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 365,
+          "target": 3000,
+          "shortfall": 2635,
+          "verified": 0,
+          "weak": 365
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 144,
+          "target": 3000,
+          "shortfall": 2856,
+          "verified": 0,
+          "weak": 144
+        },
+        {
+          "type": "surname",
+          "records": 693,
+          "target": 3000,
+          "shortfall": 2307,
+          "verified": 0,
+          "weak": 693
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1202,
+      "totalRows": 1202
+    },
+    {
+      "country": "XK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 523,
+          "target": 3000,
+          "shortfall": 2477,
+          "verified": 0,
+          "weak": 523
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 183,
+          "target": 3000,
+          "shortfall": 2817,
+          "verified": 0,
+          "weak": 183
+        },
+        {
+          "type": "surname",
+          "records": 487,
+          "target": 3000,
+          "shortfall": 2513,
+          "verified": 0,
+          "weak": 487
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1193,
+      "totalRows": 1193
+    },
+    {
+      "country": "ME",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 459,
+          "target": 1000,
+          "shortfall": 541,
+          "verified": 0,
+          "weak": 459
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 147,
+          "target": 1000,
+          "shortfall": 853,
+          "verified": 0,
+          "weak": 147
+        },
+        {
+          "type": "surname",
+          "records": 516,
+          "target": 1000,
+          "shortfall": 484,
+          "verified": 0,
+          "weak": 516
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 1122,
+      "totalRows": 1122
+    },
+    {
+      "country": "SM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 326,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 326
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 71,
+          "target": 300,
+          "shortfall": 229,
+          "verified": 0,
+          "weak": 71
+        },
+        {
+          "type": "surname",
+          "records": 524,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 524
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 921,
+      "totalRows": 921
+    },
+    {
+      "country": "FJ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 319,
+          "target": 1000,
+          "shortfall": 681,
+          "verified": 0,
+          "weak": 319
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 124,
+          "target": 1000,
+          "shortfall": 876,
+          "verified": 0,
+          "weak": 124
+        },
+        {
+          "type": "surname",
+          "records": 446,
+          "target": 1000,
+          "shortfall": 554,
+          "verified": 0,
+          "weak": 446
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 889,
+      "totalRows": 889
+    },
+    {
+      "country": "PK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 409,
+          "target": 20000,
+          "shortfall": 19591,
+          "verified": 0,
+          "weak": 409
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 184,
+          "target": 20000,
+          "shortfall": 19816,
+          "verified": 0,
+          "weak": 184
+        },
+        {
+          "type": "surname",
+          "records": 290,
+          "target": 20000,
+          "shortfall": 19710,
+          "verified": 0,
+          "weak": 290
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 883,
+      "totalRows": 883
+    },
+    {
+      "country": "MC",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 318,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 318
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 137,
+          "target": 300,
+          "shortfall": 163,
+          "verified": 0,
+          "weak": 137
+        },
+        {
+          "type": "surname",
+          "records": 417,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 417
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 872,
+      "totalRows": 872
+    },
+    {
+      "country": "LI",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 291,
+          "target": 300,
+          "shortfall": 9,
+          "verified": 0,
+          "weak": 291
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 180,
+          "target": 300,
+          "shortfall": 120,
+          "verified": 0,
+          "weak": 180
+        },
+        {
+          "type": "surname",
+          "records": 312,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 312
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 783,
+      "totalRows": 783
+    },
+    {
+      "country": "AD",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 223,
+          "target": 300,
+          "shortfall": 77,
+          "verified": 0,
+          "weak": 223
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 167,
+          "target": 300,
+          "shortfall": 133,
+          "verified": 0,
+          "weak": 167
+        },
+        {
+          "type": "surname",
+          "records": 373,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 373
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 763,
+      "totalRows": 763
+    },
+    {
+      "country": "ML",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 303,
+          "target": 7500,
+          "shortfall": 7197,
+          "verified": 0,
+          "weak": 303
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 123,
+          "target": 7500,
+          "shortfall": 7377,
+          "verified": 0,
+          "weak": 123
+        },
+        {
+          "type": "surname",
+          "records": 255,
+          "target": 7500,
+          "shortfall": 7245,
+          "verified": 0,
+          "weak": 255
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 681,
+      "totalRows": 681
+    },
+    {
+      "country": "GQ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 278,
+          "target": 3000,
+          "shortfall": 2722,
+          "verified": 0,
+          "weak": 278
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 117,
+          "target": 3000,
+          "shortfall": 2883,
+          "verified": 0,
+          "weak": 117
+        },
+        {
+          "type": "surname",
+          "records": 214,
+          "target": 3000,
+          "shortfall": 2786,
+          "verified": 0,
+          "weak": 214
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 609,
+      "totalRows": 609
+    },
+    {
+      "country": "JE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 205,
+          "target": 1000,
+          "shortfall": 795,
+          "verified": 0,
+          "weak": 205
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 87,
+          "target": 1000,
+          "shortfall": 913,
+          "verified": 0,
+          "weak": 87
+        },
+        {
+          "type": "surname",
+          "records": 297,
+          "target": 1000,
+          "shortfall": 703,
+          "verified": 0,
+          "weak": 297
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 589,
+      "totalRows": 589
+    },
+    {
+      "country": "KG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 163,
+          "target": 3000,
+          "shortfall": 2837,
+          "verified": 0,
+          "weak": 163
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 82,
+          "target": 3000,
+          "shortfall": 2918,
+          "verified": 0,
+          "weak": 82
+        },
+        {
+          "type": "surname",
+          "records": 333,
+          "target": 3000,
+          "shortfall": 2667,
+          "verified": 0,
+          "weak": 333
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 578,
+      "totalRows": 578
+    },
+    {
+      "country": "AM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 182,
+          "target": 3000,
+          "shortfall": 2818,
+          "verified": 0,
+          "weak": 182
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 86,
+          "target": 3000,
+          "shortfall": 2914,
+          "verified": 0,
+          "weak": 86
+        },
+        {
+          "type": "surname",
+          "records": 191,
+          "target": 3000,
+          "shortfall": 2809,
+          "verified": 0,
+          "weak": 191
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 459,
+      "totalRows": 459
+    },
+    {
+      "country": "GI",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 183,
+          "target": 300,
+          "shortfall": 117,
+          "verified": 0,
+          "weak": 183
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 57,
+          "target": 300,
+          "shortfall": 243,
+          "verified": 0,
+          "weak": 57
+        },
+        {
+          "type": "surname",
+          "records": 219,
+          "target": 300,
+          "shortfall": 81,
+          "verified": 0,
+          "weak": 219
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 459,
+      "totalRows": 459
+    },
+    {
+      "country": "GG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 158,
+          "target": 300,
+          "shortfall": 142,
+          "verified": 0,
+          "weak": 158
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 78,
+          "target": 300,
+          "shortfall": 222,
+          "verified": 0,
+          "weak": 78
+        },
+        {
+          "type": "surname",
+          "records": 216,
+          "target": 300,
+          "shortfall": 84,
+          "verified": 0,
+          "weak": 216
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 452,
+      "totalRows": 452
+    },
+    {
+      "country": "TJ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 163,
+          "target": 7500,
+          "shortfall": 7337,
+          "verified": 0,
+          "weak": 163
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 62,
+          "target": 7500,
+          "shortfall": 7438,
+          "verified": 0,
+          "weak": 62
+        },
+        {
+          "type": "surname",
+          "records": 213,
+          "target": 7500,
+          "shortfall": 7287,
+          "verified": 0,
+          "weak": 213
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 438,
+      "totalRows": 438
+    },
+    {
+      "country": "IM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 146,
+          "target": 300,
+          "shortfall": 154,
+          "verified": 0,
+          "weak": 146
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 61,
+          "target": 300,
+          "shortfall": 239,
+          "verified": 0,
+          "weak": 61
+        },
+        {
+          "type": "surname",
+          "records": 208,
+          "target": 300,
+          "shortfall": 92,
+          "verified": 0,
+          "weak": 208
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 415,
+      "totalRows": 415
+    },
+    {
+      "country": "PF",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 136,
+          "target": 1000,
+          "shortfall": 864,
+          "verified": 0,
+          "weak": 136
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 54,
+          "target": 1000,
+          "shortfall": 946,
+          "verified": 0,
+          "weak": 54
+        },
+        {
+          "type": "surname",
+          "records": 204,
+          "target": 1000,
+          "shortfall": 796,
+          "verified": 0,
+          "weak": 204
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 394,
+      "totalRows": 394
+    },
+    {
+      "country": "MK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 126,
+          "target": 3000,
+          "shortfall": 2874,
+          "verified": 0,
+          "weak": 126
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 73,
+          "target": 3000,
+          "shortfall": 2927,
+          "verified": 0,
+          "weak": 73
+        },
+        {
+          "type": "surname",
+          "records": 96,
+          "target": 3000,
+          "shortfall": 2904,
+          "verified": 0,
+          "weak": 96
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 295,
+      "totalRows": 295
+    },
+    {
+      "country": "AW",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 128,
+          "target": 1000,
+          "shortfall": 872,
+          "verified": 0,
+          "weak": 128
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 48,
+          "target": 1000,
+          "shortfall": 952,
+          "verified": 0,
+          "weak": 48
+        },
+        {
+          "type": "surname",
+          "records": 97,
+          "target": 1000,
+          "shortfall": 903,
+          "verified": 0,
+          "weak": 97
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 273,
+      "totalRows": 273
+    },
+    {
+      "country": "MO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 66,
+          "target": 1000,
+          "shortfall": 934,
+          "verified": 0,
+          "weak": 66
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 21,
+          "target": 1000,
+          "shortfall": 979,
+          "verified": 0,
+          "weak": 21
+        },
+        {
+          "type": "surname",
+          "records": 98,
+          "target": 1000,
+          "shortfall": 902,
+          "verified": 0,
+          "weak": 98
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 185,
+      "totalRows": 185
+    },
+    {
+      "country": "LK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 84,
+          "target": 7500,
+          "shortfall": 7416,
+          "verified": 0,
+          "weak": 84
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 30,
+          "target": 7500,
+          "shortfall": 7470,
+          "verified": 0,
+          "weak": 30
+        },
+        {
+          "type": "surname",
+          "records": 33,
+          "target": 7500,
+          "shortfall": 7467,
+          "verified": 0,
+          "weak": 33
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 147,
+      "totalRows": 147
+    },
+    {
+      "country": "NP",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 23,
+          "target": 7500,
+          "shortfall": 7477,
+          "verified": 0,
+          "weak": 23
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 17,
+          "target": 7500,
+          "shortfall": 7483,
+          "verified": 0,
+          "weak": 17
+        },
+        {
+          "type": "surname",
+          "records": 64,
+          "target": 7500,
+          "shortfall": 7436,
+          "verified": 0,
+          "weak": 64
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 104,
+      "totalRows": 104
+    },
+    {
+      "country": "MN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 30,
+          "target": 3000,
+          "shortfall": 2970,
+          "verified": 0,
+          "weak": 30
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 12,
+          "target": 3000,
+          "shortfall": 2988,
+          "verified": 0,
+          "weak": 12
+        },
+        {
+          "type": "surname",
+          "records": 38,
+          "target": 3000,
+          "shortfall": 2962,
+          "verified": 0,
+          "weak": 38
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 80,
+      "totalRows": 80
+    },
+    {
+      "country": "ET",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 5,
+          "target": 20000,
+          "shortfall": 19995,
+          "verified": 0,
+          "weak": 5
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 3,
+          "target": 20000,
+          "shortfall": 19997,
+          "verified": 0,
+          "weak": 3
+        },
+        {
+          "type": "surname",
+          "records": 2,
+          "target": 20000,
+          "shortfall": 19998,
+          "verified": 0,
+          "weak": 2
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 10,
+      "totalRows": 10
+    },
+    {
+      "country": "KH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 3,
+          "target": 7500,
+          "shortfall": 7497,
+          "verified": 0,
+          "weak": 3
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1,
+          "target": 7500,
+          "shortfall": 7499,
+          "verified": 0,
+          "weak": 1
+        },
+        {
+          "type": "surname",
+          "records": 5,
+          "target": 7500,
+          "shortfall": 7495,
+          "verified": 0,
+          "weak": 5
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 9,
+      "totalRows": 9
+    },
+    {
+      "country": "MV",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 0,
+          "target": 1000,
+          "shortfall": 1000,
+          "verified": 0,
+          "weak": 0
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 0,
+          "target": 1000,
+          "shortfall": 1000,
+          "verified": 0,
+          "weak": 0
+        },
+        {
+          "type": "surname",
+          "records": 0,
+          "target": 1000,
+          "shortfall": 1000,
+          "verified": 0,
+          "weak": 0
+        }
+      ],
+      "weakOnly": true,
+      "weakRows": 0,
+      "totalRows": 0
+    },
+    {
+      "country": "DE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 10106,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 5232,
+          "weak": 4874
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 8156,
+          "target": 10000,
+          "shortfall": 1844,
+          "verified": 5393,
+          "weak": 2763
+        },
+        {
+          "type": "surname",
+          "records": 76265,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 378,
+          "weak": 75887
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 83524,
+      "totalRows": 94527
+    },
+    {
+      "country": "IT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 63190,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 60189,
+          "weak": 3001
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 58904,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 57767,
+          "weak": 1137
+        },
+        {
+          "type": "surname",
+          "records": 44392,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 2935,
+          "weak": 41457
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 45595,
+      "totalRows": 166486
+    },
+    {
+      "country": "CA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 12913,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 8668,
+          "weak": 4245
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 13879,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 11952,
+          "weak": 1927
+        },
+        {
+          "type": "surname",
+          "records": 30869,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 289,
+          "weak": 30580
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 36752,
+      "totalRows": 57661
+    },
+    {
+      "country": "US",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 51651,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 46445,
+          "weak": 5206
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 75829,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 73717,
+          "weak": 2112
+        },
+        {
+          "type": "surname",
+          "records": 186584,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 162253,
+          "weak": 24331
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 31649,
+      "totalRows": 314064
+    },
+    {
+      "country": "FR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 26056,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 23648,
+          "weak": 2408
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 28791,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 28003,
+          "weak": 788
+        },
+        {
+          "type": "surname",
+          "records": 246332,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 218948,
+          "weak": 27384
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 30580,
+      "totalRows": 301179
+    },
+    {
+      "country": "NL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 5456,
+          "target": 7500,
+          "shortfall": 2044,
+          "verified": 623,
+          "weak": 4833
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 4137,
+          "target": 7500,
+          "shortfall": 3363,
+          "verified": 593,
+          "weak": 3544
+        },
+        {
+          "type": "surname",
+          "records": 21702,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 320,
+          "weak": 21382
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 29759,
+      "totalRows": 31295
+    },
+    {
+      "country": "AT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 12891,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 11856,
+          "weak": 1035
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 13566,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 12953,
+          "weak": 613
+        },
+        {
+          "type": "surname",
+          "records": 22812,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 121,
+          "weak": 22691
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 24339,
+      "totalRows": 49269
+    },
+    {
+      "country": "SE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 8128,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 6417,
+          "weak": 1711
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 8123,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 7093,
+          "weak": 1030
+        },
+        {
+          "type": "surname",
+          "records": 19223,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 129,
+          "weak": 19094
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 21835,
+      "totalRows": 35474
+    },
+    {
+      "country": "EE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2031,
+          "target": 3000,
+          "shortfall": 969,
+          "verified": 18,
+          "weak": 2013
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1739,
+          "target": 3000,
+          "shortfall": 1261,
+          "verified": 18,
+          "weak": 1721
+        },
+        {
+          "type": "surname",
+          "records": 13753,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 17,
+          "weak": 13736
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 17470,
+      "totalRows": 17523
+    },
+    {
+      "country": "DK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2494,
+          "target": 3000,
+          "shortfall": 506,
+          "verified": 178,
+          "weak": 2316
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1698,
+          "target": 3000,
+          "shortfall": 1302,
+          "verified": 165,
+          "weak": 1533
+        },
+        {
+          "type": "surname",
+          "records": 12841,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 111,
+          "weak": 12730
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 16579,
+      "totalRows": 17033
+    },
+    {
+      "country": "AU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 22832,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 21583,
+          "weak": 1249
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 33675,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 33204,
+          "weak": 471
+        },
+        {
+          "type": "surname",
+          "records": 14454,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 14,
+          "weak": 14440
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 16160,
+      "totalRows": 70961
+    },
+    {
+      "country": "JP",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 7372,
+          "target": 20000,
+          "shortfall": 12628,
+          "verified": 1133,
+          "weak": 6239
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2970,
+          "target": 20000,
+          "shortfall": 17030,
+          "verified": 816,
+          "weak": 2154
+        },
+        {
+          "type": "surname",
+          "records": 9749,
+          "target": 20000,
+          "shortfall": 10251,
+          "verified": 1999,
+          "weak": 7750
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 16143,
+      "totalRows": 20091
+    },
+    {
+      "country": "HU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1569,
+          "target": 3000,
+          "shortfall": 1431,
+          "verified": 77,
+          "weak": 1492
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1043,
+          "target": 3000,
+          "shortfall": 1957,
+          "verified": 70,
+          "weak": 973
+        },
+        {
+          "type": "surname",
+          "records": 11396,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 44,
+          "weak": 11352
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 13817,
+      "totalRows": 14008
+    },
+    {
+      "country": "AR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1885,
+          "target": 7500,
+          "shortfall": 5615,
+          "verified": 248,
+          "weak": 1637
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1264,
+          "target": 7500,
+          "shortfall": 6236,
+          "verified": 297,
+          "weak": 967
+        },
+        {
+          "type": "surname",
+          "records": 10915,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 277,
+          "weak": 10638
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 13242,
+      "totalRows": 14064
+    },
+    {
+      "country": "GB",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 21591,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 18160,
+          "weak": 3431
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 25386,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 24185,
+          "weak": 1201
+        },
+        {
+          "type": "surname",
+          "records": 81545,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 74035,
+          "weak": 7510
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 12142,
+      "totalRows": 128522
+    },
+    {
+      "country": "NZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 3056,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 1094,
+          "weak": 1962
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2621,
+          "target": 3000,
+          "shortfall": 379,
+          "verified": 1475,
+          "weak": 1146
+        },
+        {
+          "type": "surname",
+          "records": 8540,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 0,
+          "weak": 8540
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 11648,
+      "totalRows": 14217
+    },
+    {
+      "country": "RU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1745,
+          "target": 20000,
+          "shortfall": 18255,
+          "verified": 158,
+          "weak": 1587
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 863,
+          "target": 20000,
+          "shortfall": 19137,
+          "verified": 122,
+          "weak": 741
+        },
+        {
+          "type": "surname",
+          "records": 9763,
+          "target": 20000,
+          "shortfall": 10237,
+          "verified": 708,
+          "weak": 9055
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 11383,
+      "totalRows": 12371
+    },
+    {
+      "country": "CZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 814,
+          "target": 7500,
+          "shortfall": 6686,
+          "verified": 138,
+          "weak": 676
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 738,
+          "target": 7500,
+          "shortfall": 6762,
+          "verified": 151,
+          "weak": 587
+        },
+        {
+          "type": "surname",
+          "records": 9773,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 90,
+          "weak": 9683
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 10946,
+      "totalRows": 11325
+    },
+    {
+      "country": "IN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 26083,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 23231,
+          "weak": 2852
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 25521,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 23753,
+          "weak": 1768
+        },
+        {
+          "type": "surname",
+          "records": 5238,
+          "target": 20000,
+          "shortfall": 14762,
+          "verified": 527,
+          "weak": 4711
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 9331,
+      "totalRows": 56842
+    },
+    {
+      "country": "ES",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 32954,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 31119,
+          "weak": 1835
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 33402,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 32321,
+          "weak": 1081
+        },
+        {
+          "type": "surname",
+          "records": 92558,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 86511,
+          "weak": 6047
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 8963,
+      "totalRows": 158914
+    },
+    {
+      "country": "PE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2206,
+          "target": 7500,
+          "shortfall": 5294,
+          "verified": 565,
+          "weak": 1641
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2219,
+          "target": 7500,
+          "shortfall": 5281,
+          "verified": 587,
+          "weak": 1632
+        },
+        {
+          "type": "surname",
+          "records": 6076,
+          "target": 7500,
+          "shortfall": 1424,
+          "verified": 387,
+          "weak": 5689
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 8962,
+      "totalRows": 10501
+    },
+    {
+      "country": "TR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 3523,
+          "target": 10000,
+          "shortfall": 6477,
+          "verified": 1457,
+          "weak": 2066
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2251,
+          "target": 10000,
+          "shortfall": 7749,
+          "verified": 1275,
+          "weak": 976
+        },
+        {
+          "type": "surname",
+          "records": 7780,
+          "target": 10000,
+          "shortfall": 2220,
+          "verified": 1987,
+          "weak": 5793
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 8835,
+      "totalRows": 13554
+    },
+    {
+      "country": "PL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 47872,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 47234,
+          "weak": 638
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 30298,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 30088,
+          "weak": 210
+        },
+        {
+          "type": "surname",
+          "records": 606128,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 598422,
+          "weak": 7706
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 8554,
+      "totalRows": 684298
+    },
+    {
+      "country": "CH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 22874,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 22188,
+          "weak": 686
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 25919,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 25719,
+          "weak": 200
+        },
+        {
+          "type": "surname",
+          "records": 32063,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 25186,
+          "weak": 6877
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 7763,
+      "totalRows": 80856
+    },
+    {
+      "country": "RO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1379,
+          "target": 7500,
+          "shortfall": 6121,
+          "verified": 3,
+          "weak": 1376
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 886,
+          "target": 7500,
+          "shortfall": 6614,
+          "verified": 0,
+          "weak": 886
+        },
+        {
+          "type": "surname",
+          "records": 5109,
+          "target": 7500,
+          "shortfall": 2391,
+          "verified": 1,
+          "weak": 5108
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 7370,
+      "totalRows": 7374
+    },
+    {
+      "country": "ID",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2206,
+          "target": 20000,
+          "shortfall": 17794,
+          "verified": 42,
+          "weak": 2164
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1727,
+          "target": 20000,
+          "shortfall": 18273,
+          "verified": 36,
+          "weak": 1691
+        },
+        {
+          "type": "surname",
+          "records": 3466,
+          "target": 20000,
+          "shortfall": 16534,
+          "verified": 27,
+          "weak": 3439
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 7294,
+      "totalRows": 7399
+    },
+    {
+      "country": "ZA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2551,
+          "target": 10000,
+          "shortfall": 7449,
+          "verified": 1061,
+          "weak": 1490
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2187,
+          "target": 10000,
+          "shortfall": 7813,
+          "verified": 1144,
+          "weak": 1043
+        },
+        {
+          "type": "surname",
+          "records": 5535,
+          "target": 10000,
+          "shortfall": 4465,
+          "verified": 1047,
+          "weak": 4488
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 7021,
+      "totalRows": 10273
+    },
+    {
+      "country": "MX",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2064,
+          "target": 20000,
+          "shortfall": 17936,
+          "verified": 680,
+          "weak": 1384
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1901,
+          "target": 20000,
+          "shortfall": 18099,
+          "verified": 858,
+          "weak": 1043
+        },
+        {
+          "type": "surname",
+          "records": 5138,
+          "target": 20000,
+          "shortfall": 14862,
+          "verified": 735,
+          "weak": 4403
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 6830,
+      "totalRows": 9103
+    },
+    {
+      "country": "NO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2666,
+          "target": 3000,
+          "shortfall": 334,
+          "verified": 987,
+          "weak": 1679
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 2088,
+          "target": 3000,
+          "shortfall": 912,
+          "verified": 1098,
+          "weak": 990
+        },
+        {
+          "type": "surname",
+          "records": 121350,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 117807,
+          "weak": 3543
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 6212,
+      "totalRows": 126104
+    },
+    {
+      "country": "UY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1179,
+          "target": 3000,
+          "shortfall": 1821,
+          "verified": 203,
+          "weak": 976
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 813,
+          "target": 3000,
+          "shortfall": 2187,
+          "verified": 211,
+          "weak": 602
+        },
+        {
+          "type": "surname",
+          "records": 4155,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 146,
+          "weak": 4009
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 5587,
+      "totalRows": 6147
+    },
+    {
+      "country": "CN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 26781,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 24111,
+          "weak": 2670
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 25877,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 24407,
+          "weak": 1470
+        },
+        {
+          "type": "surname",
+          "records": 1493,
+          "target": 2500,
+          "shortfall": 1007,
+          "verified": 100,
+          "weak": 1393
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 5533,
+      "totalRows": 54151
+    },
+    {
+      "country": "PH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1487,
+          "target": 20000,
+          "shortfall": 18513,
+          "verified": 93,
+          "weak": 1394
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1117,
+          "target": 20000,
+          "shortfall": 18883,
+          "verified": 86,
+          "weak": 1031
+        },
+        {
+          "type": "surname",
+          "records": 2680,
+          "target": 20000,
+          "shortfall": 17320,
+          "verified": 103,
+          "weak": 2577
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 5002,
+      "totalRows": 5284
+    },
+    {
+      "country": "FI",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 11350,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 10987,
+          "weak": 363
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 14437,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 14305,
+          "weak": 132
+        },
+        {
+          "type": "surname",
+          "records": 27377,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 23260,
+          "weak": 4117
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 4612,
+      "totalRows": 53164
+    },
+    {
+      "country": "PT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1453,
+          "target": 7500,
+          "shortfall": 6047,
+          "verified": 186,
+          "weak": 1267
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 940,
+          "target": 7500,
+          "shortfall": 6560,
+          "verified": 211,
+          "weak": 729
+        },
+        {
+          "type": "surname",
+          "records": 2656,
+          "target": 7500,
+          "shortfall": 4844,
+          "verified": 227,
+          "weak": 2429
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 4425,
+      "totalRows": 5049
+    },
+    {
+      "country": "BE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 7648,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 6648,
+          "weak": 1000
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 7738,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 7275,
+          "weak": 463
+        },
+        {
+          "type": "surname",
+          "records": 108723,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 105864,
+          "weak": 2859
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 4322,
+      "totalRows": 124109
+    },
+    {
+      "country": "NG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 2056,
+          "target": 20000,
+          "shortfall": 17944,
+          "verified": 829,
+          "weak": 1227
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1274,
+          "target": 20000,
+          "shortfall": 18726,
+          "verified": 563,
+          "weak": 711
+        },
+        {
+          "type": "surname",
+          "records": 3335,
+          "target": 20000,
+          "shortfall": 16665,
+          "verified": 955,
+          "weak": 2380
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 4318,
+      "totalRows": 6665
+    },
+    {
+      "country": "SK",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 447,
+          "target": 3000,
+          "shortfall": 2553,
+          "verified": 2,
+          "weak": 445
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 404,
+          "target": 3000,
+          "shortfall": 2596,
+          "verified": 1,
+          "weak": 403
+        },
+        {
+          "type": "surname",
+          "records": 3116,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 1,
+          "weak": 3115
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3963,
+      "totalRows": 3967
+    },
+    {
+      "country": "VE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1111,
+          "target": 7500,
+          "shortfall": 6389,
+          "verified": 2,
+          "weak": 1109
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 792,
+          "target": 7500,
+          "shortfall": 6708,
+          "verified": 0,
+          "weak": 792
+        },
+        {
+          "type": "surname",
+          "records": 2036,
+          "target": 7500,
+          "shortfall": 5464,
+          "verified": 1,
+          "weak": 2035
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3936,
+      "totalRows": 3939
+    },
+    {
+      "country": "LU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 764,
+          "target": 1000,
+          "shortfall": 236,
+          "verified": 75,
+          "weak": 689
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 602,
+          "target": 1000,
+          "shortfall": 398,
+          "verified": 71,
+          "weak": 531
+        },
+        {
+          "type": "surname",
+          "records": 2757,
+          "target": 1000,
+          "shortfall": 0,
+          "verified": 68,
+          "weak": 2689
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3909,
+      "totalRows": 4123
+    },
+    {
+      "country": "HR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 777,
+          "target": 3000,
+          "shortfall": 2223,
+          "verified": 106,
+          "weak": 671
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 524,
+          "target": 3000,
+          "shortfall": 2476,
+          "verified": 110,
+          "weak": 414
+        },
+        {
+          "type": "surname",
+          "records": 2761,
+          "target": 3000,
+          "shortfall": 239,
+          "verified": 33,
+          "weak": 2728
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3813,
+      "totalRows": 4062
+    },
+    {
+      "country": "IE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 3442,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 2958,
+          "weak": 484
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 4043,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 3865,
+          "weak": 178
+        },
+        {
+          "type": "surname",
+          "records": 4096,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 1019,
+          "weak": 3077
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3739,
+      "totalRows": 11581
+    },
+    {
+      "country": "IL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 10016,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 9622,
+          "weak": 394
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 12985,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 12730,
+          "weak": 255
+        },
+        {
+          "type": "surname",
+          "records": 2730,
+          "target": 7500,
+          "shortfall": 4770,
+          "verified": 44,
+          "weak": 2686
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3335,
+      "totalRows": 25731
+    },
+    {
+      "country": "LT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 762,
+          "target": 3000,
+          "shortfall": 2238,
+          "verified": 29,
+          "weak": 733
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 488,
+          "target": 3000,
+          "shortfall": 2512,
+          "verified": 29,
+          "weak": 459
+        },
+        {
+          "type": "surname",
+          "records": 2124,
+          "target": 3000,
+          "shortfall": 876,
+          "verified": 15,
+          "weak": 2109
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3301,
+      "totalRows": 3374
+    },
+    {
+      "country": "BR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 61965,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 60954,
+          "weak": 1011
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 73831,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 73361,
+          "weak": 470
+        },
+        {
+          "type": "surname",
+          "records": 203408,
+          "target": 20000,
+          "shortfall": 0,
+          "verified": 201591,
+          "weak": 1817
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3298,
+      "totalRows": 339204
+    },
+    {
+      "country": "CL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 76607,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 76437,
+          "weak": 170
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 128401,
+          "target": 7500,
+          "shortfall": 0,
+          "verified": 128334,
+          "weak": 67
+        },
+        {
+          "type": "surname",
+          "records": 3260,
+          "target": 7500,
+          "shortfall": 4240,
+          "verified": 497,
+          "weak": 2763
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 3000,
+      "totalRows": 208268
+    },
+    {
+      "country": "RS",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 705,
+          "target": 3000,
+          "shortfall": 2295,
+          "verified": 34,
+          "weak": 671
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 427,
+          "target": 3000,
+          "shortfall": 2573,
+          "verified": 23,
+          "weak": 404
+        },
+        {
+          "type": "surname",
+          "records": 1756,
+          "target": 3000,
+          "shortfall": 1244,
+          "verified": 10,
+          "weak": 1746
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 2821,
+      "totalRows": 2888
+    },
+    {
+      "country": "AL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 997,
+          "target": 3000,
+          "shortfall": 2003,
+          "verified": 75,
+          "weak": 922
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 473,
+          "target": 3000,
+          "shortfall": 2527,
+          "verified": 41,
+          "weak": 432
+        },
+        {
+          "type": "surname",
+          "records": 1301,
+          "target": 3000,
+          "shortfall": 1699,
+          "verified": 36,
+          "weak": 1265
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 2619,
+      "totalRows": 2771
+    },
+    {
+      "country": "CO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1644,
+          "target": 10000,
+          "shortfall": 8356,
+          "verified": 841,
+          "weak": 803
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1315,
+          "target": 10000,
+          "shortfall": 8685,
+          "verified": 944,
+          "weak": 371
+        },
+        {
+          "type": "surname",
+          "records": 2278,
+          "target": 10000,
+          "shortfall": 7722,
+          "verified": 928,
+          "weak": 1350
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 2524,
+      "totalRows": 5237
+    },
+    {
+      "country": "EC",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 724,
+          "target": 7500,
+          "shortfall": 6776,
+          "verified": 56,
+          "weak": 668
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 521,
+          "target": 7500,
+          "shortfall": 6979,
+          "verified": 45,
+          "weak": 476
+        },
+        {
+          "type": "surname",
+          "records": 1158,
+          "target": 7500,
+          "shortfall": 6342,
+          "verified": 32,
+          "weak": 1126
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 2270,
+      "totalRows": 2403
+    },
+    {
+      "country": "JM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 727,
+          "target": 3000,
+          "shortfall": 2273,
+          "verified": 45,
+          "weak": 682
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 486,
+          "target": 3000,
+          "shortfall": 2514,
+          "verified": 29,
+          "weak": 457
+        },
+        {
+          "type": "surname",
+          "records": 987,
+          "target": 3000,
+          "shortfall": 2013,
+          "verified": 55,
+          "weak": 932
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 2071,
+      "totalRows": 2200
+    },
+    {
+      "country": "GR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 544,
+          "target": 7500,
+          "shortfall": 6956,
+          "verified": 4,
+          "weak": 540
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 380,
+          "target": 7500,
+          "shortfall": 7120,
+          "verified": 0,
+          "weak": 380
+        },
+        {
+          "type": "surname",
+          "records": 1079,
+          "target": 7500,
+          "shortfall": 6421,
+          "verified": 0,
+          "weak": 1079
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1999,
+      "totalRows": 2003
+    },
+    {
+      "country": "GH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 721,
+          "target": 7500,
+          "shortfall": 6779,
+          "verified": 127,
+          "weak": 594
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 512,
+          "target": 7500,
+          "shortfall": 6988,
+          "verified": 118,
+          "weak": 394
+        },
+        {
+          "type": "surname",
+          "records": 1047,
+          "target": 7500,
+          "shortfall": 6453,
+          "verified": 112,
+          "weak": 935
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1923,
+      "totalRows": 2280
+    },
+    {
+      "country": "MY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1725,
+          "target": 7500,
+          "shortfall": 5775,
+          "verified": 878,
+          "weak": 847
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1219,
+          "target": 7500,
+          "shortfall": 6281,
+          "verified": 776,
+          "weak": 443
+        },
+        {
+          "type": "surname",
+          "records": 1708,
+          "target": 7500,
+          "shortfall": 5792,
+          "verified": 1080,
+          "weak": 628
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1918,
+      "totalRows": 4652
+    },
+    {
+      "country": "PR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 617,
+          "target": 3000,
+          "shortfall": 2383,
+          "verified": 29,
+          "weak": 588
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 409,
+          "target": 3000,
+          "shortfall": 2591,
+          "verified": 30,
+          "weak": 379
+        },
+        {
+          "type": "surname",
+          "records": 954,
+          "target": 3000,
+          "shortfall": 2046,
+          "verified": 32,
+          "weak": 922
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1889,
+      "totalRows": 1980
+    },
+    {
+      "country": "MD",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 530,
+          "target": 3000,
+          "shortfall": 2470,
+          "verified": 9,
+          "weak": 521
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 275,
+          "target": 3000,
+          "shortfall": 2725,
+          "verified": 9,
+          "weak": 266
+        },
+        {
+          "type": "surname",
+          "records": 1091,
+          "target": 3000,
+          "shortfall": 1909,
+          "verified": 9,
+          "weak": 1082
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1869,
+      "totalRows": 1896
+    },
+    {
+      "country": "CM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 805,
+          "target": 7500,
+          "shortfall": 6695,
+          "verified": 231,
+          "weak": 574
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 660,
+          "target": 7500,
+          "shortfall": 6840,
+          "verified": 225,
+          "weak": 435
+        },
+        {
+          "type": "surname",
+          "records": 868,
+          "target": 7500,
+          "shortfall": 6632,
+          "verified": 138,
+          "weak": 730
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1739,
+      "totalRows": 2333
+    },
+    {
+      "country": "TW",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1075,
+          "target": 7500,
+          "shortfall": 6425,
+          "verified": 130,
+          "weak": 945
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 686,
+          "target": 7500,
+          "shortfall": 6814,
+          "verified": 137,
+          "weak": 549
+        },
+        {
+          "type": "surname",
+          "records": 2848,
+          "target": 2500,
+          "shortfall": 0,
+          "verified": 2708,
+          "weak": 140
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1634,
+      "totalRows": 4609
+    },
+    {
+      "country": "UZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 503,
+          "target": 7500,
+          "shortfall": 6997,
+          "verified": 2,
+          "weak": 501
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 251,
+          "target": 7500,
+          "shortfall": 7249,
+          "verified": 0,
+          "weak": 251
+        },
+        {
+          "type": "surname",
+          "records": 855,
+          "target": 7500,
+          "shortfall": 6645,
+          "verified": 1,
+          "weak": 854
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1606,
+      "totalRows": 1609
+    },
+    {
+      "country": "HT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 526,
+          "target": 7500,
+          "shortfall": 6974,
+          "verified": 4,
+          "weak": 522
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 296,
+          "target": 7500,
+          "shortfall": 7204,
+          "verified": 5,
+          "weak": 291
+        },
+        {
+          "type": "surname",
+          "records": 784,
+          "target": 7500,
+          "shortfall": 6716,
+          "verified": 4,
+          "weak": 780
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1593,
+      "totalRows": 1606
+    },
+    {
+      "country": "IS",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 618,
+          "target": 1000,
+          "shortfall": 382,
+          "verified": 11,
+          "weak": 607
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 332,
+          "target": 1000,
+          "shortfall": 668,
+          "verified": 9,
+          "weak": 323
+        },
+        {
+          "type": "surname",
+          "records": 496,
+          "target": 1000,
+          "shortfall": 504,
+          "verified": 4,
+          "weak": 492
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1422,
+      "totalRows": 1446
+    },
+    {
+      "country": "AZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 593,
+          "target": 7500,
+          "shortfall": 6907,
+          "verified": 13,
+          "weak": 580
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 273,
+          "target": 7500,
+          "shortfall": 7227,
+          "verified": 14,
+          "weak": 259
+        },
+        {
+          "type": "surname",
+          "records": 557,
+          "target": 7500,
+          "shortfall": 6943,
+          "verified": 9,
+          "weak": 548
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1387,
+      "totalRows": 1423
+    },
+    {
+      "country": "VN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 554,
+          "target": 20000,
+          "shortfall": 19446,
+          "verified": 1,
+          "weak": 553
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 307,
+          "target": 20000,
+          "shortfall": 19693,
+          "verified": 0,
+          "weak": 307
+        },
+        {
+          "type": "surname",
+          "records": 516,
+          "target": 20000,
+          "shortfall": 19484,
+          "verified": 1,
+          "weak": 515
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1375,
+      "totalRows": 1377
+    },
+    {
+      "country": "PA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 582,
+          "target": 3000,
+          "shortfall": 2418,
+          "verified": 200,
+          "weak": 382
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 401,
+          "target": 3000,
+          "shortfall": 2599,
+          "verified": 165,
+          "weak": 236
+        },
+        {
+          "type": "surname",
+          "records": 877,
+          "target": 3000,
+          "shortfall": 2123,
+          "verified": 206,
+          "weak": 671
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1289,
+      "totalRows": 1860
+    },
+    {
+      "country": "BO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 677,
+          "target": 7500,
+          "shortfall": 6823,
+          "verified": 303,
+          "weak": 374
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 474,
+          "target": 7500,
+          "shortfall": 7026,
+          "verified": 287,
+          "weak": 187
+        },
+        {
+          "type": "surname",
+          "records": 937,
+          "target": 7500,
+          "shortfall": 6563,
+          "verified": 224,
+          "weak": 713
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1274,
+      "totalRows": 2088
+    },
+    {
+      "country": "BG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 385,
+          "target": 3000,
+          "shortfall": 2615,
+          "verified": 4,
+          "weak": 381
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 223,
+          "target": 3000,
+          "shortfall": 2777,
+          "verified": 2,
+          "weak": 221
+        },
+        {
+          "type": "surname",
+          "records": 675,
+          "target": 3000,
+          "shortfall": 2325,
+          "verified": 4,
+          "weak": 671
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1273,
+      "totalRows": 1283
+    },
+    {
+      "country": "MT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 489,
+          "target": 1000,
+          "shortfall": 511,
+          "verified": 51,
+          "weak": 438
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 364,
+          "target": 1000,
+          "shortfall": 636,
+          "verified": 44,
+          "weak": 320
+        },
+        {
+          "type": "surname",
+          "records": 511,
+          "target": 1000,
+          "shortfall": 489,
+          "verified": 39,
+          "weak": 472
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1230,
+      "totalRows": 1364
+    },
+    {
+      "country": "CR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 688,
+          "target": 3000,
+          "shortfall": 2312,
+          "verified": 242,
+          "weak": 446
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 445,
+          "target": 3000,
+          "shortfall": 2555,
+          "verified": 239,
+          "weak": 206
+        },
+        {
+          "type": "surname",
+          "records": 726,
+          "target": 3000,
+          "shortfall": 2274,
+          "verified": 183,
+          "weak": 543
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1195,
+      "totalRows": 1859
+    },
+    {
+      "country": "LB",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 494,
+          "target": 3000,
+          "shortfall": 2506,
+          "verified": 43,
+          "weak": 451
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 329,
+          "target": 3000,
+          "shortfall": 2671,
+          "verified": 32,
+          "weak": 297
+        },
+        {
+          "type": "surname",
+          "records": 476,
+          "target": 3000,
+          "shortfall": 2524,
+          "verified": 49,
+          "weak": 427
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1175,
+      "totalRows": 1299
+    },
+    {
+      "country": "AO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 455,
+          "target": 7500,
+          "shortfall": 7045,
+          "verified": 62,
+          "weak": 393
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 315,
+          "target": 7500,
+          "shortfall": 7185,
+          "verified": 54,
+          "weak": 261
+        },
+        {
+          "type": "surname",
+          "records": 521,
+          "target": 7500,
+          "shortfall": 6979,
+          "verified": 62,
+          "weak": 459
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1113,
+      "totalRows": 1291
+    },
+    {
+      "country": "KZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 357,
+          "target": 7500,
+          "shortfall": 7143,
+          "verified": 148,
+          "weak": 209
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 278,
+          "target": 7500,
+          "shortfall": 7222,
+          "verified": 150,
+          "weak": 128
+        },
+        {
+          "type": "surname",
+          "records": 828,
+          "target": 7500,
+          "shortfall": 6672,
+          "verified": 80,
+          "weak": 748
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1085,
+      "totalRows": 1463
+    },
+    {
+      "country": "HN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 439,
+          "target": 7500,
+          "shortfall": 7061,
+          "verified": 9,
+          "weak": 430
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 191,
+          "target": 7500,
+          "shortfall": 7309,
+          "verified": 9,
+          "weak": 182
+        },
+        {
+          "type": "surname",
+          "records": 422,
+          "target": 7500,
+          "shortfall": 7078,
+          "verified": 5,
+          "weak": 417
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1029,
+      "totalRows": 1052
+    },
+    {
+      "country": "SG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 731,
+          "target": 3000,
+          "shortfall": 2269,
+          "verified": 346,
+          "weak": 385
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 577,
+          "target": 3000,
+          "shortfall": 2423,
+          "verified": 281,
+          "weak": 296
+        },
+        {
+          "type": "surname",
+          "records": 632,
+          "target": 3000,
+          "shortfall": 2368,
+          "verified": 286,
+          "weak": 346
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 1027,
+      "totalRows": 1940
+    },
+    {
+      "country": "GT",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 502,
+          "target": 7500,
+          "shortfall": 6998,
+          "verified": 199,
+          "weak": 303
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 370,
+          "target": 7500,
+          "shortfall": 7130,
+          "verified": 171,
+          "weak": 199
+        },
+        {
+          "type": "surname",
+          "records": 623,
+          "target": 7500,
+          "shortfall": 6877,
+          "verified": 136,
+          "weak": 487
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 989,
+      "totalRows": 1495
+    },
+    {
+      "country": "PS",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 477,
+          "target": 3000,
+          "shortfall": 2523,
+          "verified": 111,
+          "weak": 366
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 281,
+          "target": 3000,
+          "shortfall": 2719,
+          "verified": 87,
+          "weak": 194
+        },
+        {
+          "type": "surname",
+          "records": 450,
+          "target": 3000,
+          "shortfall": 2550,
+          "verified": 51,
+          "weak": 399
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 959,
+      "totalRows": 1208
+    },
+    {
+      "country": "EG",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 1240,
+          "target": 20000,
+          "shortfall": 18760,
+          "verified": 910,
+          "weak": 330
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 818,
+          "target": 20000,
+          "shortfall": 19182,
+          "verified": 534,
+          "weak": 284
+        },
+        {
+          "type": "surname",
+          "records": 2169,
+          "target": 20000,
+          "shortfall": 17831,
+          "verified": 1842,
+          "weak": 327
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 941,
+      "totalRows": 4227
+    },
+    {
+      "country": "MU",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 452,
+          "target": 3000,
+          "shortfall": 2548,
+          "verified": 134,
+          "weak": 318
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 342,
+          "target": 3000,
+          "shortfall": 2658,
+          "verified": 134,
+          "weak": 208
+        },
+        {
+          "type": "surname",
+          "records": 494,
+          "target": 3000,
+          "shortfall": 2506,
+          "verified": 114,
+          "weak": 380
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 906,
+      "totalRows": 1288
+    },
+    {
+      "country": "SI",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 4376,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 4252,
+          "weak": 124
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 4497,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 4435,
+          "weak": 62
+        },
+        {
+          "type": "surname",
+          "records": 31124,
+          "target": 3000,
+          "shortfall": 0,
+          "verified": 30412,
+          "weak": 712
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 898,
+      "totalRows": 39997
+    },
+    {
+      "country": "SY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 707,
+          "target": 7500,
+          "shortfall": 6793,
+          "verified": 358,
+          "weak": 349
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 385,
+          "target": 7500,
+          "shortfall": 7115,
+          "verified": 259,
+          "weak": 126
+        },
+        {
+          "type": "surname",
+          "records": 897,
+          "target": 7500,
+          "shortfall": 6603,
+          "verified": 497,
+          "weak": 400
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 875,
+      "totalRows": 1989
+    },
+    {
+      "country": "BF",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 406,
+          "target": 7500,
+          "shortfall": 7094,
+          "verified": 2,
+          "weak": 404
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 215,
+          "target": 7500,
+          "shortfall": 7285,
+          "verified": 2,
+          "weak": 213
+        },
+        {
+          "type": "surname",
+          "records": 238,
+          "target": 7500,
+          "shortfall": 7262,
+          "verified": 1,
+          "weak": 237
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 854,
+      "totalRows": 859
+    },
+    {
+      "country": "MA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 358,
+          "target": 7500,
+          "shortfall": 7142,
+          "verified": 36,
+          "weak": 322
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 226,
+          "target": 7500,
+          "shortfall": 7274,
+          "verified": 24,
+          "weak": 202
+        },
+        {
+          "type": "surname",
+          "records": 331,
+          "target": 7500,
+          "shortfall": 7169,
+          "verified": 28,
+          "weak": 303
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 827,
+      "totalRows": 915
+    },
+    {
+      "country": "IR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 335,
+          "target": 10000,
+          "shortfall": 9665,
+          "verified": 36,
+          "weak": 299
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 131,
+          "target": 10000,
+          "shortfall": 9869,
+          "verified": 17,
+          "weak": 114
+        },
+        {
+          "type": "surname",
+          "records": 415,
+          "target": 10000,
+          "shortfall": 9585,
+          "verified": 21,
+          "weak": 394
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 807,
+      "totalRows": 881
+    },
+    {
+      "country": "TN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 321,
+          "target": 7500,
+          "shortfall": 7179,
+          "verified": 26,
+          "weak": 295
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 218,
+          "target": 7500,
+          "shortfall": 7282,
+          "verified": 22,
+          "weak": 196
+        },
+        {
+          "type": "surname",
+          "records": 270,
+          "target": 7500,
+          "shortfall": 7230,
+          "verified": 29,
+          "weak": 241
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 732,
+      "totalRows": 809
+    },
+    {
+      "country": "KR",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 36460,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 36103,
+          "weak": 357
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 28916,
+          "target": 10000,
+          "shortfall": 0,
+          "verified": 28693,
+          "weak": 223
+        },
+        {
+          "type": "surname",
+          "records": 296,
+          "target": 350,
+          "shortfall": 54,
+          "verified": 189,
+          "weak": 107
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 687,
+      "totalRows": 65672
+    },
+    {
+      "country": "DZ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 409,
+          "target": 7500,
+          "shortfall": 7091,
+          "verified": 179,
+          "weak": 230
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 305,
+          "target": 7500,
+          "shortfall": 7195,
+          "verified": 120,
+          "weak": 185
+        },
+        {
+          "type": "surname",
+          "records": 428,
+          "target": 7500,
+          "shortfall": 7072,
+          "verified": 172,
+          "weak": 256
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 671,
+      "totalRows": 1142
+    },
+    {
+      "country": "IQ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 981,
+          "target": 7500,
+          "shortfall": 6519,
+          "verified": 684,
+          "weak": 297
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 485,
+          "target": 7500,
+          "shortfall": 7015,
+          "verified": 334,
+          "weak": 151
+        },
+        {
+          "type": "surname",
+          "records": 1182,
+          "target": 7500,
+          "shortfall": 6318,
+          "verified": 1022,
+          "weak": 160
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 608,
+      "totalRows": 2648
+    },
+    {
+      "country": "JO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 389,
+          "target": 7500,
+          "shortfall": 7111,
+          "verified": 167,
+          "weak": 222
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 218,
+          "target": 7500,
+          "shortfall": 7282,
+          "verified": 105,
+          "weak": 113
+        },
+        {
+          "type": "surname",
+          "records": 386,
+          "target": 7500,
+          "shortfall": 7114,
+          "verified": 132,
+          "weak": 254
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 589,
+      "totalRows": 993
+    },
+    {
+      "country": "BI",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 295,
+          "target": 7500,
+          "shortfall": 7205,
+          "verified": 7,
+          "weak": 288
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 128,
+          "target": 7500,
+          "shortfall": 7372,
+          "verified": 6,
+          "weak": 122
+        },
+        {
+          "type": "surname",
+          "records": 144,
+          "target": 7500,
+          "shortfall": 7356,
+          "verified": 4,
+          "weak": 140
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 550,
+      "totalRows": 567
+    },
+    {
+      "country": "BW",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 246,
+          "target": 3000,
+          "shortfall": 2754,
+          "verified": 34,
+          "weak": 212
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 172,
+          "target": 3000,
+          "shortfall": 2828,
+          "verified": 29,
+          "weak": 143
+        },
+        {
+          "type": "surname",
+          "records": 204,
+          "target": 3000,
+          "shortfall": 2796,
+          "verified": 23,
+          "weak": 181
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 536,
+      "totalRows": 622
+    },
+    {
+      "country": "AF",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 259,
+          "target": 7500,
+          "shortfall": 7241,
+          "verified": 5,
+          "weak": 254
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 84,
+          "target": 7500,
+          "shortfall": 7416,
+          "verified": 3,
+          "weak": 81
+        },
+        {
+          "type": "surname",
+          "records": 173,
+          "target": 7500,
+          "shortfall": 7327,
+          "verified": 14,
+          "weak": 159
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 494,
+      "totalRows": 516
+    },
+    {
+      "country": "TM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 164,
+          "target": 3000,
+          "shortfall": 2836,
+          "verified": 4,
+          "weak": 160
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 55,
+          "target": 3000,
+          "shortfall": 2945,
+          "verified": 4,
+          "weak": 51
+        },
+        {
+          "type": "surname",
+          "records": 196,
+          "target": 3000,
+          "shortfall": 2804,
+          "verified": 3,
+          "weak": 193
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 404,
+      "totalRows": 415
+    },
+    {
+      "country": "BD",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 194,
+          "target": 20000,
+          "shortfall": 19806,
+          "verified": 7,
+          "weak": 187
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 90,
+          "target": 20000,
+          "shortfall": 19910,
+          "verified": 1,
+          "weak": 89
+        },
+        {
+          "type": "surname",
+          "records": 145,
+          "target": 20000,
+          "shortfall": 19855,
+          "verified": 28,
+          "weak": 117
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 393,
+      "totalRows": 429
+    },
+    {
+      "country": "KW",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 140,
+          "target": 3000,
+          "shortfall": 2860,
+          "verified": 7,
+          "weak": 133
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 69,
+          "target": 3000,
+          "shortfall": 2931,
+          "verified": 5,
+          "weak": 64
+        },
+        {
+          "type": "surname",
+          "records": 130,
+          "target": 3000,
+          "shortfall": 2870,
+          "verified": 11,
+          "weak": 119
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 316,
+      "totalRows": 339
+    },
+    {
+      "country": "SA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 660,
+          "target": 7500,
+          "shortfall": 6840,
+          "verified": 561,
+          "weak": 99
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 338,
+          "target": 7500,
+          "shortfall": 7162,
+          "verified": 280,
+          "weak": 58
+        },
+        {
+          "type": "surname",
+          "records": 1000,
+          "target": 7500,
+          "shortfall": 6500,
+          "verified": 854,
+          "weak": 146
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 303,
+      "totalRows": 1998
+    },
+    {
+      "country": "BH",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 160,
+          "target": 3000,
+          "shortfall": 2840,
+          "verified": 17,
+          "weak": 143
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 88,
+          "target": 3000,
+          "shortfall": 2912,
+          "verified": 14,
+          "weak": 74
+        },
+        {
+          "type": "surname",
+          "records": 88,
+          "target": 3000,
+          "shortfall": 2912,
+          "verified": 14,
+          "weak": 74
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 291,
+      "totalRows": 336
+    },
+    {
+      "country": "QA",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 152,
+          "target": 3000,
+          "shortfall": 2848,
+          "verified": 5,
+          "weak": 147
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 45,
+          "target": 3000,
+          "shortfall": 2955,
+          "verified": 5,
+          "weak": 40
+        },
+        {
+          "type": "surname",
+          "records": 91,
+          "target": 3000,
+          "shortfall": 2909,
+          "verified": 3,
+          "weak": 88
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 275,
+      "totalRows": 288
+    },
+    {
+      "country": "AE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 135,
+          "target": 7500,
+          "shortfall": 7365,
+          "verified": 33,
+          "weak": 102
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 87,
+          "target": 7500,
+          "shortfall": 7413,
+          "verified": 23,
+          "weak": 64
+        },
+        {
+          "type": "surname",
+          "records": 116,
+          "target": 7500,
+          "shortfall": 7384,
+          "verified": 37,
+          "weak": 79
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 245,
+      "totalRows": 338
+    },
+    {
+      "country": "YE",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 439,
+          "target": 7500,
+          "shortfall": 7061,
+          "verified": 330,
+          "weak": 109
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 179,
+          "target": 7500,
+          "shortfall": 7321,
+          "verified": 125,
+          "weak": 54
+        },
+        {
+          "type": "surname",
+          "records": 610,
+          "target": 7500,
+          "shortfall": 6890,
+          "verified": 553,
+          "weak": 57
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 220,
+      "totalRows": 1228
+    },
+    {
+      "country": "SD",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 524,
+          "target": 10000,
+          "shortfall": 9476,
+          "verified": 426,
+          "weak": 98
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 295,
+          "target": 10000,
+          "shortfall": 9705,
+          "verified": 238,
+          "weak": 57
+        },
+        {
+          "type": "surname",
+          "records": 552,
+          "target": 10000,
+          "shortfall": 9448,
+          "verified": 509,
+          "weak": 43
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 198,
+      "totalRows": 1371
+    },
+    {
+      "country": "GL",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 301,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 227,
+          "weak": 74
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 270,
+          "target": 300,
+          "shortfall": 30,
+          "verified": 231,
+          "weak": 39
+        },
+        {
+          "type": "surname",
+          "records": 339,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 262,
+          "weak": 77
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 190,
+      "totalRows": 910
+    },
+    {
+      "country": "BN",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 135,
+          "target": 1000,
+          "shortfall": 865,
+          "verified": 57,
+          "weak": 78
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 88,
+          "target": 1000,
+          "shortfall": 912,
+          "verified": 53,
+          "weak": 35
+        },
+        {
+          "type": "surname",
+          "records": 112,
+          "target": 1000,
+          "shortfall": 888,
+          "verified": 49,
+          "weak": 63
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 176,
+      "totalRows": 335
+    },
+    {
+      "country": "LY",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 319,
+          "target": 3000,
+          "shortfall": 2681,
+          "verified": 262,
+          "weak": 57
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 177,
+          "target": 3000,
+          "shortfall": 2823,
+          "verified": 148,
+          "weak": 29
+        },
+        {
+          "type": "surname",
+          "records": 349,
+          "target": 3000,
+          "shortfall": 2651,
+          "verified": 318,
+          "weak": 31
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 117,
+      "totalRows": 845
+    },
+    {
+      "country": "DJ",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 56,
+          "target": 3000,
+          "shortfall": 2944,
+          "verified": 6,
+          "weak": 50
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 27,
+          "target": 3000,
+          "shortfall": 2973,
+          "verified": 3,
+          "weak": 24
+        },
+        {
+          "type": "surname",
+          "records": 36,
+          "target": 3000,
+          "shortfall": 2964,
+          "verified": 6,
+          "weak": 30
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 104,
+      "totalRows": 119
+    },
+    {
+      "country": "FO",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 992,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 956,
+          "weak": 36
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 1040,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 1031,
+          "weak": 9
+        },
+        {
+          "type": "surname",
+          "records": 2041,
+          "target": 300,
+          "shortfall": 0,
+          "verified": 1996,
+          "weak": 45
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 90,
+      "totalRows": 4073
+    },
+    {
+      "country": "OM",
+      "cohorts": [
+        {
+          "type": "given_name",
+          "gender": "male",
+          "records": 139,
+          "target": 3000,
+          "shortfall": 2861,
+          "verified": 90,
+          "weak": 49
+        },
+        {
+          "type": "given_name",
+          "gender": "female",
+          "records": 63,
+          "target": 3000,
+          "shortfall": 2937,
+          "verified": 51,
+          "weak": 12
+        },
+        {
+          "type": "surname",
+          "records": 116,
+          "target": 3000,
+          "shortfall": 2884,
+          "verified": 103,
+          "weak": 13
+        }
+      ],
+      "weakOnly": false,
+      "weakRows": 74,
+      "totalRows": 318
+    }
+  ]
+}

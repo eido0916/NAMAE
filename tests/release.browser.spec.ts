@@ -4,13 +4,18 @@ const base = process.env.NAMAE_PREVIEW_URL;
 test.skip(!base, "Set NAMAE_PREVIEW_URL to a built release");
 
 test("static release leaves unattested Japanese names unranked", async ({ page }) => {
-  for (const name of ["いまぬえる", "井沼エル"]) {
-    await page.goto(base + "/name/");
-    await page.locator("#name").fill(name);
-    await page.locator(".form-card button[type=submit]").click();
-    await expect(page.locator(".rank strong")).toHaveText("データ未収録");
-    await expect(page.locator(".match-card-interactive")).toHaveCount(0);
-  }
+  await page.goto(base + "/name/");
+  await page.locator("#name").fill("いまぬえる");
+  await page.locator(".form-card button[type=submit]").click();
+  await expect(page.locator(".rank strong")).toHaveText("データ未収録");
+  await expect(page.locator(".match-card-interactive")).toHaveCount(0);
+});
+
+test("static release asks for a reading when a Japanese spelling is unknown", async ({ page }) => {
+  await page.goto(base + "/name/");
+  await page.locator("#name").fill("井沼エル");
+  await page.locator(".form-card button[type=submit]").click();
+  await expect(page.locator('.form-card [role="alert"]')).toHaveText("名前の読み方をひらがなで入力してください。");
 });
 
 test("reviewed abbreviations and administrative labels have no name rank", async ({ page }) => {
@@ -39,12 +44,12 @@ test("reviewed abbreviations and administrative labels have no name rank", async
   }
 });
 
-test("Japanese names verified in municipal birth statistics are searchable without source clutter", async ({ page }) => {
+test("Japanese given-name readings are searchable without source clutter", async ({ page }) => {
   await page.goto(base + "/name/");
   await page.locator('.gender-options label:has(input[value="female"])').click();
-  await page.locator("#name").fill("陽葵");
+  await page.locator("#name").fill("ひまり");
   await page.locator(".form-card button[type=submit]").click();
-  await expect(page.locator(".original h2")).toHaveText("陽葵");
+  await expect(page.locator(".original h2")).toHaveText("ひまり");
   await expect(page.locator(".original")).not.toContainText("船橋市");
   await expect(page.locator(".rank strong")).toContainText("#");
 });
@@ -169,7 +174,7 @@ test("static release finds names, compares list positions and saves an image", a
   await expect(dialog).toBeVisible();
   await expect(dialog).not.toContainText("データの誤りを報告する方法");
   await expect(dialog.locator(".detail-report")).toContainText("⚑ 誤りを報告");
-  await expect(dialog.locator(".detail-report a")).toHaveAttribute("href", "/NAMAE/sources/#corrections");
+  await expect(dialog.locator(".detail-report a")).toHaveAttribute("href", /^(?:\/NAMAE)?\/sources\/#corrections$/);
   expect(fetched).not.toContain("/api/name-details");
   await page.keyboard.press("Escape");
   const download = page.waitForEvent("download");

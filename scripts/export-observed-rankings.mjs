@@ -9,6 +9,9 @@ import { pathToFileURL } from 'node:url';
 import { buildObservedDataset } from './observed-ranking-dataset.mjs';
 import { writeDataFile } from './write-data-file.mjs';
 import { publicManifestVersion } from './public-manifest-version.mjs';
+import { unsupportedJapaneseGivenSpellings } from './japanese-surname-evidence.mjs';
+import { confirmedWikidataFamilyNameMislinks } from './wikidata-family-name-mislinks.mjs';
+import { nativeNameKey } from '../src/lib/native-name-policy.mjs';
 
 export function exportObservedRankings(root, outputRoot, { entries, writeCoverage = true } = {}) {
   const db = entries ? undefined : new DatabaseSync(join(root, 'data/namae.sqlite'), { readOnly: true });
@@ -21,14 +24,39 @@ export function exportObservedRankings(root, outputRoot, { entries, writeCoverag
   }
   const manifest = [];
   const coverage = [];
+  const japaneseSurnameOnly = unsupportedJapaneseGivenSpellings(root);
+  const confirmedMislinks = confirmedWikidataFamilyNameMislinks(root);
   for (const row of entries ?? db.prepare('SELECT * FROM reference_datasets ORDER BY country,type').all()) {
     const original = JSON.parse(gunzipSync(readFileSync(join(labelRoot, 'observed-name-rankings', row.country + '-' + row.type + '.json.gz'))));
     if (original.country !== row.country || original.type !== row.type || !original.query.includes('SELECT DISTINCT ?person ?name') || !original.query.includes('wdt:P31 wd:Q5')) throw Error('Invalid people snapshot');
     const meta = { ...(row.meta_json ? JSON.parse(row.meta_json) : { country: row.country, type: row.type }),
       evidenceRanking: { sourceUrl: 'https://query.wikidata.org/#' + encodeURIComponent(original.query), asOf: original.retrievedAt.slice(0, 10) } };
-    const ranked = buildObservedRanks(original.bindings, labels, row.country, row.type, { nativeLabels: true }).map(record => ({
-      ...record, evidenceRank: { ...record.evidenceRank, asOf: original.retrievedAt.slice(0, 10), sourceId: 'wikidata-observed-name-counts' },
-    }));
+    const unfiltered = buildObservedRanks(original.bindings, labels, row.country, row.type, { nativeLabels: true });
+    const ranked = unfiltered
+      .filter(record => {
+        if (row.type !== 'given_name' || record.evidenceRank.observedPeople !== 1) return true;
+        if (row.country === 'JP') return !japaneseSurnameOnly.has(record.name.normalize('NFKC'));
+        const entities = confirmedMislinks.get(row.country)?.get(`${record.gender}|${nativeNameKey(record.name)}`);
+        return !entities || !record.entities.length || !record.entities.every(id => entities.has(id));
+      })
+      .map(record => ({
+        ...record, evidenceRank: { ...record.evidenceRank, asOf: original.retrievedAt.slice(0, 10), sourceId: 'wikidata-observed-name-counts' },
+      }));
+    if (ranked.length !== unfiltered.length && row.type === 'given_name')
+      for (const gender of ['male', 'female']) {
+        const cohort = ranked.filter(record => record.gender === gender);
+        const ties = new Map();
+        for (const record of cohort)
+          ties.set(record.evidenceRank.observedPeople, (ties.get(record.evidenceRank.observedPeople) ?? 0) + 1);
+        let rank = 0;
+        let previous = -1;
+        cohort.forEach((record, index) => {
+          const count = record.evidenceRank.observedPeople;
+          if (count !== previous) rank = index + 1;
+          previous = count;
+          Object.assign(record.evidenceRank, { rank, totalNames: cohort.length, tiedNames: ties.get(count) });
+        });
+      }
     const dataset = buildObservedDataset(meta, ranked);
     const chunks = [];
     for (const gender of row.type === 'surname' ? [undefined] : ['male', 'female']) {

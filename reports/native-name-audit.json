@@ -2339,18 +2339,23 @@
       "name": "パキスタン",
       "given_name": {
         "total": 26,
-        "native": 2,
-        "unresolved": 24,
+        "native": 26,
+        "unresolved": 0,
         "examples": [
-          "فاطمة",
-          "مريم"
+          "Ishaq",
+          "Akram",
+          "Faiz"
         ]
       },
       "surname": {
         "total": 3,
-        "native": 0,
-        "unresolved": 3,
-        "examples": []
+        "native": 3,
+        "unresolved": 0,
+        "examples": [
+          "Akhtar",
+          "Deen",
+          "Ayaz"
+        ]
       }
     },
     {

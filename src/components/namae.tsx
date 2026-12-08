@@ -13,6 +13,7 @@ import {
   useState,
   type ReactNode,
   type FormEvent,
+  type CSSProperties,
 } from "react";
 import {
   diagnose,
@@ -23,6 +24,7 @@ import {
   getInputNameCandidates,
   getSurnameRecord,
   hasReferenceName,
+  resolveJapaneseAppGivenNameReading,
 } from "@/lib/engine";
 import { loadAppInputName, loadDiagnosisData, loadInputData, loadInputReferenceName } from "@/lib/data-loader";
 import { saveResult, shareResult } from "@/lib/share";
@@ -32,6 +34,7 @@ import { NameDetailsDialog } from "./name-details";
 import { countryNativeNames, formatEquivalentRank, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
 import { getRankingScopeCopy } from "@/lib/ranking-scope-copy";
 import { withBasePath } from "@/lib/base-path";
+import { getCountryCardTheme } from "@/lib/country-card-theme";
 const ResultContext = createContext<{
   result: Diagnosis | null;
   setResult: (value: Diagnosis) => void;
@@ -193,7 +196,7 @@ function NameForm({ initialType }: { initialType: NameType }) {
     try {
       setError("");
       await loadInputData(type, sourceCountry, rankingScope);
-      const input: DiagnosisInput = {
+      const requestedInput: DiagnosisInput = {
         sourceCountry,
         rankingScope,
         name,
@@ -201,6 +204,13 @@ function NameForm({ initialType }: { initialType: NameType }) {
         destinationCountries,
         ...(type === "given_name" ? { gender } : {}),
       };
+      const reading = readingOnlyInput ? resolveJapaneseAppGivenNameReading(requestedInput) : undefined;
+      if (readingOnlyInput && !reading) {
+        setError('名前の読み方をひらがなで入力してください。');
+        return;
+      }
+      const input = reading ? { ...requestedInput, name: reading } : requestedInput;
+      if (reading && reading !== name) setName(reading);
       await loadAppInputName(input);
       const candidates = readingOnlyInput ? [] : getInputNameCandidates(input);
       if (candidates.length > 1) {
@@ -208,7 +218,7 @@ function NameForm({ initialType }: { initialType: NameType }) {
         setError("同じ表記に複数の名前が対応します。現地表記を選んでください。");
         return;
       }
-      await loadInputReferenceName(type, name, type === "given_name" ? gender : undefined, sourceCountry, rankingScope);
+      await loadInputReferenceName(type, input.name, type === "given_name" ? gender : undefined, sourceCountry, rankingScope);
       const givenNameRecord =
         type === "given_name" ? getNameRecord(input) : undefined;
       let surnameRecord: ReturnType<typeof getSurnameRecord>;
@@ -218,24 +228,24 @@ function NameForm({ initialType }: { initialType: NameType }) {
       ) {
         await loadInputData("surname", sourceCountry, rankingScope);
         await loadAppInputName({ ...input, type: "surname", reading: undefined });
-        surnameRecord = getSurnameRecord(name, sourceCountry, rankingScope);
+        surnameRecord = getSurnameRecord(input.name, sourceCountry, rankingScope);
       }
       const sourceRecord =
         surnameRecord ??
-        (type === "surname" ? getSurnameRecord(name, sourceCountry, rankingScope) : givenNameRecord);
+        (type === "surname" ? getSurnameRecord(input.name, sourceCountry, rankingScope) : givenNameRecord);
       await loadDiagnosisData(
         surnameRecord ? "surname" : type,
         destinationCountries,
         sourceRecord?.rank,
         sourceRecord?.gender ?? gender,
-        name,
+        input.name,
         sourceCountry,
         input.rankingScope,
         sourceRecord?.totalEntries,
       );
       const result = surnameRecord
         ? {
-            ...diagnose({ name, type: "surname", sourceCountry, destinationCountries, rankingScope }),
+            ...diagnose({ name: input.name, type: "surname", sourceCountry, destinationCountries, rankingScope }),
             autoDetectedFrom: "given_name" as const,
           }
         : diagnose(input);
@@ -254,10 +264,12 @@ function NameForm({ initialType }: { initialType: NameType }) {
   const surname = type === "surname";
   const readingOnlyInput = !surname && sourceCountry === "JP" && rankingScope === "app";
   const nameExamples = useMemo(() => {
+    if (readingOnlyInput && process.env.NEXT_PUBLIC_NAMAE_RELEASE === "1")
+      return gender === "female" ? ["ゆい", "さくら", "ひまり"] : ["はると", "そうた", "ゆうと"];
     if (sourceCountry === "JP" && process.env.NEXT_PUBLIC_NAMAE_RELEASE !== "1")
       return type === "surname" ? ["佐藤", "鈴木", "山田"] : ["じゅん", "れん", "さくら"];
     return dataReady ? getInputExamples(sourceCountry, type, gender === "female" ? "female" : "male", rankingScope) : [];
-  }, [sourceCountry, type, gender, dataReady, rankingScope]);
+  }, [sourceCountry, type, gender, dataReady, rankingScope, readingOnlyInput]);
   const spellingCandidates = readingOnlyInput || busy ? [] : submittedCandidates.length || process.env.NEXT_PUBLIC_NAMAE_RELEASE === "1"
     ? submittedCandidates : dataReady ? getInputNameCandidates({sourceCountry, type, gender, name, rankingScope}) : [];
   return (
@@ -306,6 +318,7 @@ function NameForm({ initialType }: { initialType: NameType }) {
       </div>
       <label className="field-label" htmlFor="name">
         {readingOnlyInput ? "名前の読み方" : surname ? copy.surnameLabel : copy.nameLabel}
+        {readingOnlyInput && <span>ひらがなで入力</span>}
         {!readingOnlyInput && <span>{sourceCountry === "JP" ? "漢字・ひらがな・カタカナ・英字" : copy.scriptHint}</span>}
       </label>
       <input
@@ -346,7 +359,7 @@ function NameForm({ initialType }: { initialType: NameType }) {
               setName(n);
               setSubmittedCandidates([]);
               if (rankingScope === "app") {
-                if (n === "ゆい" || n === "さくら") setGender("female");
+                if (n === "ゆい" || n === "さくら" || n === "ひまり") setGender("female");
                 else if (!surname && sourceCountry === "JP") setGender("male");
               }
               setError("");
@@ -633,11 +646,19 @@ export function Results() {
       <div className="match-grid">
         {result.matches.map(({ country, record, meta, equivalentRank }, i) => {
           const evidence = record.rank === undefined ? record.evidenceRank : undefined;
+          const cardTheme = getCountryCardTheme(country.code);
+          const cardStyle = {
+            animationDelay: `${i * 65}ms`,
+            ...(cardTheme && {
+              '--card-art': `url("${cardTheme.art}")`,
+              ...(cardTheme.plate ? { '--card-plate': `url("${cardTheme.plate}")` } : {}),
+            }),
+          } as CSSProperties;
           return (
           <article
-            className="glass match-card match-card-interactive"
+            className={`glass match-card match-card-interactive${cardTheme ? " country-card-themed" : ""}${cardTheme?.plate ? " country-card-photo" : ""}`}
             key={country.code}
-            style={{ animationDelay: `${i * 65}ms` }}
+            style={cardStyle}
           >
             <div className="match-top">
               <span className="flag">
@@ -672,9 +693,16 @@ export function Results() {
           </article>
           );
         })}
-        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} close={() => setDetailMatch(null)} />}
-        {result.unavailableCountries?.map(({ country, reason }) => (
-          <article className="glass match-card" key={country.code}>
+        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} aliases={detailMatch.record.usageEvidence?.kind === 'published' ? detailMatch.record.aliases : undefined} close={() => setDetailMatch(null)} />}
+        {result.unavailableCountries?.map(({ country, reason }, i) => {
+          const cardTheme = getCountryCardTheme(country.code);
+          const cardStyle = cardTheme ? {
+            animationDelay: `${(result.matches.length + i) * 65}ms`,
+            '--card-art': `url("${cardTheme.art}")`,
+            ...(cardTheme.plate ? { '--card-plate': `url("${cardTheme.plate}")` } : {}),
+          } as CSSProperties : undefined;
+          return (
+          <article className={`glass match-card${cardTheme ? " country-card-themed country-card-unavailable" : ""}${cardTheme?.plate ? " country-card-photo" : ""}`} key={country.code} style={cardStyle}>
             <div className="match-top">
               <Flag code={country.code} label={country.nameJa} />
               <span>{country.nameEn}<small>{countryName(country.code)}</small></span>
@@ -682,7 +710,8 @@ export function Results() {
             <h3>{copy.noData}</h3>
             <p className="match-source">{sourceCountry === "JP" ? reason : copy.noData}</p>
           </article>
-        ))}
+          );
+        })}
         {selectedCountries.length < 8 && (
           <button
             type="button"
