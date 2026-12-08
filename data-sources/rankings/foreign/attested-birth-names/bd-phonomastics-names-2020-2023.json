@@ -1,0 +1,16 @@
+{
+  "country": "BD",
+  "period": "2020-2023",
+  "sourceUrl": "https://ans-names.pitt.edu/ans/article/download/2738/2527",
+  "male": [
+    ["আরিফ", "Arif"], ["ফারহান", "Farhan"], ["সামি", "Sami"], ["আসিফ", "Asif"],
+    ["আয়ান", "Ayaan"], ["ওমর", "Omar"], ["জিদান", "Zidan"], ["রহিম", "Rahim"],
+    ["সালমান", "Salman"], ["ইমরান", "Imran"], ["মাহির", "Mahir"], ["রাফি", "Rafi"],
+    ["হামজা", "Hamza"], ["আদনান", "Adnan"], ["নাইম", "Naim"], ["রাকিব", "Rakib"],
+    ["হাসান", "Hasan"], ["তারেক", "Tareq"], ["জুবায়ের", "Jubayer"], ["সিয়াম", "Siam"]
+  ],
+  "female": [
+    ["ফাতিমা", "Fatima"], ["আয়েশা", "Ayesha"], ["তাসলিমা", "Taslima"], ["সুমাইয়া", "Sumaiya"],
+    ["সামিয়া", "Samia"], ["ফারিয়া", "Faria"], ["জান্নাত", "Jannat"], ["মরিয়ম", "Mariam"]
+  ]
+}

@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { withBasePath } from '@/lib/base-path';
 import { loadNameDetails, collectNameDetails, type NameDetails, type DetailEntity } from '@/lib/name-details';
 import { nameReadingHint } from '@/lib/name-reading.mjs';
+import { sourcedPinyin, wikidataNameSearch, wikipediaNameSearch } from '@/lib/name-detail-search.mjs';
 import { getDetailCopy, getDetailReadingCopy, detailUiLanguage } from '@/lib/detail-copy';
 import { localizedCountryName } from '@/lib/ui-copy';
 import type { CountryConfig, NameType } from '@/lib/types';
@@ -36,8 +37,8 @@ function Entity({ entity, sourceCountry }: { entity: DetailEntity; sourceCountry
     </div>
   </article>;
 }
-export function NameDetailsDialog({ country, sourceCountry, name, type, close }: {
-  country: CountryConfig; sourceCountry: string; name: string; type: NameType; close: () => void;
+export function NameDetailsDialog({ country, sourceCountry, name, type, aliases, close }: {
+  country: CountryConfig; sourceCountry: string; name: string; type: NameType; aliases?: string[]; close: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const copy = getDetailCopy(sourceCountry);
@@ -49,6 +50,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, close }:
   const [attempt, setAttempt] = useState(0);
   const [lookup, setLookup] = useState<NameDetails['lookup']>();
   const hint = nameReadingHint(country.code, name);
+  const pinyin = sourcedPinyin(country.code, aliases);
   const staticRelease = process.env.NEXT_PUBLIC_NAMAE_RELEASE === '1';
   useEffect(() => {
     const element = dialog.current!;
@@ -98,6 +100,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, close }:
     <p className="detail-country"><Image className="country-flag" src={withBasePath(`/flags/${country.code}.svg`)} alt={`${countryName} ${copy.flag}`} width={32} height={32} unoptimized /> {countryName} <small>{country.nameEn}</small></p>
     <h2 id="name-detail-title">{name}</h2>
     {language === 'ja' && details?.reading ? <p className="detail-reading">{readingCopy.reading}: {details.reading.text} <a href={details.reading.source} target="_blank" rel="noopener noreferrer" aria-label={copy.source}>↗</a></p>
+      : pinyin ? <p className="detail-reading">Pinyin: {pinyin}</p>
       : language === 'ja' && hint ? <p className="detail-reading">{readingCopy.hint}: {hint.text}</p>
       : (details || error) && <p className="detail-reading">{readingCopy.missing}</p>}
     {!details && !error && <p role="status">{copy.loading}</p>}
@@ -110,7 +113,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, close }:
       {details.people.length > 0 && <section className="detail-section"><h3>{copy.people}</h3>{details.people.slice(0,3).map((e) => <Entity key={e.id} entity={e} sourceCountry={sourceCountry} />)}</section>}
       {details.characters.length > 0 && <section className="detail-section"><h3>{copy.characters}</h3>{details.characters.slice(0,3).map((e) => <Entity key={e.id} entity={e} sourceCountry={sourceCountry} />)}</section>}
       {!details.people.length && !details.characters.length && !['queued','running','busy','pending','error','background'].includes(lookup?.state ?? '') && <p className="detail-empty">{copy.empty}</p>}
-      {!details.people.length && <p><a href={`https://${language === 'nb' ? 'no' : language.split('-')[0]}.wikipedia.org/w/index.php?title=Special:Search&search=${encodeURIComponent('"'+name+'"')}`} target="_blank" rel="noopener noreferrer">{copy.wikipedia} ↗</a></p>}
+      {!details.people.length && <p><a href={wikipediaNameSearch(country.code, name)} target="_blank" rel="noopener noreferrer">{copy.wikipedia} ↗</a> · <a href={wikidataNameSearch(name)} target="_blank" rel="noopener noreferrer">Wikidata ↗</a></p>}
     </>}
     <p className="detail-report"><a href={withBasePath("/sources/#corrections")}>⚑ {sourceCountry === "JP" ? "誤りを報告" : "Report an issue"}</a></p>
   </dialog>;

@@ -1,0 +1,2 @@
+Flag graphics: Twemoji, Copyright Twitter, Inc. and other contributors, CC BY 4.0.
+https://github.com/jdecked/twemoji

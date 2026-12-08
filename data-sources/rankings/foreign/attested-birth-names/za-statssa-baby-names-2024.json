@@ -1,0 +1,41 @@
+{
+  "country": "ZA",
+  "year": 2024,
+  "sourceUrl": "https://www.statssa.gov.za/publications/P0305/P03052024.pdf",
+  "male": [
+    { "name": "Lethabo", "count": 2791 },
+    { "name": "Lubanzi", "count": 1907 },
+    { "name": "Nkazimulo", "count": 1808 },
+    { "name": "Nkanyezi", "count": 1691 },
+    { "name": "Langelihle", "count": 1555 },
+    { "name": "Lesedi", "count": 1519 },
+    { "name": "Lethokuhle", "count": 1508 },
+    { "name": "Siphosethu", "count": 1484 },
+    { "name": "Junior", "count": 1467 },
+    { "name": "Leano", "count": 1441 }
+  ],
+  "female": [
+    { "name": "Onalerona", "count": 2289 },
+    { "name": "Zanokuhle", "count": 2223 },
+    { "name": "Melokuhle", "count": 2108 },
+    { "name": "Lisakhanya", "count": 2097 },
+    { "name": "Lethabo", "count": 1934 },
+    { "name": "Nkanyezi", "count": 1824 },
+    { "name": "Onthatile", "count": 1765 },
+    { "name": "Lesedi", "count": 1745 },
+    { "name": "Omphile", "count": 1725 },
+    { "name": "Olwemihla", "count": 1591 }
+  ],
+  "surnames": [
+    { "name": "Dlamini", "count": 5928 },
+    { "name": "Ndlovu", "count": 5142 },
+    { "name": "Nkosi", "count": 5038 },
+    { "name": "Khumalo", "count": 4974 },
+    { "name": "Sithole", "count": 4100 },
+    { "name": "Mkhize", "count": 3431 },
+    { "name": "Mokoena", "count": 3385 },
+    { "name": "Mthembu", "count": 3218 },
+    { "name": "Gumede", "count": 3161 },
+    { "name": "Ngcobo", "count": 3117 }
+  ]
+}

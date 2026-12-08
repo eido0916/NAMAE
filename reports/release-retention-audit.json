@@ -1,0 +1,2618 @@
+{
+  "liveUrl": "https://eido0916.github.io/NAMAE/data/manifest.json",
+  "liveVersion": "d39c0cfb3c4a650e",
+  "nextVersion": "fb9344ad9a8aff68",
+  "cohortsChecked": 432,
+  "before": 3593166,
+  "after": 3656647,
+  "severeDrops": [
+    {
+      "cohort": "CN/surname/all",
+      "before": 1493,
+      "after": 826,
+      "change": -667
+    }
+  ],
+  "documentedDrops": [
+    {
+      "cohort": "CN/surname/all",
+      "removed": 667,
+      "reason": "Wikidata labels translating foreign family names into Han characters; audited in reports/chinese-name-label-audit.json"
+    }
+  ],
+  "unexplainedSevereDrops": [],
+  "rows": [
+    {
+      "cohort": "AD/given_name/male",
+      "before": 223,
+      "after": 223,
+      "change": 0
+    },
+    {
+      "cohort": "AD/given_name/female",
+      "before": 167,
+      "after": 167,
+      "change": 0
+    },
+    {
+      "cohort": "AD/surname/all",
+      "before": 373,
+      "after": 373,
+      "change": 0
+    },
+    {
+      "cohort": "AE/given_name/male",
+      "before": 135,
+      "after": 135,
+      "change": 0
+    },
+    {
+      "cohort": "AE/given_name/female",
+      "before": 87,
+      "after": 87,
+      "change": 0
+    },
+    {
+      "cohort": "AE/surname/all",
+      "before": 116,
+      "after": 116,
+      "change": 0
+    },
+    {
+      "cohort": "AF/given_name/male",
+      "before": 259,
+      "after": 259,
+      "change": 0
+    },
+    {
+      "cohort": "AF/given_name/female",
+      "before": 84,
+      "after": 84,
+      "change": 0
+    },
+    {
+      "cohort": "AF/surname/all",
+      "before": 173,
+      "after": 173,
+      "change": 0
+    },
+    {
+      "cohort": "AL/given_name/male",
+      "before": 997,
+      "after": 997,
+      "change": 0
+    },
+    {
+      "cohort": "AL/given_name/female",
+      "before": 473,
+      "after": 473,
+      "change": 0
+    },
+    {
+      "cohort": "AL/surname/all",
+      "before": 1301,
+      "after": 1301,
+      "change": 0
+    },
+    {
+      "cohort": "AM/given_name/male",
+      "before": 182,
+      "after": 182,
+      "change": 0
+    },
+    {
+      "cohort": "AM/given_name/female",
+      "before": 86,
+      "after": 86,
+      "change": 0
+    },
+    {
+      "cohort": "AM/surname/all",
+      "before": 191,
+      "after": 191,
+      "change": 0
+    },
+    {
+      "cohort": "AO/given_name/male",
+      "before": 455,
+      "after": 455,
+      "change": 0
+    },
+    {
+      "cohort": "AO/given_name/female",
+      "before": 315,
+      "after": 315,
+      "change": 0
+    },
+    {
+      "cohort": "AO/surname/all",
+      "before": 521,
+      "after": 521,
+      "change": 0
+    },
+    {
+      "cohort": "AR/given_name/male",
+      "before": 1885,
+      "after": 1883,
+      "change": -2
+    },
+    {
+      "cohort": "AR/given_name/female",
+      "before": 1264,
+      "after": 1267,
+      "change": 3
+    },
+    {
+      "cohort": "AR/surname/all",
+      "before": 10915,
+      "after": 14522,
+      "change": 3607
+    },
+    {
+      "cohort": "AT/given_name/male",
+      "before": 12891,
+      "after": 12891,
+      "change": 0
+    },
+    {
+      "cohort": "AT/given_name/female",
+      "before": 13566,
+      "after": 13566,
+      "change": 0
+    },
+    {
+      "cohort": "AT/surname/all",
+      "before": 22812,
+      "after": 22812,
+      "change": 0
+    },
+    {
+      "cohort": "AU/given_name/male",
+      "before": 22832,
+      "after": 22832,
+      "change": 0
+    },
+    {
+      "cohort": "AU/given_name/female",
+      "before": 33675,
+      "after": 33675,
+      "change": 0
+    },
+    {
+      "cohort": "AU/surname/all",
+      "before": 14454,
+      "after": 14454,
+      "change": 0
+    },
+    {
+      "cohort": "AW/given_name/male",
+      "before": 128,
+      "after": 128,
+      "change": 0
+    },
+    {
+      "cohort": "AW/given_name/female",
+      "before": 48,
+      "after": 48,
+      "change": 0
+    },
+    {
+      "cohort": "AW/surname/all",
+      "before": 97,
+      "after": 97,
+      "change": 0
+    },
+    {
+      "cohort": "AZ/given_name/male",
+      "before": 593,
+      "after": 593,
+      "change": 0
+    },
+    {
+      "cohort": "AZ/given_name/female",
+      "before": 273,
+      "after": 273,
+      "change": 0
+    },
+    {
+      "cohort": "AZ/surname/all",
+      "before": 557,
+      "after": 557,
+      "change": 0
+    },
+    {
+      "cohort": "BA/given_name/male",
+      "before": 496,
+      "after": 496,
+      "change": 0
+    },
+    {
+      "cohort": "BA/given_name/female",
+      "before": 232,
+      "after": 232,
+      "change": 0
+    },
+    {
+      "cohort": "BA/surname/all",
+      "before": 837,
+      "after": 837,
+      "change": 0
+    },
+    {
+      "cohort": "BD/given_name/male",
+      "before": 194,
+      "after": 205,
+      "change": 11
+    },
+    {
+      "cohort": "BD/given_name/female",
+      "before": 90,
+      "after": 98,
+      "change": 8
+    },
+    {
+      "cohort": "BD/surname/all",
+      "before": 145,
+      "after": 145,
+      "change": 0
+    },
+    {
+      "cohort": "BE/given_name/male",
+      "before": 7648,
+      "after": 7648,
+      "change": 0
+    },
+    {
+      "cohort": "BE/given_name/female",
+      "before": 7738,
+      "after": 7737,
+      "change": -1
+    },
+    {
+      "cohort": "BE/surname/all",
+      "before": 108723,
+      "after": 108723,
+      "change": 0
+    },
+    {
+      "cohort": "BF/given_name/male",
+      "before": 406,
+      "after": 406,
+      "change": 0
+    },
+    {
+      "cohort": "BF/given_name/female",
+      "before": 215,
+      "after": 215,
+      "change": 0
+    },
+    {
+      "cohort": "BF/surname/all",
+      "before": 238,
+      "after": 238,
+      "change": 0
+    },
+    {
+      "cohort": "BG/given_name/male",
+      "before": 385,
+      "after": 385,
+      "change": 0
+    },
+    {
+      "cohort": "BG/given_name/female",
+      "before": 223,
+      "after": 223,
+      "change": 0
+    },
+    {
+      "cohort": "BG/surname/all",
+      "before": 675,
+      "after": 675,
+      "change": 0
+    },
+    {
+      "cohort": "BH/given_name/male",
+      "before": 160,
+      "after": 160,
+      "change": 0
+    },
+    {
+      "cohort": "BH/given_name/female",
+      "before": 88,
+      "after": 88,
+      "change": 0
+    },
+    {
+      "cohort": "BH/surname/all",
+      "before": 88,
+      "after": 88,
+      "change": 0
+    },
+    {
+      "cohort": "BI/given_name/male",
+      "before": 295,
+      "after": 295,
+      "change": 0
+    },
+    {
+      "cohort": "BI/given_name/female",
+      "before": 128,
+      "after": 128,
+      "change": 0
+    },
+    {
+      "cohort": "BI/surname/all",
+      "before": 144,
+      "after": 144,
+      "change": 0
+    },
+    {
+      "cohort": "BN/given_name/male",
+      "before": 135,
+      "after": 135,
+      "change": 0
+    },
+    {
+      "cohort": "BN/given_name/female",
+      "before": 88,
+      "after": 88,
+      "change": 0
+    },
+    {
+      "cohort": "BN/surname/all",
+      "before": 112,
+      "after": 112,
+      "change": 0
+    },
+    {
+      "cohort": "BO/given_name/male",
+      "before": 677,
+      "after": 677,
+      "change": 0
+    },
+    {
+      "cohort": "BO/given_name/female",
+      "before": 474,
+      "after": 474,
+      "change": 0
+    },
+    {
+      "cohort": "BO/surname/all",
+      "before": 937,
+      "after": 937,
+      "change": 0
+    },
+    {
+      "cohort": "BR/given_name/male",
+      "before": 61965,
+      "after": 61959,
+      "change": -6
+    },
+    {
+      "cohort": "BR/given_name/female",
+      "before": 73831,
+      "after": 73828,
+      "change": -3
+    },
+    {
+      "cohort": "BR/surname/all",
+      "before": 203408,
+      "after": 203408,
+      "change": 0
+    },
+    {
+      "cohort": "BW/given_name/male",
+      "before": 246,
+      "after": 246,
+      "change": 0
+    },
+    {
+      "cohort": "BW/given_name/female",
+      "before": 172,
+      "after": 172,
+      "change": 0
+    },
+    {
+      "cohort": "BW/surname/all",
+      "before": 204,
+      "after": 204,
+      "change": 0
+    },
+    {
+      "cohort": "BY/given_name/male",
+      "before": 293,
+      "after": 293,
+      "change": 0
+    },
+    {
+      "cohort": "BY/given_name/female",
+      "before": 188,
+      "after": 188,
+      "change": 0
+    },
+    {
+      "cohort": "BY/surname/all",
+      "before": 1362,
+      "after": 1362,
+      "change": 0
+    },
+    {
+      "cohort": "CA/given_name/male",
+      "before": 12913,
+      "after": 12912,
+      "change": -1
+    },
+    {
+      "cohort": "CA/given_name/female",
+      "before": 13879,
+      "after": 13878,
+      "change": -1
+    },
+    {
+      "cohort": "CA/surname/all",
+      "before": 30869,
+      "after": 30869,
+      "change": 0
+    },
+    {
+      "cohort": "CH/given_name/male",
+      "before": 22874,
+      "after": 22874,
+      "change": 0
+    },
+    {
+      "cohort": "CH/given_name/female",
+      "before": 25919,
+      "after": 25918,
+      "change": -1
+    },
+    {
+      "cohort": "CH/surname/all",
+      "before": 32063,
+      "after": 32063,
+      "change": 0
+    },
+    {
+      "cohort": "CL/given_name/male",
+      "before": 76607,
+      "after": 76607,
+      "change": 0
+    },
+    {
+      "cohort": "CL/given_name/female",
+      "before": 128401,
+      "after": 128401,
+      "change": 0
+    },
+    {
+      "cohort": "CL/surname/all",
+      "before": 3260,
+      "after": 3260,
+      "change": 0
+    },
+    {
+      "cohort": "CM/given_name/male",
+      "before": 805,
+      "after": 805,
+      "change": 0
+    },
+    {
+      "cohort": "CM/given_name/female",
+      "before": 660,
+      "after": 660,
+      "change": 0
+    },
+    {
+      "cohort": "CM/surname/all",
+      "before": 868,
+      "after": 868,
+      "change": 0
+    },
+    {
+      "cohort": "CN/given_name/male",
+      "before": 26781,
+      "after": 26271,
+      "change": -510
+    },
+    {
+      "cohort": "CN/given_name/female",
+      "before": 25877,
+      "after": 25525,
+      "change": -352
+    },
+    {
+      "cohort": "CN/surname/all",
+      "before": 1493,
+      "after": 826,
+      "change": -667
+    },
+    {
+      "cohort": "CO/given_name/male",
+      "before": 1644,
+      "after": 1643,
+      "change": -1
+    },
+    {
+      "cohort": "CO/given_name/female",
+      "before": 1315,
+      "after": 1315,
+      "change": 0
+    },
+    {
+      "cohort": "CO/surname/all",
+      "before": 2278,
+      "after": 2278,
+      "change": 0
+    },
+    {
+      "cohort": "CR/given_name/male",
+      "before": 688,
+      "after": 688,
+      "change": 0
+    },
+    {
+      "cohort": "CR/given_name/female",
+      "before": 445,
+      "after": 445,
+      "change": 0
+    },
+    {
+      "cohort": "CR/surname/all",
+      "before": 726,
+      "after": 726,
+      "change": 0
+    },
+    {
+      "cohort": "CU/given_name/male",
+      "before": 839,
+      "after": 839,
+      "change": 0
+    },
+    {
+      "cohort": "CU/given_name/female",
+      "before": 587,
+      "after": 587,
+      "change": 0
+    },
+    {
+      "cohort": "CU/surname/all",
+      "before": 1607,
+      "after": 1607,
+      "change": 0
+    },
+    {
+      "cohort": "CY/given_name/male",
+      "before": 365,
+      "after": 365,
+      "change": 0
+    },
+    {
+      "cohort": "CY/given_name/female",
+      "before": 144,
+      "after": 144,
+      "change": 0
+    },
+    {
+      "cohort": "CY/surname/all",
+      "before": 693,
+      "after": 693,
+      "change": 0
+    },
+    {
+      "cohort": "CZ/given_name/male",
+      "before": 814,
+      "after": 814,
+      "change": 0
+    },
+    {
+      "cohort": "CZ/given_name/female",
+      "before": 738,
+      "after": 738,
+      "change": 0
+    },
+    {
+      "cohort": "CZ/surname/all",
+      "before": 9773,
+      "after": 9773,
+      "change": 0
+    },
+    {
+      "cohort": "DE/given_name/male",
+      "before": 9971,
+      "after": 10103,
+      "change": 132
+    },
+    {
+      "cohort": "DE/given_name/female",
+      "before": 8028,
+      "after": 8156,
+      "change": 128
+    },
+    {
+      "cohort": "DE/surname/all",
+      "before": 76265,
+      "after": 76265,
+      "change": 0
+    },
+    {
+      "cohort": "DJ/given_name/male",
+      "before": 56,
+      "after": 56,
+      "change": 0
+    },
+    {
+      "cohort": "DJ/given_name/female",
+      "before": 27,
+      "after": 27,
+      "change": 0
+    },
+    {
+      "cohort": "DJ/surname/all",
+      "before": 36,
+      "after": 36,
+      "change": 0
+    },
+    {
+      "cohort": "DK/given_name/male",
+      "before": 2494,
+      "after": 2494,
+      "change": 0
+    },
+    {
+      "cohort": "DK/given_name/female",
+      "before": 1698,
+      "after": 1698,
+      "change": 0
+    },
+    {
+      "cohort": "DK/surname/all",
+      "before": 12841,
+      "after": 12841,
+      "change": 0
+    },
+    {
+      "cohort": "DO/given_name/male",
+      "before": 695,
+      "after": 695,
+      "change": 0
+    },
+    {
+      "cohort": "DO/given_name/female",
+      "before": 375,
+      "after": 375,
+      "change": 0
+    },
+    {
+      "cohort": "DO/surname/all",
+      "before": 840,
+      "after": 840,
+      "change": 0
+    },
+    {
+      "cohort": "DZ/given_name/male",
+      "before": 409,
+      "after": 409,
+      "change": 0
+    },
+    {
+      "cohort": "DZ/given_name/female",
+      "before": 305,
+      "after": 305,
+      "change": 0
+    },
+    {
+      "cohort": "DZ/surname/all",
+      "before": 428,
+      "after": 428,
+      "change": 0
+    },
+    {
+      "cohort": "EC/given_name/male",
+      "before": 724,
+      "after": 724,
+      "change": 0
+    },
+    {
+      "cohort": "EC/given_name/female",
+      "before": 521,
+      "after": 521,
+      "change": 0
+    },
+    {
+      "cohort": "EC/surname/all",
+      "before": 1158,
+      "after": 1158,
+      "change": 0
+    },
+    {
+      "cohort": "EE/given_name/male",
+      "before": 2031,
+      "after": 2031,
+      "change": 0
+    },
+    {
+      "cohort": "EE/given_name/female",
+      "before": 1739,
+      "after": 1739,
+      "change": 0
+    },
+    {
+      "cohort": "EE/surname/all",
+      "before": 13753,
+      "after": 13753,
+      "change": 0
+    },
+    {
+      "cohort": "EG/given_name/male",
+      "before": 1240,
+      "after": 1240,
+      "change": 0
+    },
+    {
+      "cohort": "EG/given_name/female",
+      "before": 818,
+      "after": 818,
+      "change": 0
+    },
+    {
+      "cohort": "EG/surname/all",
+      "before": 2169,
+      "after": 2169,
+      "change": 0
+    },
+    {
+      "cohort": "ES/given_name/male",
+      "before": 32954,
+      "after": 32947,
+      "change": -7
+    },
+    {
+      "cohort": "ES/given_name/female",
+      "before": 33402,
+      "after": 33401,
+      "change": -1
+    },
+    {
+      "cohort": "ES/surname/all",
+      "before": 92558,
+      "after": 92558,
+      "change": 0
+    },
+    {
+      "cohort": "ET/given_name/male",
+      "before": 5,
+      "after": 5,
+      "change": 0
+    },
+    {
+      "cohort": "ET/given_name/female",
+      "before": 3,
+      "after": 3,
+      "change": 0
+    },
+    {
+      "cohort": "ET/surname/all",
+      "before": 2,
+      "after": 2,
+      "change": 0
+    },
+    {
+      "cohort": "FI/given_name/male",
+      "before": 11350,
+      "after": 11347,
+      "change": -3
+    },
+    {
+      "cohort": "FI/given_name/female",
+      "before": 14437,
+      "after": 14436,
+      "change": -1
+    },
+    {
+      "cohort": "FI/surname/all",
+      "before": 27377,
+      "after": 27377,
+      "change": 0
+    },
+    {
+      "cohort": "FJ/given_name/male",
+      "before": 319,
+      "after": 319,
+      "change": 0
+    },
+    {
+      "cohort": "FJ/given_name/female",
+      "before": 124,
+      "after": 124,
+      "change": 0
+    },
+    {
+      "cohort": "FJ/surname/all",
+      "before": 446,
+      "after": 446,
+      "change": 0
+    },
+    {
+      "cohort": "FO/given_name/male",
+      "before": 992,
+      "after": 992,
+      "change": 0
+    },
+    {
+      "cohort": "FO/given_name/female",
+      "before": 1040,
+      "after": 1040,
+      "change": 0
+    },
+    {
+      "cohort": "FO/surname/all",
+      "before": 2041,
+      "after": 2041,
+      "change": 0
+    },
+    {
+      "cohort": "FR/given_name/male",
+      "before": 26056,
+      "after": 26047,
+      "change": -9
+    },
+    {
+      "cohort": "FR/given_name/female",
+      "before": 28791,
+      "after": 28786,
+      "change": -5
+    },
+    {
+      "cohort": "FR/surname/all",
+      "before": 246332,
+      "after": 246332,
+      "change": 0
+    },
+    {
+      "cohort": "GB/given_name/male",
+      "before": 21591,
+      "after": 21547,
+      "change": -44
+    },
+    {
+      "cohort": "GB/given_name/female",
+      "before": 25386,
+      "after": 25372,
+      "change": -14
+    },
+    {
+      "cohort": "GB/surname/all",
+      "before": 81545,
+      "after": 81545,
+      "change": 0
+    },
+    {
+      "cohort": "GE/given_name/male",
+      "before": 255,
+      "after": 255,
+      "change": 0
+    },
+    {
+      "cohort": "GE/given_name/female",
+      "before": 110,
+      "after": 110,
+      "change": 0
+    },
+    {
+      "cohort": "GE/surname/all",
+      "before": 2068,
+      "after": 2068,
+      "change": 0
+    },
+    {
+      "cohort": "GG/given_name/male",
+      "before": 158,
+      "after": 158,
+      "change": 0
+    },
+    {
+      "cohort": "GG/given_name/female",
+      "before": 78,
+      "after": 78,
+      "change": 0
+    },
+    {
+      "cohort": "GG/surname/all",
+      "before": 216,
+      "after": 216,
+      "change": 0
+    },
+    {
+      "cohort": "GH/given_name/male",
+      "before": 721,
+      "after": 721,
+      "change": 0
+    },
+    {
+      "cohort": "GH/given_name/female",
+      "before": 512,
+      "after": 511,
+      "change": -1
+    },
+    {
+      "cohort": "GH/surname/all",
+      "before": 1047,
+      "after": 1047,
+      "change": 0
+    },
+    {
+      "cohort": "GI/given_name/male",
+      "before": 183,
+      "after": 183,
+      "change": 0
+    },
+    {
+      "cohort": "GI/given_name/female",
+      "before": 57,
+      "after": 57,
+      "change": 0
+    },
+    {
+      "cohort": "GI/surname/all",
+      "before": 219,
+      "after": 219,
+      "change": 0
+    },
+    {
+      "cohort": "GL/given_name/male",
+      "before": 301,
+      "after": 301,
+      "change": 0
+    },
+    {
+      "cohort": "GL/given_name/female",
+      "before": 270,
+      "after": 270,
+      "change": 0
+    },
+    {
+      "cohort": "GL/surname/all",
+      "before": 339,
+      "after": 339,
+      "change": 0
+    },
+    {
+      "cohort": "GQ/given_name/male",
+      "before": 278,
+      "after": 278,
+      "change": 0
+    },
+    {
+      "cohort": "GQ/given_name/female",
+      "before": 117,
+      "after": 117,
+      "change": 0
+    },
+    {
+      "cohort": "GQ/surname/all",
+      "before": 214,
+      "after": 214,
+      "change": 0
+    },
+    {
+      "cohort": "GR/given_name/male",
+      "before": 544,
+      "after": 544,
+      "change": 0
+    },
+    {
+      "cohort": "GR/given_name/female",
+      "before": 380,
+      "after": 380,
+      "change": 0
+    },
+    {
+      "cohort": "GR/surname/all",
+      "before": 1079,
+      "after": 1079,
+      "change": 0
+    },
+    {
+      "cohort": "GT/given_name/male",
+      "before": 502,
+      "after": 502,
+      "change": 0
+    },
+    {
+      "cohort": "GT/given_name/female",
+      "before": 370,
+      "after": 370,
+      "change": 0
+    },
+    {
+      "cohort": "GT/surname/all",
+      "before": 623,
+      "after": 623,
+      "change": 0
+    },
+    {
+      "cohort": "HK/given_name/male",
+      "before": 475,
+      "after": 475,
+      "change": 0
+    },
+    {
+      "cohort": "HK/given_name/female",
+      "before": 469,
+      "after": 469,
+      "change": 0
+    },
+    {
+      "cohort": "HK/surname/all",
+      "before": 406,
+      "after": 406,
+      "change": 0
+    },
+    {
+      "cohort": "HN/given_name/male",
+      "before": 439,
+      "after": 439,
+      "change": 0
+    },
+    {
+      "cohort": "HN/given_name/female",
+      "before": 191,
+      "after": 191,
+      "change": 0
+    },
+    {
+      "cohort": "HN/surname/all",
+      "before": 422,
+      "after": 422,
+      "change": 0
+    },
+    {
+      "cohort": "HR/given_name/male",
+      "before": 777,
+      "after": 777,
+      "change": 0
+    },
+    {
+      "cohort": "HR/given_name/female",
+      "before": 524,
+      "after": 524,
+      "change": 0
+    },
+    {
+      "cohort": "HR/surname/all",
+      "before": 2761,
+      "after": 2761,
+      "change": 0
+    },
+    {
+      "cohort": "HT/given_name/male",
+      "before": 526,
+      "after": 526,
+      "change": 0
+    },
+    {
+      "cohort": "HT/given_name/female",
+      "before": 296,
+      "after": 296,
+      "change": 0
+    },
+    {
+      "cohort": "HT/surname/all",
+      "before": 784,
+      "after": 784,
+      "change": 0
+    },
+    {
+      "cohort": "HU/given_name/male",
+      "before": 1569,
+      "after": 1569,
+      "change": 0
+    },
+    {
+      "cohort": "HU/given_name/female",
+      "before": 1043,
+      "after": 1043,
+      "change": 0
+    },
+    {
+      "cohort": "HU/surname/all",
+      "before": 11396,
+      "after": 11396,
+      "change": 0
+    },
+    {
+      "cohort": "ID/given_name/male",
+      "before": 2206,
+      "after": 2215,
+      "change": 9
+    },
+    {
+      "cohort": "ID/given_name/female",
+      "before": 1727,
+      "after": 1737,
+      "change": 10
+    },
+    {
+      "cohort": "ID/surname/all",
+      "before": 3466,
+      "after": 3466,
+      "change": 0
+    },
+    {
+      "cohort": "IE/given_name/male",
+      "before": 3442,
+      "after": 3442,
+      "change": 0
+    },
+    {
+      "cohort": "IE/given_name/female",
+      "before": 4043,
+      "after": 4043,
+      "change": 0
+    },
+    {
+      "cohort": "IE/surname/all",
+      "before": 4096,
+      "after": 4096,
+      "change": 0
+    },
+    {
+      "cohort": "IL/given_name/male",
+      "before": 10016,
+      "after": 10016,
+      "change": 0
+    },
+    {
+      "cohort": "IL/given_name/female",
+      "before": 12985,
+      "after": 12985,
+      "change": 0
+    },
+    {
+      "cohort": "IL/surname/all",
+      "before": 2730,
+      "after": 2730,
+      "change": 0
+    },
+    {
+      "cohort": "IM/given_name/male",
+      "before": 146,
+      "after": 146,
+      "change": 0
+    },
+    {
+      "cohort": "IM/given_name/female",
+      "before": 61,
+      "after": 61,
+      "change": 0
+    },
+    {
+      "cohort": "IM/surname/all",
+      "before": 208,
+      "after": 208,
+      "change": 0
+    },
+    {
+      "cohort": "IN/given_name/male",
+      "before": 26083,
+      "after": 26081,
+      "change": -2
+    },
+    {
+      "cohort": "IN/given_name/female",
+      "before": 25521,
+      "after": 25521,
+      "change": 0
+    },
+    {
+      "cohort": "IN/surname/all",
+      "before": 5238,
+      "after": 5238,
+      "change": 0
+    },
+    {
+      "cohort": "IQ/given_name/male",
+      "before": 981,
+      "after": 981,
+      "change": 0
+    },
+    {
+      "cohort": "IQ/given_name/female",
+      "before": 485,
+      "after": 485,
+      "change": 0
+    },
+    {
+      "cohort": "IQ/surname/all",
+      "before": 1182,
+      "after": 1182,
+      "change": 0
+    },
+    {
+      "cohort": "IR/given_name/male",
+      "before": 335,
+      "after": 335,
+      "change": 0
+    },
+    {
+      "cohort": "IR/given_name/female",
+      "before": 131,
+      "after": 131,
+      "change": 0
+    },
+    {
+      "cohort": "IR/surname/all",
+      "before": 415,
+      "after": 415,
+      "change": 0
+    },
+    {
+      "cohort": "IS/given_name/male",
+      "before": 618,
+      "after": 618,
+      "change": 0
+    },
+    {
+      "cohort": "IS/given_name/female",
+      "before": 332,
+      "after": 332,
+      "change": 0
+    },
+    {
+      "cohort": "IS/surname/all",
+      "before": 496,
+      "after": 496,
+      "change": 0
+    },
+    {
+      "cohort": "IT/given_name/male",
+      "before": 63190,
+      "after": 63188,
+      "change": -2
+    },
+    {
+      "cohort": "IT/given_name/female",
+      "before": 58904,
+      "after": 58903,
+      "change": -1
+    },
+    {
+      "cohort": "IT/surname/all",
+      "before": 44392,
+      "after": 44392,
+      "change": 0
+    },
+    {
+      "cohort": "JE/given_name/male",
+      "before": 205,
+      "after": 213,
+      "change": 8
+    },
+    {
+      "cohort": "JE/given_name/female",
+      "before": 87,
+      "after": 97,
+      "change": 10
+    },
+    {
+      "cohort": "JE/surname/all",
+      "before": 297,
+      "after": 297,
+      "change": 0
+    },
+    {
+      "cohort": "JM/given_name/male",
+      "before": 727,
+      "after": 727,
+      "change": 0
+    },
+    {
+      "cohort": "JM/given_name/female",
+      "before": 486,
+      "after": 486,
+      "change": 0
+    },
+    {
+      "cohort": "JM/surname/all",
+      "before": 987,
+      "after": 987,
+      "change": 0
+    },
+    {
+      "cohort": "JO/given_name/male",
+      "before": 389,
+      "after": 389,
+      "change": 0
+    },
+    {
+      "cohort": "JO/given_name/female",
+      "before": 218,
+      "after": 218,
+      "change": 0
+    },
+    {
+      "cohort": "JO/surname/all",
+      "before": 386,
+      "after": 386,
+      "change": 0
+    },
+    {
+      "cohort": "JP/given_name/male",
+      "before": 7069,
+      "after": 7368,
+      "change": 299
+    },
+    {
+      "cohort": "JP/given_name/female",
+      "before": 2654,
+      "after": 2968,
+      "change": 314
+    },
+    {
+      "cohort": "JP/surname/all",
+      "before": 9749,
+      "after": 9749,
+      "change": 0
+    },
+    {
+      "cohort": "KG/given_name/male",
+      "before": 163,
+      "after": 163,
+      "change": 0
+    },
+    {
+      "cohort": "KG/given_name/female",
+      "before": 82,
+      "after": 82,
+      "change": 0
+    },
+    {
+      "cohort": "KG/surname/all",
+      "before": 333,
+      "after": 333,
+      "change": 0
+    },
+    {
+      "cohort": "KH/given_name/male",
+      "before": 3,
+      "after": 3,
+      "change": 0
+    },
+    {
+      "cohort": "KH/given_name/female",
+      "before": 1,
+      "after": 1,
+      "change": 0
+    },
+    {
+      "cohort": "KH/surname/all",
+      "before": 5,
+      "after": 5,
+      "change": 0
+    },
+    {
+      "cohort": "KR/given_name/male",
+      "before": 4411,
+      "after": 36459,
+      "change": 32048
+    },
+    {
+      "cohort": "KR/given_name/female",
+      "before": 1797,
+      "after": 28915,
+      "change": 27118
+    },
+    {
+      "cohort": "KR/surname/all",
+      "before": 296,
+      "after": 296,
+      "change": 0
+    },
+    {
+      "cohort": "KW/given_name/male",
+      "before": 140,
+      "after": 140,
+      "change": 0
+    },
+    {
+      "cohort": "KW/given_name/female",
+      "before": 69,
+      "after": 69,
+      "change": 0
+    },
+    {
+      "cohort": "KW/surname/all",
+      "before": 130,
+      "after": 130,
+      "change": 0
+    },
+    {
+      "cohort": "KZ/given_name/male",
+      "before": 357,
+      "after": 357,
+      "change": 0
+    },
+    {
+      "cohort": "KZ/given_name/female",
+      "before": 278,
+      "after": 278,
+      "change": 0
+    },
+    {
+      "cohort": "KZ/surname/all",
+      "before": 828,
+      "after": 828,
+      "change": 0
+    },
+    {
+      "cohort": "LB/given_name/male",
+      "before": 494,
+      "after": 494,
+      "change": 0
+    },
+    {
+      "cohort": "LB/given_name/female",
+      "before": 329,
+      "after": 329,
+      "change": 0
+    },
+    {
+      "cohort": "LB/surname/all",
+      "before": 476,
+      "after": 476,
+      "change": 0
+    },
+    {
+      "cohort": "LI/given_name/male",
+      "before": 291,
+      "after": 291,
+      "change": 0
+    },
+    {
+      "cohort": "LI/given_name/female",
+      "before": 180,
+      "after": 180,
+      "change": 0
+    },
+    {
+      "cohort": "LI/surname/all",
+      "before": 312,
+      "after": 312,
+      "change": 0
+    },
+    {
+      "cohort": "LK/given_name/male",
+      "before": 84,
+      "after": 84,
+      "change": 0
+    },
+    {
+      "cohort": "LK/given_name/female",
+      "before": 30,
+      "after": 30,
+      "change": 0
+    },
+    {
+      "cohort": "LK/surname/all",
+      "before": 33,
+      "after": 33,
+      "change": 0
+    },
+    {
+      "cohort": "LT/given_name/male",
+      "before": 762,
+      "after": 762,
+      "change": 0
+    },
+    {
+      "cohort": "LT/given_name/female",
+      "before": 488,
+      "after": 488,
+      "change": 0
+    },
+    {
+      "cohort": "LT/surname/all",
+      "before": 2124,
+      "after": 2124,
+      "change": 0
+    },
+    {
+      "cohort": "LU/given_name/male",
+      "before": 764,
+      "after": 764,
+      "change": 0
+    },
+    {
+      "cohort": "LU/given_name/female",
+      "before": 602,
+      "after": 602,
+      "change": 0
+    },
+    {
+      "cohort": "LU/surname/all",
+      "before": 2757,
+      "after": 2757,
+      "change": 0
+    },
+    {
+      "cohort": "LV/given_name/male",
+      "before": 720,
+      "after": 720,
+      "change": 0
+    },
+    {
+      "cohort": "LV/given_name/female",
+      "before": 548,
+      "after": 548,
+      "change": 0
+    },
+    {
+      "cohort": "LV/surname/all",
+      "before": 2293,
+      "after": 2293,
+      "change": 0
+    },
+    {
+      "cohort": "LY/given_name/male",
+      "before": 319,
+      "after": 319,
+      "change": 0
+    },
+    {
+      "cohort": "LY/given_name/female",
+      "before": 177,
+      "after": 177,
+      "change": 0
+    },
+    {
+      "cohort": "LY/surname/all",
+      "before": 349,
+      "after": 349,
+      "change": 0
+    },
+    {
+      "cohort": "MA/given_name/male",
+      "before": 358,
+      "after": 358,
+      "change": 0
+    },
+    {
+      "cohort": "MA/given_name/female",
+      "before": 226,
+      "after": 226,
+      "change": 0
+    },
+    {
+      "cohort": "MA/surname/all",
+      "before": 331,
+      "after": 331,
+      "change": 0
+    },
+    {
+      "cohort": "MC/given_name/male",
+      "before": 318,
+      "after": 318,
+      "change": 0
+    },
+    {
+      "cohort": "MC/given_name/female",
+      "before": 137,
+      "after": 137,
+      "change": 0
+    },
+    {
+      "cohort": "MC/surname/all",
+      "before": 417,
+      "after": 417,
+      "change": 0
+    },
+    {
+      "cohort": "MD/given_name/male",
+      "before": 530,
+      "after": 530,
+      "change": 0
+    },
+    {
+      "cohort": "MD/given_name/female",
+      "before": 275,
+      "after": 275,
+      "change": 0
+    },
+    {
+      "cohort": "MD/surname/all",
+      "before": 1091,
+      "after": 1091,
+      "change": 0
+    },
+    {
+      "cohort": "ME/given_name/male",
+      "before": 459,
+      "after": 459,
+      "change": 0
+    },
+    {
+      "cohort": "ME/given_name/female",
+      "before": 147,
+      "after": 147,
+      "change": 0
+    },
+    {
+      "cohort": "ME/surname/all",
+      "before": 516,
+      "after": 516,
+      "change": 0
+    },
+    {
+      "cohort": "MK/given_name/male",
+      "before": 126,
+      "after": 126,
+      "change": 0
+    },
+    {
+      "cohort": "MK/given_name/female",
+      "before": 73,
+      "after": 73,
+      "change": 0
+    },
+    {
+      "cohort": "MK/surname/all",
+      "before": 96,
+      "after": 96,
+      "change": 0
+    },
+    {
+      "cohort": "ML/given_name/male",
+      "before": 303,
+      "after": 303,
+      "change": 0
+    },
+    {
+      "cohort": "ML/given_name/female",
+      "before": 123,
+      "after": 123,
+      "change": 0
+    },
+    {
+      "cohort": "ML/surname/all",
+      "before": 255,
+      "after": 255,
+      "change": 0
+    },
+    {
+      "cohort": "MN/given_name/male",
+      "before": 30,
+      "after": 30,
+      "change": 0
+    },
+    {
+      "cohort": "MN/given_name/female",
+      "before": 12,
+      "after": 12,
+      "change": 0
+    },
+    {
+      "cohort": "MN/surname/all",
+      "before": 38,
+      "after": 38,
+      "change": 0
+    },
+    {
+      "cohort": "MO/given_name/male",
+      "before": 66,
+      "after": 66,
+      "change": 0
+    },
+    {
+      "cohort": "MO/given_name/female",
+      "before": 21,
+      "after": 21,
+      "change": 0
+    },
+    {
+      "cohort": "MO/surname/all",
+      "before": 98,
+      "after": 98,
+      "change": 0
+    },
+    {
+      "cohort": "MT/given_name/male",
+      "before": 489,
+      "after": 489,
+      "change": 0
+    },
+    {
+      "cohort": "MT/given_name/female",
+      "before": 364,
+      "after": 364,
+      "change": 0
+    },
+    {
+      "cohort": "MT/surname/all",
+      "before": 511,
+      "after": 511,
+      "change": 0
+    },
+    {
+      "cohort": "MU/given_name/male",
+      "before": 452,
+      "after": 452,
+      "change": 0
+    },
+    {
+      "cohort": "MU/given_name/female",
+      "before": 342,
+      "after": 342,
+      "change": 0
+    },
+    {
+      "cohort": "MU/surname/all",
+      "before": 494,
+      "after": 494,
+      "change": 0
+    },
+    {
+      "cohort": "MV/given_name/male",
+      "before": 0,
+      "after": 0,
+      "change": 0
+    },
+    {
+      "cohort": "MV/given_name/female",
+      "before": 0,
+      "after": 0,
+      "change": 0
+    },
+    {
+      "cohort": "MV/surname/all",
+      "before": 0,
+      "after": 0,
+      "change": 0
+    },
+    {
+      "cohort": "MX/given_name/male",
+      "before": 2064,
+      "after": 2303,
+      "change": 239
+    },
+    {
+      "cohort": "MX/given_name/female",
+      "before": 1901,
+      "after": 2371,
+      "change": 470
+    },
+    {
+      "cohort": "MX/surname/all",
+      "before": 5138,
+      "after": 5138,
+      "change": 0
+    },
+    {
+      "cohort": "MY/given_name/male",
+      "before": 1725,
+      "after": 1723,
+      "change": -2
+    },
+    {
+      "cohort": "MY/given_name/female",
+      "before": 1219,
+      "after": 1214,
+      "change": -5
+    },
+    {
+      "cohort": "MY/surname/all",
+      "before": 1708,
+      "after": 1708,
+      "change": 0
+    },
+    {
+      "cohort": "NG/given_name/male",
+      "before": 2056,
+      "after": 2053,
+      "change": -3
+    },
+    {
+      "cohort": "NG/given_name/female",
+      "before": 1274,
+      "after": 1270,
+      "change": -4
+    },
+    {
+      "cohort": "NG/surname/all",
+      "before": 3335,
+      "after": 3335,
+      "change": 0
+    },
+    {
+      "cohort": "NL/given_name/male",
+      "before": 5456,
+      "after": 5456,
+      "change": 0
+    },
+    {
+      "cohort": "NL/given_name/female",
+      "before": 4137,
+      "after": 4137,
+      "change": 0
+    },
+    {
+      "cohort": "NL/surname/all",
+      "before": 21702,
+      "after": 21702,
+      "change": 0
+    },
+    {
+      "cohort": "NO/given_name/male",
+      "before": 2666,
+      "after": 2663,
+      "change": -3
+    },
+    {
+      "cohort": "NO/given_name/female",
+      "before": 2088,
+      "after": 2085,
+      "change": -3
+    },
+    {
+      "cohort": "NO/surname/all",
+      "before": 121350,
+      "after": 121350,
+      "change": 0
+    },
+    {
+      "cohort": "NP/given_name/male",
+      "before": 23,
+      "after": 23,
+      "change": 0
+    },
+    {
+      "cohort": "NP/given_name/female",
+      "before": 17,
+      "after": 17,
+      "change": 0
+    },
+    {
+      "cohort": "NP/surname/all",
+      "before": 64,
+      "after": 64,
+      "change": 0
+    },
+    {
+      "cohort": "NZ/given_name/male",
+      "before": 3056,
+      "after": 3056,
+      "change": 0
+    },
+    {
+      "cohort": "NZ/given_name/female",
+      "before": 2621,
+      "after": 2621,
+      "change": 0
+    },
+    {
+      "cohort": "NZ/surname/all",
+      "before": 8540,
+      "after": 8540,
+      "change": 0
+    },
+    {
+      "cohort": "OM/given_name/male",
+      "before": 139,
+      "after": 139,
+      "change": 0
+    },
+    {
+      "cohort": "OM/given_name/female",
+      "before": 63,
+      "after": 63,
+      "change": 0
+    },
+    {
+      "cohort": "OM/surname/all",
+      "before": 116,
+      "after": 116,
+      "change": 0
+    },
+    {
+      "cohort": "PA/given_name/male",
+      "before": 582,
+      "after": 582,
+      "change": 0
+    },
+    {
+      "cohort": "PA/given_name/female",
+      "before": 401,
+      "after": 401,
+      "change": 0
+    },
+    {
+      "cohort": "PA/surname/all",
+      "before": 877,
+      "after": 877,
+      "change": 0
+    },
+    {
+      "cohort": "PE/given_name/male",
+      "before": 2206,
+      "after": 2206,
+      "change": 0
+    },
+    {
+      "cohort": "PE/given_name/female",
+      "before": 2219,
+      "after": 2219,
+      "change": 0
+    },
+    {
+      "cohort": "PE/surname/all",
+      "before": 6076,
+      "after": 6076,
+      "change": 0
+    },
+    {
+      "cohort": "PF/given_name/male",
+      "before": 136,
+      "after": 136,
+      "change": 0
+    },
+    {
+      "cohort": "PF/given_name/female",
+      "before": 54,
+      "after": 54,
+      "change": 0
+    },
+    {
+      "cohort": "PF/surname/all",
+      "before": 204,
+      "after": 204,
+      "change": 0
+    },
+    {
+      "cohort": "PH/given_name/male",
+      "before": 1487,
+      "after": 1490,
+      "change": 3
+    },
+    {
+      "cohort": "PH/given_name/female",
+      "before": 1117,
+      "after": 1118,
+      "change": 1
+    },
+    {
+      "cohort": "PH/surname/all",
+      "before": 2680,
+      "after": 2680,
+      "change": 0
+    },
+    {
+      "cohort": "PK/given_name/male",
+      "before": 409,
+      "after": 656,
+      "change": 247
+    },
+    {
+      "cohort": "PK/given_name/female",
+      "before": 184,
+      "after": 359,
+      "change": 175
+    },
+    {
+      "cohort": "PK/surname/all",
+      "before": 290,
+      "after": 650,
+      "change": 360
+    },
+    {
+      "cohort": "PL/given_name/male",
+      "before": 47872,
+      "after": 47870,
+      "change": -2
+    },
+    {
+      "cohort": "PL/given_name/female",
+      "before": 30298,
+      "after": 30297,
+      "change": -1
+    },
+    {
+      "cohort": "PL/surname/all",
+      "before": 606128,
+      "after": 606128,
+      "change": 0
+    },
+    {
+      "cohort": "PR/given_name/male",
+      "before": 617,
+      "after": 617,
+      "change": 0
+    },
+    {
+      "cohort": "PR/given_name/female",
+      "before": 409,
+      "after": 409,
+      "change": 0
+    },
+    {
+      "cohort": "PR/surname/all",
+      "before": 954,
+      "after": 954,
+      "change": 0
+    },
+    {
+      "cohort": "PS/given_name/male",
+      "before": 477,
+      "after": 477,
+      "change": 0
+    },
+    {
+      "cohort": "PS/given_name/female",
+      "before": 281,
+      "after": 281,
+      "change": 0
+    },
+    {
+      "cohort": "PS/surname/all",
+      "before": 450,
+      "after": 450,
+      "change": 0
+    },
+    {
+      "cohort": "PT/given_name/male",
+      "before": 1453,
+      "after": 1451,
+      "change": -2
+    },
+    {
+      "cohort": "PT/given_name/female",
+      "before": 940,
+      "after": 940,
+      "change": 0
+    },
+    {
+      "cohort": "PT/surname/all",
+      "before": 2656,
+      "after": 2656,
+      "change": 0
+    },
+    {
+      "cohort": "PY/given_name/male",
+      "before": 565,
+      "after": 565,
+      "change": 0
+    },
+    {
+      "cohort": "PY/given_name/female",
+      "before": 267,
+      "after": 267,
+      "change": 0
+    },
+    {
+      "cohort": "PY/surname/all",
+      "before": 686,
+      "after": 686,
+      "change": 0
+    },
+    {
+      "cohort": "QA/given_name/male",
+      "before": 152,
+      "after": 152,
+      "change": 0
+    },
+    {
+      "cohort": "QA/given_name/female",
+      "before": 45,
+      "after": 45,
+      "change": 0
+    },
+    {
+      "cohort": "QA/surname/all",
+      "before": 91,
+      "after": 91,
+      "change": 0
+    },
+    {
+      "cohort": "RO/given_name/male",
+      "before": 1379,
+      "after": 1379,
+      "change": 0
+    },
+    {
+      "cohort": "RO/given_name/female",
+      "before": 886,
+      "after": 886,
+      "change": 0
+    },
+    {
+      "cohort": "RO/surname/all",
+      "before": 5109,
+      "after": 5109,
+      "change": 0
+    },
+    {
+      "cohort": "RS/given_name/male",
+      "before": 705,
+      "after": 705,
+      "change": 0
+    },
+    {
+      "cohort": "RS/given_name/female",
+      "before": 427,
+      "after": 427,
+      "change": 0
+    },
+    {
+      "cohort": "RS/surname/all",
+      "before": 1756,
+      "after": 1756,
+      "change": 0
+    },
+    {
+      "cohort": "RU/given_name/male",
+      "before": 1745,
+      "after": 1745,
+      "change": 0
+    },
+    {
+      "cohort": "RU/given_name/female",
+      "before": 863,
+      "after": 863,
+      "change": 0
+    },
+    {
+      "cohort": "RU/surname/all",
+      "before": 9763,
+      "after": 9763,
+      "change": 0
+    },
+    {
+      "cohort": "SA/given_name/male",
+      "before": 660,
+      "after": 660,
+      "change": 0
+    },
+    {
+      "cohort": "SA/given_name/female",
+      "before": 338,
+      "after": 338,
+      "change": 0
+    },
+    {
+      "cohort": "SA/surname/all",
+      "before": 1000,
+      "after": 1000,
+      "change": 0
+    },
+    {
+      "cohort": "SD/given_name/male",
+      "before": 524,
+      "after": 524,
+      "change": 0
+    },
+    {
+      "cohort": "SD/given_name/female",
+      "before": 295,
+      "after": 295,
+      "change": 0
+    },
+    {
+      "cohort": "SD/surname/all",
+      "before": 552,
+      "after": 552,
+      "change": 0
+    },
+    {
+      "cohort": "SE/given_name/male",
+      "before": 8128,
+      "after": 8128,
+      "change": 0
+    },
+    {
+      "cohort": "SE/given_name/female",
+      "before": 8123,
+      "after": 8123,
+      "change": 0
+    },
+    {
+      "cohort": "SE/surname/all",
+      "before": 19223,
+      "after": 19223,
+      "change": 0
+    },
+    {
+      "cohort": "SG/given_name/male",
+      "before": 731,
+      "after": 729,
+      "change": -2
+    },
+    {
+      "cohort": "SG/given_name/female",
+      "before": 577,
+      "after": 575,
+      "change": -2
+    },
+    {
+      "cohort": "SG/surname/all",
+      "before": 632,
+      "after": 632,
+      "change": 0
+    },
+    {
+      "cohort": "SI/given_name/male",
+      "before": 4376,
+      "after": 4376,
+      "change": 0
+    },
+    {
+      "cohort": "SI/given_name/female",
+      "before": 4497,
+      "after": 4497,
+      "change": 0
+    },
+    {
+      "cohort": "SI/surname/all",
+      "before": 31124,
+      "after": 31124,
+      "change": 0
+    },
+    {
+      "cohort": "SK/given_name/male",
+      "before": 447,
+      "after": 447,
+      "change": 0
+    },
+    {
+      "cohort": "SK/given_name/female",
+      "before": 404,
+      "after": 404,
+      "change": 0
+    },
+    {
+      "cohort": "SK/surname/all",
+      "before": 3116,
+      "after": 3116,
+      "change": 0
+    },
+    {
+      "cohort": "SM/given_name/male",
+      "before": 326,
+      "after": 326,
+      "change": 0
+    },
+    {
+      "cohort": "SM/given_name/female",
+      "before": 71,
+      "after": 71,
+      "change": 0
+    },
+    {
+      "cohort": "SM/surname/all",
+      "before": 524,
+      "after": 524,
+      "change": 0
+    },
+    {
+      "cohort": "SR/given_name/male",
+      "before": 613,
+      "after": 613,
+      "change": 0
+    },
+    {
+      "cohort": "SR/given_name/female",
+      "before": 332,
+      "after": 332,
+      "change": 0
+    },
+    {
+      "cohort": "SR/surname/all",
+      "before": 959,
+      "after": 959,
+      "change": 0
+    },
+    {
+      "cohort": "SV/given_name/male",
+      "before": 443,
+      "after": 443,
+      "change": 0
+    },
+    {
+      "cohort": "SV/given_name/female",
+      "before": 262,
+      "after": 262,
+      "change": 0
+    },
+    {
+      "cohort": "SV/surname/all",
+      "before": 592,
+      "after": 592,
+      "change": 0
+    },
+    {
+      "cohort": "SY/given_name/male",
+      "before": 707,
+      "after": 707,
+      "change": 0
+    },
+    {
+      "cohort": "SY/given_name/female",
+      "before": 385,
+      "after": 385,
+      "change": 0
+    },
+    {
+      "cohort": "SY/surname/all",
+      "before": 897,
+      "after": 897,
+      "change": 0
+    },
+    {
+      "cohort": "TH/given_name/male",
+      "before": 7144,
+      "after": 7144,
+      "change": 0
+    },
+    {
+      "cohort": "TH/given_name/female",
+      "before": 5105,
+      "after": 5105,
+      "change": 0
+    },
+    {
+      "cohort": "TH/surname/all",
+      "before": 9869,
+      "after": 9869,
+      "change": 0
+    },
+    {
+      "cohort": "TJ/given_name/male",
+      "before": 163,
+      "after": 163,
+      "change": 0
+    },
+    {
+      "cohort": "TJ/given_name/female",
+      "before": 62,
+      "after": 62,
+      "change": 0
+    },
+    {
+      "cohort": "TJ/surname/all",
+      "before": 213,
+      "after": 213,
+      "change": 0
+    },
+    {
+      "cohort": "TM/given_name/male",
+      "before": 164,
+      "after": 164,
+      "change": 0
+    },
+    {
+      "cohort": "TM/given_name/female",
+      "before": 55,
+      "after": 55,
+      "change": 0
+    },
+    {
+      "cohort": "TM/surname/all",
+      "before": 196,
+      "after": 196,
+      "change": 0
+    },
+    {
+      "cohort": "TN/given_name/male",
+      "before": 321,
+      "after": 321,
+      "change": 0
+    },
+    {
+      "cohort": "TN/given_name/female",
+      "before": 218,
+      "after": 218,
+      "change": 0
+    },
+    {
+      "cohort": "TN/surname/all",
+      "before": 270,
+      "after": 270,
+      "change": 0
+    },
+    {
+      "cohort": "TR/given_name/male",
+      "before": 3523,
+      "after": 3521,
+      "change": -2
+    },
+    {
+      "cohort": "TR/given_name/female",
+      "before": 2251,
+      "after": 2251,
+      "change": 0
+    },
+    {
+      "cohort": "TR/surname/all",
+      "before": 7780,
+      "after": 7780,
+      "change": 0
+    },
+    {
+      "cohort": "TW/given_name/male",
+      "before": 1075,
+      "after": 1075,
+      "change": 0
+    },
+    {
+      "cohort": "TW/given_name/female",
+      "before": 686,
+      "after": 686,
+      "change": 0
+    },
+    {
+      "cohort": "TW/surname/all",
+      "before": 2848,
+      "after": 2848,
+      "change": 0
+    },
+    {
+      "cohort": "UA/given_name/male",
+      "before": 441,
+      "after": 441,
+      "change": 0
+    },
+    {
+      "cohort": "UA/given_name/female",
+      "before": 283,
+      "after": 283,
+      "change": 0
+    },
+    {
+      "cohort": "UA/surname/all",
+      "before": 3667,
+      "after": 3667,
+      "change": 0
+    },
+    {
+      "cohort": "US/given_name/male",
+      "before": 51651,
+      "after": 51552,
+      "change": -99
+    },
+    {
+      "cohort": "US/given_name/female",
+      "before": 75829,
+      "after": 75788,
+      "change": -41
+    },
+    {
+      "cohort": "US/surname/all",
+      "before": 186584,
+      "after": 186584,
+      "change": 0
+    },
+    {
+      "cohort": "UY/given_name/male",
+      "before": 1179,
+      "after": 1179,
+      "change": 0
+    },
+    {
+      "cohort": "UY/given_name/female",
+      "before": 813,
+      "after": 813,
+      "change": 0
+    },
+    {
+      "cohort": "UY/surname/all",
+      "before": 4155,
+      "after": 4155,
+      "change": 0
+    },
+    {
+      "cohort": "UZ/given_name/male",
+      "before": 503,
+      "after": 503,
+      "change": 0
+    },
+    {
+      "cohort": "UZ/given_name/female",
+      "before": 251,
+      "after": 251,
+      "change": 0
+    },
+    {
+      "cohort": "UZ/surname/all",
+      "before": 855,
+      "after": 855,
+      "change": 0
+    },
+    {
+      "cohort": "VE/given_name/male",
+      "before": 1111,
+      "after": 1111,
+      "change": 0
+    },
+    {
+      "cohort": "VE/given_name/female",
+      "before": 792,
+      "after": 792,
+      "change": 0
+    },
+    {
+      "cohort": "VE/surname/all",
+      "before": 2036,
+      "after": 2036,
+      "change": 0
+    },
+    {
+      "cohort": "VN/given_name/male",
+      "before": 554,
+      "after": 579,
+      "change": 25
+    },
+    {
+      "cohort": "VN/given_name/female",
+      "before": 307,
+      "after": 338,
+      "change": 31
+    },
+    {
+      "cohort": "VN/surname/all",
+      "before": 516,
+      "after": 537,
+      "change": 21
+    },
+    {
+      "cohort": "XK/given_name/male",
+      "before": 523,
+      "after": 523,
+      "change": 0
+    },
+    {
+      "cohort": "XK/given_name/female",
+      "before": 183,
+      "after": 183,
+      "change": 0
+    },
+    {
+      "cohort": "XK/surname/all",
+      "before": 487,
+      "after": 487,
+      "change": 0
+    },
+    {
+      "cohort": "YE/given_name/male",
+      "before": 439,
+      "after": 439,
+      "change": 0
+    },
+    {
+      "cohort": "YE/given_name/female",
+      "before": 179,
+      "after": 179,
+      "change": 0
+    },
+    {
+      "cohort": "YE/surname/all",
+      "before": 610,
+      "after": 610,
+      "change": 0
+    },
+    {
+      "cohort": "ZA/given_name/male",
+      "before": 2551,
+      "after": 2556,
+      "change": 5
+    },
+    {
+      "cohort": "ZA/given_name/female",
+      "before": 2187,
+      "after": 2192,
+      "change": 5
+    },
+    {
+      "cohort": "ZA/surname/all",
+      "before": 5535,
+      "after": 5535,
+      "change": 0
+    }
+  ]
+}

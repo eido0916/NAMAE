@@ -12,7 +12,7 @@
     "start": "node scripts/serve.mjs",
     "lint": "eslint src scripts tests eslint.config.mjs next.config.ts",
     "test": "node scripts/run-tests.mjs && npm run test:details",
-    "test:details": "node --test tests/name-details.test.mjs tests/name-reading.test.mjs tests/name-detail-service.test.mjs",
+    "test:details": "node --test tests/name-details.test.mjs tests/name-reading.test.mjs tests/name-detail-search.test.mjs tests/name-detail-service.test.mjs",
     "details:collect": "node scripts/collect-name-details.mjs",
     "details:pilot": "node scripts/collect-name-details.mjs --pilot",
     "details:import": "node scripts/import-name-details.mjs",
@@ -82,6 +82,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.4",
     "exceljs": "^4.4.0",
+    "pinyin-pro": "3.29.5",
     "tailwindcss": "^4",
     "tsx": "^4.23.13",
     "typescript": "^5"

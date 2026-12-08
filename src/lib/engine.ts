@@ -286,6 +286,14 @@ export function getInputNameCandidates(input: DiagnosisInput): (NameRecord | Ref
   const exact = matching.filter(record => normalizeName(record.name) === normalized);
   return [...new Map((exact.length ? exact : matching).map(record => [record.name, record])).values()];
 }
+export function resolveJapaneseAppGivenNameReading(input: DiagnosisInput): string | undefined {
+  if (input.sourceCountry !== 'JP' || input.type !== 'given_name' || input.rankingScope !== 'app') return undefined;
+  const normalized = normalizeName(input.name);
+  if (/^[ぁ-ゖー]+$/.test(normalized)) return normalized;
+  const readings = [...new Set(getInputNameCandidates(input).map(record => record.name)
+    .filter(name => /^[ぁ-ゖー]+$/.test(name)))];
+  return readings.length === 1 ? readings[0] : undefined;
+}
 export const getSurnameRecord = (name: string, country = "JP", rankingScope?: RankingScope) =>
   getNameRecord({ name, type: "surname", rankingScope }, country);
 export function calculateRankPercentile(rank: number, totalEntries: number) {
@@ -365,6 +373,8 @@ export function validateInput(input: DiagnosisInput): string | undefined {
     return "同じローマ字の姓が複数あります。漢字表記を選んでください。";
   const readingOnlyAppInput = input.rankingScope === 'app' && (input.sourceCountry ?? 'JP') === 'JP' && input.type === 'given_name';
   if (!readingOnlyAppInput && getInputNameCandidates(input).length > 1) return '同じ表記に複数の名前が対応します。現地表記を選んでください。';
+  if (readingOnlyAppInput && !resolveJapaneseAppGivenNameReading({ ...input, sourceCountry: 'JP' }))
+    return '名前の読み方をひらがなで入力してください。';
   if (
     input.destinationCountries &&
     (input.destinationCountries.length < 1 || input.destinationCountries.length > 8)
@@ -388,6 +398,7 @@ export function validateInput(input: DiagnosisInput): string | undefined {
     const readings = getReadingOptions(input.name, input.gender);
     if (
       readings.length > 1 &&
+      !readingOnlyAppInput &&
       !input.reading &&
       !/^[ぁ-ゖー]+$/.test(normalizeName(input.name))
     )
@@ -416,6 +427,8 @@ export function diagnose(input: DiagnosisInput): Diagnosis {
             : {}),
         }
       : { ...input, name: input.name.trim() };
+  if (input.rankingScope === 'app' && sourceCountry === 'JP' && input.type === 'given_name')
+    clean.name = resolveJapaneseAppGivenNameReading({ ...input, sourceCountry }) ?? clean.name;
   const record = getNameRecord(clean);
   if (record && sourceCountry !== "JP") clean.name = record.name;
   else if (input.rankingScope !== "public_people" && input.rankingScope !== "app") {

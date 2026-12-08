@@ -4,8 +4,10 @@ import { gunzipSync } from 'node:zlib';
 import JSZip from 'jszip';
 import ExcelJS from 'exceljs';
 import { observedNativeLabel } from './observed-native-labels.mjs';
-import { isUsableRankingName } from '../src/lib/ranking-name-quality.mjs';
+import { isUsableRankingAlias, isUsableRankingName } from '../src/lib/ranking-name-quality.mjs';
 import { normalizeInputName } from '../src/lib/reference-lookup.mjs';
+import { loadRenaperArgentina } from './renaper-argentina.mjs';
+import { loadMexicoCityGivenNames } from './cdmx-mexico.mjs';
 
 const scotlandSource = 'https://www.nrscotland.gov.uk/publications/babies-first-names-2025/';
 const irelandSource = 'https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/';
@@ -156,6 +158,20 @@ async function asianSources(root, foreign) {
     kind: 'published',
     meta: { source: '內政部《全國姓名統計分析》表五十六 — 出生年代別', sourceUrl: taiwan.sourceUrl },
     records: taiwanNames,
+  }]);
+
+  const vietnam = JSON.parse(readFileSync(join(directory, 'vn-surnames-university-applicants-2006.json'), 'utf8'));
+  if (vietnam.country !== 'VN' || vietnam.type !== 'surname' || vietnam.samplePeople !== 883835 ||
+      vietnam.records?.length !== 100 || new Set(vietnam.records.map(row => row.name)).size !== 100 ||
+      vietnam.records.some((row, index) => row.rank !== index + 1 ||
+        !Number.isSafeInteger(row.count) || row.count < 1 ||
+        !isUsableRankingName('VN', row.name, 'surname') ||
+        (index > 0 && row.count > vietnam.records[index - 1].count)))
+    throw Error('Unexpected Vietnamese surname sample table');
+  sources.set('VN/surname', [{ kind: 'country_frequency',
+    meta: { source: 'Nguyen 2024 — Vietnamese surnames in 2006 university entrance records',
+      sourceUrl: vietnam.sourceUrl },
+    records: vietnam.records.map(({ name, count }) => ({ name, count })),
   }]);
 
   const entities = { CN: 'Q148', JP: 'Q17', KR: 'Q884', IN: 'Q668', TH: 'Q869', VN: 'Q881',
@@ -363,6 +379,95 @@ export async function loadApplicationRankingSources(root) {
         !isUsableRankingName('NZ', name, 'given_name')) return [];
     return [{ name, gender: sex === 'Boys' ? 'male' : 'female', count: Number(count) }];
   });
+  const jersey = JSON.parse(readFileSync(join(births, 'je-registrar-top-names-2025.json'), 'utf8'));
+  if (jersey.country !== 'JE' || jersey.year !== 2025 ||
+      ['female', 'male'].some(gender => jersey[gender]?.length !== 10 ||
+        new Set(jersey[gender]).size !== 10 ||
+        jersey[gender].some(name => !isUsableRankingName('JE', name, 'given_name'))))
+    throw Error('Unexpected Jersey registrar baby-name table');
+  const jerseyRows = ['female', 'male'].flatMap(gender =>
+    jersey[gender].map((name, index) => ({ name, gender, rank: index + 1, year: 2025 })));
+  const argentina = loadRenaperArgentina(births);
+  const mexicoCity = loadMexicoCityGivenNames(births);
+  const philippines = JSON.parse(readFileSync(join(births, 'ph-psa-baby-names-2024.json'), 'utf8'));
+  const indonesia = JSON.parse(readFileSync(join(births, 'id-dukcapil-baby-names-2024.json'), 'utf8'));
+  const southAfrica = JSON.parse(readFileSync(join(births, 'za-statssa-baby-names-2024.json'), 'utf8'));
+  const pakistan = JSON.parse(readFileSync(join(births, 'pk-rahman-punjab-names-1990s.json'), 'utf8'));
+  const vietnamGiven = JSON.parse(readFileSync(join(births, 'vn-hoten-sg01-top-given-names.json'), 'utf8'));
+  const bangladesh = JSON.parse(readFileSync(join(births, 'bd-phonomastics-names-2020-2023.json'), 'utf8'));
+  if (bangladesh.country !== 'BD' || bangladesh.period !== '2020-2023' ||
+      bangladesh.male?.length !== 20 || bangladesh.female?.length !== 8 ||
+      ['male', 'female'].some(gender =>
+        new Set(bangladesh[gender].map(([name]) => name)).size !== bangladesh[gender].length ||
+        bangladesh[gender].some(([name, alias]) =>
+          !isUsableRankingName('BD', name, 'given_name') ||
+          !isUsableRankingAlias('BD', alias, 'given_name'))))
+    throw Error('Unexpected Bangladeshi research name table');
+  const bangladeshiRows = ['male', 'female'].flatMap(gender =>
+    bangladesh[gender].map(([name, alias], index) => ({ name, aliases: [alias],
+      gender, rank: index + 1, year: 2023, isEstimated: true })));
+  if (vietnamGiven.country !== 'VN' || vietnamGiven.sample !== 'SG01' ||
+      vietnamGiven.sampleMale !== 124823 || vietnamGiven.sampleFemale !== 116189 ||
+      ['male', 'female'].some(gender => vietnamGiven[gender]?.length !== 100 ||
+        new Set(vietnamGiven[gender].map(row => row.name)).size !== 100 ||
+        vietnamGiven[gender].some((row, index) => row.rank !== index + 1 ||
+          !isUsableRankingName('VN', row.name, 'given_name') ||
+          !Number.isFinite(row.sharePercent) || row.sharePercent <= 0 ||
+          (index > 0 && row.sharePercent > vietnamGiven[gender][index - 1].sharePercent))))
+    throw Error('Unexpected Vietnamese SG01 first-name table');
+  const vietnamGivenRows = ['male', 'female'].flatMap(gender =>
+    vietnamGiven[gender].map(({ name, rank }) => ({ name, rank, gender, isEstimated: true })));
+  if (pakistan.country !== 'PK' || pakistan.period !== 'late 1990s' ||
+      pakistan.sampleMale !== 65331 || pakistan.sampleFemale !== 65532 ||
+      ['male', 'female'].some(gender => pakistan[gender]?.length !== 10 ||
+        new Set(pakistan[gender].map(row => row.name)).size !== 10 ||
+        pakistan[gender].some((row, index) =>
+          !isUsableRankingName('PK', row.name, 'given_name') ||
+          !Number.isSafeInteger(row.count) || row.count < 1 ||
+          (index > 0 && row.count > pakistan[gender][index - 1].count))))
+    throw Error('Unexpected Pakistan Punjab name sample');
+  const pakistaniRows = ['male', 'female'].flatMap(gender =>
+    pakistan[gender].map((row, index) => ({ ...row, gender, rank: index + 1,
+      year: 1999, isEstimated: true })));
+  const validSouthAfricanTable = (rows, type) => rows?.length === 10 &&
+    new Set(rows.map(row => row.name)).size === 10 && rows.every((row, index) =>
+      isUsableRankingName('ZA', row.name, type) && Number.isSafeInteger(row.count) &&
+      row.count > 0 && (index === 0 || rows[index - 1].count >= row.count));
+  if (southAfrica.country !== 'ZA' || southAfrica.year !== 2024 ||
+      !validSouthAfricanTable(southAfrica.male, 'given_name') ||
+      !validSouthAfricanTable(southAfrica.female, 'given_name') ||
+      !validSouthAfricanTable(southAfrica.surnames, 'surname'))
+    throw Error('Unexpected Statistics South Africa baby-name table');
+  const southAfricanGivenRows = ['male', 'female'].flatMap(gender =>
+    southAfrica[gender].map((row, index) => ({ ...row, gender, rank: index + 1, year: 2024 })));
+  const southAfricanSurnameRows = southAfrica.surnames.map((row, index) =>
+    ({ ...row, rank: index + 1, year: 2024 }));
+  if (indonesia.country !== 'ID' || indonesia.year !== 2024 ||
+      indonesia.female?.length !== 10 || indonesia.male?.length !== 9 ||
+      ['female', 'male'].some(gender => indonesia[gender].some((row, index) =>
+        !isUsableRankingName('ID', row.name, 'given_name') ||
+        !Number.isSafeInteger(row.count) || row.count < 1 ||
+        !Number.isSafeInteger(row.rank) || row.rank !== index + 1 + (gender === 'male' && index >= 6 ? 1 : 0) ||
+        (index > 0 && row.count > indonesia[gender][index - 1].count))))
+    throw Error('Unexpected Indonesian Dukcapil baby-name table');
+  const indonesianRows = ['female', 'male'].flatMap(gender =>
+    indonesia[gender].map(row => ({ ...row, gender, year: 2024,
+      rank: gender === 'male' && row.rank > 7 ? row.rank - 1 : row.rank,
+      isEstimated: gender === 'male' && row.rank > 7 })));
+  const validPhilippineTable = (rows, type, expected) =>
+    rows?.length === expected && new Set(rows.map(row => row.name)).size === expected &&
+    rows.every((row, index) => isUsableRankingName('PH', row.name, type) &&
+      Number.isSafeInteger(row.count) && row.count > 0 &&
+      (index === 0 || rows[index - 1].count >= row.count));
+  if (philippines.country !== 'PH' || philippines.year !== 2024 ||
+      !validPhilippineTable(philippines.male, 'given_name', 10) ||
+      !validPhilippineTable(philippines.female, 'given_name', 10) ||
+      !validPhilippineTable(philippines.surnames, 'surname', 5))
+    throw Error('Unexpected Philippine Statistics Authority baby-name table');
+  const philippineGivenRows = ['male', 'female'].flatMap(gender =>
+    philippines[gender].map((row, index) => ({ ...row, gender, rank: index + 1, year: 2024 })));
+  const philippineSurnameRows = philippines.surnames.map((row, index) =>
+    ({ ...row, rank: index + 1, year: 2024 }));
   const australiaZip = await JSZip.loadAsync(readFileSync(join(births, 'south-australia-1944-2013.zip')));
   const australiaFiles = australiaZip.file(/\/(?:female|male)_cy\d{4}_top\.csv$/);
   if (australiaFiles.length !== 140) throw Error('Incomplete South Australian birth name archive');
@@ -385,6 +490,57 @@ export async function loadApplicationRankingSources(root) {
   }
   const ireland = (id, gender) => irelandRows(readGzip(join(births, id + '.json.gz')), gender);
   const published = new Map([
+    ['BD/given_name', {
+      kind: 'published', meta: { source: 'Go and Kim — Bangladeshi names, 2020–2023',
+        sourceUrl: bangladesh.sourceUrl }, records: bangladeshiRows,
+    }],
+    ['VN/given_name', {
+      kind: 'published', meta: { source: 'Họ Tên Người Việt — SG01 sample of first names',
+        sourceUrl: 'https://hoten.org/' }, records: vietnamGivenRows,
+    }],
+    ['PK/given_name', {
+      kind: 'published', meta: { source: 'Tariq Rahman — late-1990s Punjab name sample',
+        sourceUrl: pakistan.sourceUrl }, records: pakistaniRows,
+    }],
+    ['ZA/given_name', {
+      kind: 'published', meta: { source: 'Statistics South Africa — 2024 registered births',
+        sourceUrl: southAfrica.sourceUrl }, records: southAfricanGivenRows,
+    }],
+    ['ZA/surname', {
+      kind: 'published', meta: { source: 'Statistics South Africa — 2024 registered births',
+        sourceUrl: southAfrica.sourceUrl }, records: southAfricanSurnameRows,
+    }],
+    ['ID/given_name', {
+      kind: 'published', meta: { source: 'Ditjen Dukcapil — 2024 registered baby names',
+        sourceUrl: indonesia.sourceUrl }, records: indonesianRows,
+    }],
+    ['MX/given_name', {
+      kind: 'published', meta: { source: 'Mexico City Civil Registry — given-name components, 2000–2022',
+        sourceUrl: 'https://datos.cdmx.gob.mx/dataset/nombres-registrados-en-actas-del-registro-civil' },
+      records: mexicoCity.records,
+    }],
+    ['AR/given_name', {
+      kind: 'published', meta: { source: 'RENAPER — Argentina births, national top names 2012–2024',
+        sourceUrl: 'https://datos.gob.ar/dataset/renaper-nombres-propios-argentina' },
+      records: argentina.givenRecords,
+    }],
+    ['AR/surname', {
+      kind: 'published', meta: { source: 'RENAPER — Argentina residents by surname and province, 2021',
+        sourceUrl: 'https://datos.gob.ar/dataset/renaper-distribucion-apellidos-argentina' },
+      records: argentina.surnameRecords,
+    }],
+    ['PH/given_name', {
+      kind: 'published', meta: { source: 'Philippine Statistics Authority — 2024 registered births',
+        sourceUrl: philippines.sourceUrl }, records: philippineGivenRows,
+    }],
+    ['PH/surname', {
+      kind: 'published', meta: { source: 'Philippine Statistics Authority — 2024 registered births',
+        sourceUrl: philippines.sourceUrl }, records: philippineSurnameRows,
+    }],
+    ['JE/given_name', {
+      kind: 'published', meta: { source: 'Jersey Superintendent Registrar — 2025 baby names',
+        sourceUrl: jersey.sourceUrl }, records: jerseyRows,
+    }],
     ['US/given_name', {
       kind: 'published', meta: { source: 'U.S. Census Bureau — 2020 first names by sex', sourceUrl: usCensusSource },
       records: birthRecords(censusRows),

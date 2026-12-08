@@ -1,0 +1,510 @@
+{
+  "country": "VN",
+  "type": "surname",
+  "sampleYear": 2006,
+  "samplePeople": 883835,
+  "sourceUrl": "https://doi.org/10.3390/genealogy8010016",
+  "sourceTable": "Appendix B, Table A2, national columns",
+  "records": [
+    {
+      "rank": 1,
+      "name": "Nguyễn",
+      "count": 279014
+    },
+    {
+      "rank": 2,
+      "name": "Trần",
+      "count": 83582
+    },
+    {
+      "rank": 3,
+      "name": "Lê",
+      "count": 76584
+    },
+    {
+      "rank": 4,
+      "name": "Phạm",
+      "count": 56736
+    },
+    {
+      "rank": 5,
+      "name": "Hoàng",
+      "count": 26961
+    },
+    {
+      "rank": 6,
+      "name": "Vũ",
+      "count": 26907
+    },
+    {
+      "rank": 7,
+      "name": "Bùi",
+      "count": 24867
+    },
+    {
+      "rank": 8,
+      "name": "Phan",
+      "count": 21662
+    },
+    {
+      "rank": 9,
+      "name": "Đỗ",
+      "count": 21612
+    },
+    {
+      "rank": 10,
+      "name": "Võ",
+      "count": 18484
+    },
+    {
+      "rank": 11,
+      "name": "Đặng",
+      "count": 17877
+    },
+    {
+      "rank": 12,
+      "name": "Ngô",
+      "count": 15848
+    },
+    {
+      "rank": 13,
+      "name": "Huỳnh",
+      "count": 15106
+    },
+    {
+      "rank": 14,
+      "name": "Trương",
+      "count": 13796
+    },
+    {
+      "rank": 15,
+      "name": "Dương",
+      "count": 12921
+    },
+    {
+      "rank": 16,
+      "name": "Đinh",
+      "count": 12243
+    },
+    {
+      "rank": 17,
+      "name": "Hồ",
+      "count": 11481
+    },
+    {
+      "rank": 18,
+      "name": "Trịnh",
+      "count": 9019
+    },
+    {
+      "rank": 19,
+      "name": "Đào",
+      "count": 8924
+    },
+    {
+      "rank": 20,
+      "name": "Đoàn",
+      "count": 8559
+    },
+    {
+      "rank": 21,
+      "name": "Hà",
+      "count": 8518
+    },
+    {
+      "rank": 22,
+      "name": "Mai",
+      "count": 7951
+    },
+    {
+      "rank": 23,
+      "name": "Cao",
+      "count": 6691
+    },
+    {
+      "rank": 24,
+      "name": "Lương",
+      "count": 6444
+    },
+    {
+      "rank": 25,
+      "name": "Lưu",
+      "count": 5199
+    },
+    {
+      "rank": 26,
+      "name": "Tạ",
+      "count": 3968
+    },
+    {
+      "rank": 27,
+      "name": "Phùng",
+      "count": 3872
+    },
+    {
+      "rank": 28,
+      "name": "Lâm",
+      "count": 3668
+    },
+    {
+      "rank": 29,
+      "name": "Chu",
+      "count": 3292
+    },
+    {
+      "rank": 30,
+      "name": "Lý",
+      "count": 3249
+    },
+    {
+      "rank": 31,
+      "name": "Thái",
+      "count": 2794
+    },
+    {
+      "rank": 32,
+      "name": "Nông",
+      "count": 2685
+    },
+    {
+      "rank": 33,
+      "name": "Tô",
+      "count": 2475
+    },
+    {
+      "rank": 34,
+      "name": "Vương",
+      "count": 2241
+    },
+    {
+      "rank": 35,
+      "name": "Đàm",
+      "count": 1800
+    },
+    {
+      "rank": 36,
+      "name": "Triệu",
+      "count": 1726
+    },
+    {
+      "rank": 37,
+      "name": "Quách",
+      "count": 1636
+    },
+    {
+      "rank": 38,
+      "name": "Văn",
+      "count": 1601
+    },
+    {
+      "rank": 39,
+      "name": "Lại",
+      "count": 1553
+    },
+    {
+      "rank": 40,
+      "name": "Châu",
+      "count": 1529
+    },
+    {
+      "rank": 41,
+      "name": "Tống",
+      "count": 1486
+    },
+    {
+      "rank": 42,
+      "name": "Vi",
+      "count": 1409
+    },
+    {
+      "rank": 43,
+      "name": "Đồng",
+      "count": 1330
+    },
+    {
+      "rank": 44,
+      "name": "Kiều",
+      "count": 1293
+    },
+    {
+      "rank": 45,
+      "name": "Tăng",
+      "count": 1056
+    },
+    {
+      "rank": 46,
+      "name": "Thân",
+      "count": 1026
+    },
+    {
+      "rank": 47,
+      "name": "Hứa",
+      "count": 964
+    },
+    {
+      "rank": 48,
+      "name": "Lò",
+      "count": 936
+    },
+    {
+      "rank": 49,
+      "name": "Đậu",
+      "count": 886
+    },
+    {
+      "rank": 50,
+      "name": "Ma",
+      "count": 844
+    },
+    {
+      "rank": 51,
+      "name": "La",
+      "count": 825
+    },
+    {
+      "rank": 52,
+      "name": "Nghiêm",
+      "count": 781
+    },
+    {
+      "rank": 53,
+      "name": "Từ",
+      "count": 743
+    },
+    {
+      "rank": 54,
+      "name": "Thạch",
+      "count": 726
+    },
+    {
+      "rank": 55,
+      "name": "H’",
+      "count": 653
+    },
+    {
+      "rank": 56,
+      "name": "Y",
+      "count": 646
+    },
+    {
+      "rank": 57,
+      "name": "Hùynh",
+      "count": 645
+    },
+    {
+      "rank": 58,
+      "name": "Lã",
+      "count": 623
+    },
+    {
+      "rank": 59,
+      "name": "Lường",
+      "count": 618
+    },
+    {
+      "rank": 60,
+      "name": "Mạc",
+      "count": 591
+    },
+    {
+      "rank": 61,
+      "name": "Bạch",
+      "count": 574
+    },
+    {
+      "rank": 62,
+      "name": "Diệp",
+      "count": 546
+    },
+    {
+      "rank": 63,
+      "name": "Tôn",
+      "count": 545
+    },
+    {
+      "rank": 64,
+      "name": "Lục",
+      "count": 531
+    },
+    {
+      "rank": 65,
+      "name": "Doãn",
+      "count": 523
+    },
+    {
+      "rank": 66,
+      "name": "Lữ",
+      "count": 507
+    },
+    {
+      "rank": 67,
+      "name": "Ninh",
+      "count": 499
+    },
+    {
+      "rank": 68,
+      "name": "Kim",
+      "count": 486
+    },
+    {
+      "rank": 69,
+      "name": "Mã",
+      "count": 481
+    },
+    {
+      "rank": 70,
+      "name": "Phí",
+      "count": 465
+    },
+    {
+      "rank": 71,
+      "name": "Giang",
+      "count": 442
+    },
+    {
+      "rank": 72,
+      "name": "Bế",
+      "count": 440
+    },
+    {
+      "rank": 73,
+      "name": "Giáp",
+      "count": 416
+    },
+    {
+      "rank": 74,
+      "name": "Thiều",
+      "count": 403
+    },
+    {
+      "rank": 75,
+      "name": "Khổng",
+      "count": 391
+    },
+    {
+      "rank": 76,
+      "name": "Danh",
+      "count": 375
+    },
+    {
+      "rank": 77,
+      "name": "Cù",
+      "count": 361
+    },
+    {
+      "rank": 78,
+      "name": "Khuất",
+      "count": 351
+    },
+    {
+      "rank": 79,
+      "name": "Lô",
+      "count": 345
+    },
+    {
+      "rank": 80,
+      "name": "Dư",
+      "count": 322
+    },
+    {
+      "rank": 81,
+      "name": "Chung",
+      "count": 279
+    },
+    {
+      "rank": 82,
+      "name": "Trang",
+      "count": 278
+    },
+    {
+      "rank": 83,
+      "name": "Vy",
+      "count": 278
+    },
+    {
+      "rank": 84,
+      "name": "Lư",
+      "count": 266
+    },
+    {
+      "rank": 85,
+      "name": "Khương",
+      "count": 263
+    },
+    {
+      "rank": 86,
+      "name": "Đường",
+      "count": 248
+    },
+    {
+      "rank": 87,
+      "name": "Quàng",
+      "count": 247
+    },
+    {
+      "rank": 88,
+      "name": "Hồng",
+      "count": 243
+    },
+    {
+      "rank": 89,
+      "name": "Tiêu",
+      "count": 242
+    },
+    {
+      "rank": 90,
+      "name": "Nhữ",
+      "count": 241
+    },
+    {
+      "rank": 91,
+      "name": "Phương",
+      "count": 232
+    },
+    {
+      "rank": 92,
+      "name": "Khúc",
+      "count": 231
+    },
+    {
+      "rank": 93,
+      "name": "Cấn",
+      "count": 226
+    },
+    {
+      "rank": 94,
+      "name": "Âu",
+      "count": 220
+    },
+    {
+      "rank": 95,
+      "name": "Lăng",
+      "count": 218
+    },
+    {
+      "rank": 96,
+      "name": "Trình",
+      "count": 211
+    },
+    {
+      "rank": 97,
+      "name": "Liêu",
+      "count": 203
+    },
+    {
+      "rank": 98,
+      "name": "Sầm",
+      "count": 198
+    },
+    {
+      "rank": 99,
+      "name": "Biện",
+      "count": 190
+    },
+    {
+      "rank": 100,
+      "name": "Trà",
+      "count": 186
+    }
+  ]
+}

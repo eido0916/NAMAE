@@ -1,0 +1,36 @@
+{
+  "country": "PH",
+  "year": 2024,
+  "sourceUrl": "https://psa.gov.ph/sites/default/files/infographics/Infographics_2024%20Most%20Common%20Baby%20Names-signed.pdf",
+  "male": [
+    { "name": "Nathaniel", "count": 1766 },
+    { "name": "Jayden", "count": 1698 },
+    { "name": "Ezekiel", "count": 1586 },
+    { "name": "Gabriel", "count": 1532 },
+    { "name": "Liam", "count": 1464 },
+    { "name": "Jacob", "count": 1405 },
+    { "name": "Ethan", "count": 1325 },
+    { "name": "Matthew", "count": 1324 },
+    { "name": "Zion", "count": 1205 },
+    { "name": "Nathan", "count": 1202 }
+  ],
+  "female": [
+    { "name": "Althea", "count": 1412 },
+    { "name": "Samantha", "count": 1138 },
+    { "name": "Angel", "count": 1070 },
+    { "name": "Sofia", "count": 1037 },
+    { "name": "Ayesha", "count": 933 },
+    { "name": "Zia", "count": 923 },
+    { "name": "Chloe", "count": 919 },
+    { "name": "Princess", "count": 875 },
+    { "name": "Nathalie", "count": 859 },
+    { "name": "Jasmine", "count": 853 }
+  ],
+  "surnames": [
+    { "name": "Dela Cruz", "count": 7828 },
+    { "name": "Garcia", "count": 5388 },
+    { "name": "Reyes", "count": 4954 },
+    { "name": "Ramos", "count": 4641 },
+    { "name": "Mendoza", "count": 4453 }
+  ]
+}

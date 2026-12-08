@@ -10,6 +10,7 @@ const groups = {
 const scripts = new Map(Object.entries(groups).flatMap(([script, countries]) => countries.split(' ').map(country => [country, [script]])));
 scripts.set('JP', ['Han', 'Hiragana', 'Katakana']);
 scripts.set('IN', ['Devanagari', 'Bengali', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Gujarati', 'Gurmukhi', 'Oriya', 'Arabic', 'Latin']);
+scripts.set('PK', ['Arabic', 'Latin']);
 scripts.set('SG', ['Latin', 'Han', 'Tamil']);
 scripts.set('MY', ['Latin', 'Han', 'Arabic', 'Tamil']);
 scripts.set('IL', ['Hebrew', 'Arabic']);

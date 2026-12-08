@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { nativeNameKey } from '../src/lib/native-name-policy.mjs';
 import { isUsableRankingAlias, isUsableRankingName } from '../src/lib/ranking-name-quality.mjs';
 import { normalizePinyin } from '../src/lib/chinese-surnames.mjs';
+import { isTranslatedForeignChineseName } from '../src/lib/chinese-translated-names.mjs';
 import { referenceLookupBucket, referenceLookupKey } from '../src/lib/reference-lookup.mjs';
 
 const evidenceKinds = new Set(['published', 'country_frequency', 'public_people', 'country_association', 'name_corpus']);
@@ -37,6 +38,10 @@ export function verifyReleaseRankings(outputRoot, appRankings, permits) {
           row.totalEntries !== cohortCounts.get(gender) || names.has(key) ||
           !isUsableRankingName(country, name, type) || !evidenceKinds.has(evidence?.kind) ||
           !evidence.source || !permits(evidence.url) ||
+          (country === 'CN' && evidence.kind === 'published' &&
+            row.year !== (type === 'surname' ? 2020 : 2021)) ||
+          (country === 'CN' && ['public_people', 'country_association', 'name_corpus'].includes(evidence.kind) &&
+            isTranslatedForeignChineseName(name, type)) ||
           (['country_frequency', 'public_people'].includes(evidence.kind) && !(row.count > 0)))
           throw Error(`Unverified release row: ${scope}/${name}`);
         ranks.set(gender, rank);

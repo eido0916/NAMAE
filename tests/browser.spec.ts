@@ -114,7 +114,7 @@ test("name, surname, unknown, PNG save and mobile width", async ({ page }) => {
   await page.getByRole("button", { name: "世界の名前を見る" }).click();
   await expect(page.locator(".rank strong")).not.toHaveText("データ未収録");
   await page.goto("http://localhost:3000/name");
-  await page.locator("#name").fill("未収録名");
+  await page.locator("#name").fill("みしゅうろくめい");
   await page.getByRole("button", { name: "世界の名前を見る" }).click();
   await expect(page).toHaveURL(/\/result\/?$/, { timeout: 20000 });
   await expect(page.getByText("データ未収録", { exact: true })).toBeVisible();

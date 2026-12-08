@@ -77,6 +77,7 @@ for (const [key, path] of Object.entries(details.shards)) {
 }
 writeFileSync(join(outputRoot, 'name-details/manifest.json'), JSON.stringify(details));
 cpSync(join(root, 'public/flags'), join(project, 'public/flags'), { recursive: true });
+cpSync(join(root, 'public/ads.txt'), join(project, 'public/ads.txt'));
 for (const file of ['src', 'package.json', 'tsconfig.json', 'next.config.ts', 'postcss.config.mjs', 'vercel.json'])
   cpSync(join(root, file), join(project, file), { recursive: true, filter: source => !/[\\/]src[\\/](?:data|reference-data)[\\/]/.test(source) });
 mkdirSync(join(project, 'src/data'), { recursive: true });
@@ -90,4 +91,23 @@ const build = spawnSync(process.execPath, [join(root, 'node_modules/next/dist/bi
 });
 if (build.status !== 0) throw build.error ?? Error('Release build failed');
 renameSync(outputRoot, join(project, 'out/data'));
+// Netlify reads response headers from the publish directory, not vercel.json.
+writeFileSync(join(project, 'out/_headers'), `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+
+/data/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data/name-details/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data/app/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/app-lookup/*
+  Cache-Control: public, max-age=31536000, immutable
+`);
 console.log(`Static release: ${join(project, 'out')}`);

@@ -1,0 +1,2510 @@
+{
+  "checkedAt": "2026-12-07",
+  "source": "https://www.wikidata.org/w/api.php?action=wbgetentities",
+  "familyNameTypes": [
+    "Q101352",
+    "Q19914123"
+  ],
+  "givenNameTypes": [
+    "Q202444"
+  ],
+  "policy": "Only one-person P735 observations whose every linked name item is explicitly a family name and not explicitly a given name. Independent published or corpus evidence may still retain the spelling.",
+  "records": [
+    {
+      "country": "JP",
+      "gender": "female",
+      "name": "麻生",
+      "entities": [
+        "Q26229948"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Agard",
+      "entities": [
+        "Q4691322"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Albro",
+      "entities": [
+        "Q18690407"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Aldrige",
+      "entities": [
+        "Q37455732"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Arzberger",
+      "entities": [
+        "Q37476629"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Astrup",
+      "entities": [
+        "Q28845745"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Bache",
+      "entities": [
+        "Q23015632"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Barson",
+      "entities": [
+        "Q4865012"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Belcher",
+      "entities": [
+        "Q20995742"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Bethers",
+      "entities": [
+        "Q37570651"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Beukema",
+      "entities": [
+        "Q37493192"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Biehler",
+      "entities": [
+        "Q37546667"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Bispham",
+      "entities": [
+        "Q37560696"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Bogert",
+      "entities": [
+        "Q21494179"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Borges",
+      "entities": [
+        "Q16739664"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Boutwell",
+      "entities": [
+        "Q37558942"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Bowne",
+      "entities": [
+        "Q21510907"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Brandner",
+      "entities": [
+        "Q21509061"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Brower",
+      "entities": [
+        "Q21507001"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Buhl",
+      "entities": [
+        "Q23925400"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Burfoot",
+      "entities": [
+        "Q37141233"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cambronne",
+      "entities": [
+        "Q37508194"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cardona",
+      "entities": [
+        "Q16865373"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cardwell",
+      "entities": [
+        "Q28802900"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Carpentier",
+      "entities": [
+        "Q20890442"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Champlin",
+      "entities": [
+        "Q16865486"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Chidester",
+      "entities": [
+        "Q37095329"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cleaves",
+      "entities": [
+        "Q21507422"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cohagen",
+      "entities": [
+        "Q36862453"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Coonrod",
+      "entities": [
+        "Q37466050"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cornwall",
+      "entities": [
+        "Q37085529"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Cowles",
+      "entities": [
+        "Q36892260"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Degraffenreid",
+      "entities": [
+        "Q36895582"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Dekalb",
+      "entities": [
+        "Q37009064"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Denniston",
+      "entities": [
+        "Q37573008"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Doolittle",
+      "entities": [
+        "Q16869630"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Dunston",
+      "entities": [
+        "Q16862533"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Dupuy",
+      "entities": [
+        "Q16869722"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Edes",
+      "entities": [
+        "Q5337050"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Enders",
+      "entities": [
+        "Q23636263"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Erlick",
+      "entities": [
+        "Q37163683"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Flammang",
+      "entities": [
+        "Q36973797"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Foushee",
+      "entities": [
+        "Q37498729"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Garby",
+      "entities": [
+        "Q37324902"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Gilliland",
+      "entities": [
+        "Q21449928"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Golsan",
+      "entities": [
+        "Q36930299"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Gonsalves",
+      "entities": [
+        "Q37433300"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Harting",
+      "entities": [
+        "Q24699597"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Hassler",
+      "entities": [
+        "Q21510097"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Hiller",
+      "entities": [
+        "Q1438720"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Hogg",
+      "entities": [
+        "Q21452013"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Howieson",
+      "entities": [
+        "Q19902432"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Hupp",
+      "entities": [
+        "Q37188991"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Kahalewai",
+      "entities": [
+        "Q37565214"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Kaiwi",
+      "entities": [
+        "Q37040199"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Kizito",
+      "entities": [
+        "Q37513496"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Landram",
+      "entities": [
+        "Q37029491"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Ledden",
+      "entities": [
+        "Q37129824"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Lederer",
+      "entities": [
+        "Q15813744"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Marsicano",
+      "entities": [
+        "Q37006080"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Massad",
+      "entities": [
+        "Q21492052"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "McClendon",
+      "entities": [
+        "Q21491826"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "McFeely",
+      "entities": [
+        "Q6801171"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "McGrew",
+      "entities": [
+        "Q26421594"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "McWilliams",
+      "entities": [
+        "Q56037406"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Mendelsohn",
+      "entities": [
+        "Q36908413"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Mize",
+      "entities": [
+        "Q37568932"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Mockus",
+      "entities": [
+        "Q20997378"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Moen",
+      "entities": [
+        "Q16934183"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Obrist",
+      "entities": [
+        "Q37519304"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Orloff",
+      "entities": [
+        "Q21513319"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Peete",
+      "entities": [
+        "Q21452588"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Pettaway",
+      "entities": [
+        "Q37564588"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Pettengill",
+      "entities": [
+        "Q21492625"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Post",
+      "entities": [
+        "Q21491634"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Quackenboss",
+      "entities": [
+        "Q37555544"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Quast",
+      "entities": [
+        "Q37525230"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Riepma",
+      "entities": [
+        "Q37527542"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Rupard",
+      "entities": [
+        "Q37225667"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Schiller",
+      "entities": [
+        "Q15844320"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Screven",
+      "entities": [
+        "Q37444071"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Sethuraman",
+      "entities": [
+        "Q37186325"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Sinkler",
+      "entities": [
+        "Q37517931"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Smoot",
+      "entities": [
+        "Q36933632"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Snader",
+      "entities": [
+        "Q37511806"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Spangler",
+      "entities": [
+        "Q21492309"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Steves",
+      "entities": [
+        "Q37548951"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Talle",
+      "entities": [
+        "Q37296766"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Toothaker",
+      "entities": [
+        "Q36934272"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Turgeon",
+      "entities": [
+        "Q21511584"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Wasson",
+      "entities": [
+        "Q21508163"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Weck",
+      "entities": [
+        "Q37569327"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Wilcken",
+      "entities": [
+        "Q37313120"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Woolcott",
+      "entities": [
+        "Q8033780"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Wooley",
+      "entities": [
+        "Q37502312"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Woolley",
+      "entities": [
+        "Q37563902"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Wormer",
+      "entities": [
+        "Q37504508"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Youngblood",
+      "entities": [
+        "Q25802735"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "Zerbe",
+      "entities": [
+        "Q37489622"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "male",
+      "name": "deMey",
+      "entities": [
+        "Q122226946"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Arkwright",
+      "entities": [
+        "Q21489000"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Aurin",
+      "entities": [
+        "Q37434012"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Bergere",
+      "entities": [
+        "Q37253302"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Bix",
+      "entities": [
+        "Q37021885"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Burr",
+      "entities": [
+        "Q16865199"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Childress",
+      "entities": [
+        "Q37132138"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Coffey",
+      "entities": [
+        "Q16865667"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Coffin",
+      "entities": [
+        "Q16865668"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Cornett",
+      "entities": [
+        "Q16865771"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Dalzell",
+      "entities": [
+        "Q37317613"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Davisson",
+      "entities": [
+        "Q37299797"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Delsing",
+      "entities": [
+        "Q32778201"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Dillion",
+      "entities": [
+        "Q37505209"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Etheridge",
+      "entities": [
+        "Q30433557"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Farrer",
+      "entities": [
+        "Q29698156"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Frawley",
+      "entities": [
+        "Q48587060"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Gillespie",
+      "entities": [
+        "Q60756115"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Gratz",
+      "entities": [
+        "Q16863987"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Halbrook",
+      "entities": [
+        "Q16861656"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Halleck",
+      "entities": [
+        "Q37567284"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Hilliard",
+      "entities": [
+        "Q16276756"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Kafka",
+      "entities": [
+        "Q16851334"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Lascola",
+      "entities": [
+        "Q37524235"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Linker",
+      "entities": [
+        "Q28745221"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Lockwood",
+      "entities": [
+        "Q16872408"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Lowman",
+      "entities": [
+        "Q21448998"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Lyman",
+      "entities": [
+        "Q24122088"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "McIlvaine",
+      "entities": [
+        "Q56225591"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Mindell",
+      "entities": [
+        "Q6863761"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Norcott",
+      "entities": [
+        "Q36878893"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Perine",
+      "entities": [
+        "Q37253789"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Pond",
+      "entities": [
+        "Q21450328"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Raboy",
+      "entities": [
+        "Q37212334"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Samela",
+      "entities": [
+        "Q37180140"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Sedaghat",
+      "entities": [
+        "Q37140397"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Stallard",
+      "entities": [
+        "Q7597301"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Stilwell",
+      "entities": [
+        "Q37215066"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Troia",
+      "entities": [
+        "Q37186596"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Truesdell",
+      "entities": [
+        "Q37161698"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Weil",
+      "entities": [
+        "Q17035149"
+      ]
+    },
+    {
+      "country": "US",
+      "gender": "female",
+      "name": "Zeff",
+      "entities": [
+        "Q18390895"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Arnison",
+      "entities": [
+        "Q56537535"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Benz",
+      "entities": [
+        "Q15787722"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Cardwell",
+      "entities": [
+        "Q28802900"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Child",
+      "entities": [
+        "Q10954511"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Cornwell",
+      "entities": [
+        "Q37062668"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Dalgliesh",
+      "entities": [
+        "Q37514987"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Dalzell",
+      "entities": [
+        "Q37317613"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Dimsdale",
+      "entities": [
+        "Q5277795"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Dunsford",
+      "entities": [
+        "Q37509317"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Fairlie",
+      "entities": [
+        "Q16869883"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Gabrielli",
+      "entities": [
+        "Q17393034"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Garland",
+      "entities": [
+        "Q10661005"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Gawn",
+      "entities": [
+        "Q56038035"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Gemmell",
+      "entities": [
+        "Q1501169"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Goldman",
+      "entities": [
+        "Q1535908"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Harwood",
+      "entities": [
+        "Q16276437"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Heriot",
+      "entities": [
+        "Q37541579"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Hodge",
+      "entities": [
+        "Q16870816"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Hounsell",
+      "entities": [
+        "Q36895485"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Hounsom",
+      "entities": [
+        "Q63111716"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Howieson",
+      "entities": [
+        "Q19902432"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Hurford",
+      "entities": [
+        "Q20996881"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Jermy",
+      "entities": [
+        "Q16871169"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Kendle",
+      "entities": [
+        "Q37305860"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Kilner",
+      "entities": [
+        "Q6408086"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Ledlie",
+      "entities": [
+        "Q71733247"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Leyshon",
+      "entities": [
+        "Q6538120"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Matthewson",
+      "entities": [
+        "Q6791505"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "McAusland",
+      "entities": [
+        "Q6800012"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Pallas",
+      "entities": [
+        "Q37170585"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Portway",
+      "entities": [
+        "Q7232824"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Rogerson",
+      "entities": [
+        "Q7359360"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Scoble",
+      "entities": [
+        "Q37539898"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Skidmore",
+      "entities": [
+        "Q7535070"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Speed",
+      "entities": [
+        "Q21482644"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Sutcliffe",
+      "entities": [
+        "Q16884052"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Thurley",
+      "entities": [
+        "Q37537878"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Toddington",
+      "entities": [
+        "Q67417678"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Tollemache",
+      "entities": [
+        "Q7814374"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Wale",
+      "entities": [
+        "Q28035106"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Whitbread",
+      "entities": [
+        "Q37508955"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Whitley",
+      "entities": [
+        "Q17093955"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Whitton",
+      "entities": [
+        "Q37214380"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "male",
+      "name": "Wickens",
+      "entities": [
+        "Q7998329"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Arkwright",
+      "entities": [
+        "Q21489000"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Au",
+      "entities": [
+        "Q37493840"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Bamba",
+      "entities": [
+        "Q37547399"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Cadogan",
+      "entities": [
+        "Q16865288"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Cairns",
+      "entities": [
+        "Q21492781"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Deng",
+      "entities": [
+        "Q2578531"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Evetts",
+      "entities": [
+        "Q37505402"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Goody",
+      "entities": [
+        "Q16276026"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Guan",
+      "entities": [
+        "Q13380050"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Munday",
+      "entities": [
+        "Q37495776"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Phillis",
+      "entities": [
+        "Q7185972"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Syron",
+      "entities": [
+        "Q37200694"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Zhang",
+      "entities": [
+        "Q804909"
+      ]
+    },
+    {
+      "country": "GB",
+      "gender": "female",
+      "name": "Zhuang",
+      "entities": [
+        "Q1594283"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Boisson",
+      "entities": [
+        "Q28020161"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Capitaine",
+      "entities": [
+        "Q107427226"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Cuny",
+      "entities": [
+        "Q21506846"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Dulong",
+      "entities": [
+        "Q37433426"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Laval",
+      "entities": [
+        "Q23072571"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Massad",
+      "entities": [
+        "Q21492052"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Piere",
+      "entities": [
+        "Q37236688"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Riaudel",
+      "entities": [
+        "Q138111416"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "male",
+      "name": "Stiegler",
+      "entities": [
+        "Q21507966"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "female",
+      "name": "Abscheidt",
+      "entities": [
+        "Q98214885"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "female",
+      "name": "Cazimir",
+      "entities": [
+        "Q83344545"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "female",
+      "name": "Duranton",
+      "entities": [
+        "Q63568646"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "female",
+      "name": "Fang",
+      "entities": [
+        "Q10908506"
+      ]
+    },
+    {
+      "country": "FR",
+      "gender": "female",
+      "name": "Ody",
+      "entities": [
+        "Q37562515"
+      ]
+    },
+    {
+      "country": "KR",
+      "gender": "male",
+      "name": "최",
+      "entities": [
+        "Q16056287"
+      ]
+    },
+    {
+      "country": "KR",
+      "gender": "female",
+      "name": "전",
+      "entities": [
+        "Q1936737"
+      ]
+    },
+    {
+      "country": "DE",
+      "gender": "male",
+      "name": "Busch",
+      "entities": [
+        "Q1017270"
+      ]
+    },
+    {
+      "country": "DE",
+      "gender": "male",
+      "name": "He",
+      "entities": [
+        "Q15926381"
+      ]
+    },
+    {
+      "country": "DE",
+      "gender": "male",
+      "name": "Langer",
+      "entities": [
+        "Q1272686"
+      ]
+    },
+    {
+      "country": "IT",
+      "gender": "male",
+      "name": "Balestra",
+      "entities": [
+        "Q28919362"
+      ]
+    },
+    {
+      "country": "IT",
+      "gender": "male",
+      "name": "Vinciguerra",
+      "entities": [
+        "Q21510257"
+      ]
+    },
+    {
+      "country": "IT",
+      "gender": "female",
+      "name": "Falchi",
+      "entities": [
+        "Q21506683"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Bertolo",
+      "entities": [
+        "Q37522815"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Blanxart",
+      "entities": [
+        "Q115203251"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Duru",
+      "entities": [
+        "Q37047233"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Felices",
+      "entities": [
+        "Q37002566"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Mallo",
+      "entities": [
+        "Q37444983"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Otaola",
+      "entities": [
+        "Q123115738"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "male",
+      "name": "Viciano",
+      "entities": [
+        "Q97482136"
+      ]
+    },
+    {
+      "country": "ES",
+      "gender": "female",
+      "name": "Martija",
+      "entities": [
+        "Q57654802"
+      ]
+    },
+    {
+      "country": "PT",
+      "gender": "male",
+      "name": "Gonçalves",
+      "entities": [
+        "Q16451963"
+      ]
+    },
+    {
+      "country": "PT",
+      "gender": "male",
+      "name": "Nunes",
+      "entities": [
+        "Q21510934"
+      ]
+    },
+    {
+      "country": "BE",
+      "gender": "female",
+      "name": "Basten",
+      "entities": [
+        "Q37091237"
+      ]
+    },
+    {
+      "country": "CH",
+      "gender": "female",
+      "name": "Scilipoti",
+      "entities": [
+        "Q56816712"
+      ]
+    },
+    {
+      "country": "CA",
+      "gender": "male",
+      "name": "Li",
+      "entities": [
+        "Q686223"
+      ]
+    },
+    {
+      "country": "CA",
+      "gender": "female",
+      "name": "Liu",
+      "entities": [
+        "Q804970"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Aciolli",
+      "entities": [
+        "Q100519561"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Lambe",
+      "entities": [
+        "Q21510704"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Lemmo",
+      "entities": [
+        "Q37006406"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Lix",
+      "entities": [
+        "Q106549318"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Meira",
+      "entities": [
+        "Q10328328"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "male",
+      "name": "Niu",
+      "entities": [
+        "Q6676288"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "female",
+      "name": "Campos",
+      "entities": [
+        "Q1031576"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "female",
+      "name": "Carvalho",
+      "entities": [
+        "Q23774785"
+      ]
+    },
+    {
+      "country": "BR",
+      "gender": "female",
+      "name": "Guerra",
+      "entities": [
+        "Q14075030"
+      ]
+    },
+    {
+      "country": "MX",
+      "gender": "male",
+      "name": "Garza",
+      "entities": [
+        "Q16870129"
+      ]
+    },
+    {
+      "country": "MX",
+      "gender": "male",
+      "name": "González",
+      "entities": [
+        "Q5576697"
+      ]
+    },
+    {
+      "country": "MX",
+      "gender": "male",
+      "name": "Moreno",
+      "entities": [
+        "Q10613677"
+      ]
+    },
+    {
+      "country": "AR",
+      "gender": "male",
+      "name": "Bibiloni",
+      "entities": [
+        "Q37436961"
+      ]
+    },
+    {
+      "country": "AR",
+      "gender": "male",
+      "name": "Burgos",
+      "entities": [
+        "Q24232053"
+      ]
+    },
+    {
+      "country": "AR",
+      "gender": "male",
+      "name": "Gori",
+      "entities": [
+        "Q16870247"
+      ]
+    },
+    {
+      "country": "CO",
+      "gender": "male",
+      "name": "Reyes",
+      "entities": [
+        "Q5859694"
+      ]
+    },
+    {
+      "country": "ZA",
+      "gender": "male",
+      "name": "Gouws",
+      "entities": [
+        "Q48980597"
+      ]
+    },
+    {
+      "country": "ZA",
+      "gender": "female",
+      "name": "Abrahams",
+      "entities": [
+        "Q21446971"
+      ]
+    },
+    {
+      "country": "ZA",
+      "gender": "female",
+      "name": "Fourie",
+      "entities": [
+        "Q1440008"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "male",
+      "name": "Akanni",
+      "entities": [
+        "Q37441553"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "male",
+      "name": "Ishaq",
+      "entities": [
+        "Q37216427"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "male",
+      "name": "Sarki",
+      "entities": [
+        "Q37536538"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "female",
+      "name": "Akintunde",
+      "entities": [
+        "Q37474752"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "female",
+      "name": "Essien",
+      "entities": [
+        "Q36884443"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "female",
+      "name": "Gambo",
+      "entities": [
+        "Q37554637"
+      ]
+    },
+    {
+      "country": "NG",
+      "gender": "female",
+      "name": "Nweke",
+      "entities": [
+        "Q37513641"
+      ]
+    },
+    {
+      "country": "IN",
+      "gender": "male",
+      "name": "Gogoi",
+      "entities": [
+        "Q26000691"
+      ]
+    },
+    {
+      "country": "IN",
+      "gender": "male",
+      "name": "Tripathi",
+      "entities": [
+        "Q28164084"
+      ]
+    },
+    {
+      "country": "TR",
+      "gender": "male",
+      "name": "Kansu",
+      "entities": [
+        "Q55370737"
+      ]
+    },
+    {
+      "country": "TR",
+      "gender": "male",
+      "name": "Yazıcı",
+      "entities": [
+        "Q56541381"
+      ]
+    },
+    {
+      "country": "PL",
+      "gender": "male",
+      "name": "Gabszewicz",
+      "entities": [
+        "Q117321265"
+      ]
+    },
+    {
+      "country": "PL",
+      "gender": "male",
+      "name": "Siemieński",
+      "entities": [
+        "Q27973819"
+      ]
+    },
+    {
+      "country": "PL",
+      "gender": "female",
+      "name": "Czarkowska",
+      "entities": [
+        "Q112590715"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "任",
+      "entities": [
+        "Q7386141"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "余",
+      "entities": [
+        "Q1946438"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "夏",
+      "entities": [
+        "Q1043107"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "姚",
+      "entities": [
+        "Q2233698"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "宋",
+      "entities": [
+        "Q717770"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "尹",
+      "entities": [
+        "Q717555"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "彭",
+      "entities": [
+        "Q842166"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "方",
+      "entities": [
+        "Q10908506"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "沈",
+      "entities": [
+        "Q911493"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "胡",
+      "entities": [
+        "Q1132594"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "male",
+      "name": "范",
+      "entities": [
+        "Q11134579"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "唐",
+      "entities": [
+        "Q2233706"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "姜",
+      "entities": [
+        "Q1948499"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "戴",
+      "entities": [
+        "Q1929446"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "曹",
+      "entities": [
+        "Q710706"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "毛",
+      "entities": [
+        "Q1043021"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "田",
+      "entities": [
+        "Q15436271"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "程",
+      "entities": [
+        "Q9795791"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "薛",
+      "entities": [
+        "Q8045218"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "袁",
+      "entities": [
+        "Q716212"
+      ]
+    },
+    {
+      "country": "CN",
+      "gender": "female",
+      "name": "郭",
+      "entities": [
+        "Q4140836"
+      ]
+    },
+    {
+      "country": "FI",
+      "gender": "male",
+      "name": "Brunni",
+      "entities": [
+        "Q125377571"
+      ]
+    },
+    {
+      "country": "FI",
+      "gender": "male",
+      "name": "Hermansson",
+      "entities": [
+        "Q21508239"
+      ]
+    },
+    {
+      "country": "FI",
+      "gender": "male",
+      "name": "Lemmetty",
+      "entities": [
+        "Q114033551"
+      ]
+    },
+    {
+      "country": "FI",
+      "gender": "female",
+      "name": "Kallis",
+      "entities": [
+        "Q37322099"
+      ]
+    },
+    {
+      "country": "GH",
+      "gender": "female",
+      "name": "Serwaa",
+      "entities": [
+        "Q36893748"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "male",
+      "name": "Islam",
+      "entities": [
+        "Q36909358"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "male",
+      "name": "Wang",
+      "entities": [
+        "Q804943"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "female",
+      "name": "Leng",
+      "entities": [
+        "Q106918912"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "female",
+      "name": "Liang",
+      "entities": [
+        "Q13391233"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "female",
+      "name": "Peng",
+      "entities": [
+        "Q842166"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "female",
+      "name": "Ramli",
+      "entities": [
+        "Q7289721"
+      ]
+    },
+    {
+      "country": "MY",
+      "gender": "female",
+      "name": "Wang",
+      "entities": [
+        "Q804943"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "male",
+      "name": "Devik",
+      "entities": [
+        "Q40099490"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "male",
+      "name": "Garmann",
+      "entities": [
+        "Q30153625"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "male",
+      "name": "Kastrup",
+      "entities": [
+        "Q30136532"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "female",
+      "name": "Behring",
+      "entities": [
+        "Q36960315"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "female",
+      "name": "Hammer",
+      "entities": [
+        "Q1573697"
+      ]
+    },
+    {
+      "country": "NO",
+      "gender": "female",
+      "name": "Wold",
+      "entities": [
+        "Q16873858"
+      ]
+    },
+    {
+      "country": "PH",
+      "gender": "female",
+      "name": "Lopez",
+      "entities": [
+        "Q26078995"
+      ]
+    },
+    {
+      "country": "SG",
+      "gender": "male",
+      "name": "Huang",
+      "entities": [
+        "Q845104"
+      ]
+    },
+    {
+      "country": "SG",
+      "gender": "male",
+      "name": "Zhang",
+      "entities": [
+        "Q804909"
+      ]
+    },
+    {
+      "country": "SG",
+      "gender": "female",
+      "name": "Huang",
+      "entities": [
+        "Q845104"
+      ]
+    },
+    {
+      "country": "SG",
+      "gender": "female",
+      "name": "Liang",
+      "entities": [
+        "Q13391233"
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { isNativeName, nativeNameKey } from '../src/lib/native-name-policy.mjs';
 import { isUsableRankingAlias, isUsableRankingName } from '../src/lib/ranking-name-quality.mjs';
+import { isTranslatedForeignChineseName } from '../src/lib/chinese-translated-names.mjs';
 const manifest = JSON.parse(readFileSync('public/data/manifest.json', 'utf8'));
 assert.ok(manifest.appRankings?.length, 'Application rankings must be exported');
 let total = 0;
@@ -33,6 +34,11 @@ for (const entry of manifest.appRankings) {
       assert.ok(evidence?.source && ['published', 'country_frequency', 'public_people', 'country_association', 'name_corpus'].includes(evidence.kind),
         `Missing country usage evidence: ${entry.country}/${entry.type}/${row.name}`);
       if (evidence.kind === 'country_frequency' || evidence.kind === 'public_people') assert.ok(row.count > 0);
+      if (entry.country === 'CN') {
+        assert.ok(!isTranslatedForeignChineseName(row.name, entry.type) ||
+          !['public_people', 'country_association', 'name_corpus'].includes(evidence.kind));
+        if (evidence.kind === 'published') assert.equal(row.year, entry.type === 'surname' ? 2020 : 2021);
+      }
       if (entry.country === 'JP' && entry.type === 'given_name') assert.ok(!/^[いイ][まマ][ぬヌ][えエ][るル]$/u.test(row.name));
       sources.add(evidence.source);
       const key = gender + '|' + nativeNameKey(row.name);
@@ -49,6 +55,6 @@ for (const entry of manifest.appRankings) {
 }
 for (const source of ['South Australia — birth registrations 1944–2013', 'National Records of Scotland — births 1974–2025',
   'Central Statistics Office — Irish Babies’ Names 1964–2025', 'Central Statistics Office — babies’ surnames 2023–2025',
-  'KOSIS — 2015 census surname totals', '明治安田 — 名前調査（漢字・かな表記）', 'Wikidata — citizenship and name records'])
+  'KOSIS — 2015 census surname totals', '明治安田 — 名前調査（漢字・かな表記）'])
   assert.ok(sources.has(source), source);
 console.log(`Verified ${total} native application ranking records with consecutive ordinals.`);

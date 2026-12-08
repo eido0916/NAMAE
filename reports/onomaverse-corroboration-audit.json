@@ -1,0 +1,1317 @@
+{
+  "policy": "Onomaverse country counts require a matching Wikidata citizenship/name record for the same country and gender. This does not prove every name is culturally typical.",
+  "scopeCount": 187,
+  "candidate": 53660,
+  "corroborated": 23866,
+  "scopes": [
+    {
+      "country": "EG",
+      "type": "surname",
+      "candidate": 1842,
+      "corroborated": 292,
+      "excluded": 1550
+    },
+    {
+      "country": "TR",
+      "type": "given_name",
+      "candidate": 2732,
+      "corroborated": 1363,
+      "excluded": 1369
+    },
+    {
+      "country": "ZA",
+      "type": "given_name",
+      "candidate": 2205,
+      "corroborated": 985,
+      "excluded": 1220
+    },
+    {
+      "country": "MY",
+      "type": "given_name",
+      "candidate": 1654,
+      "corroborated": 497,
+      "excluded": 1157
+    },
+    {
+      "country": "EG",
+      "type": "given_name",
+      "candidate": 1444,
+      "corroborated": 308,
+      "excluded": 1136
+    },
+    {
+      "country": "CO",
+      "type": "given_name",
+      "candidate": 1785,
+      "corroborated": 733,
+      "excluded": 1052
+    },
+    {
+      "country": "IQ",
+      "type": "surname",
+      "candidate": 1022,
+      "corroborated": 129,
+      "excluded": 893
+    },
+    {
+      "country": "MY",
+      "type": "surname",
+      "candidate": 1080,
+      "corroborated": 278,
+      "excluded": 802
+    },
+    {
+      "country": "IQ",
+      "type": "given_name",
+      "candidate": 1018,
+      "corroborated": 226,
+      "excluded": 792
+    },
+    {
+      "country": "SA",
+      "type": "surname",
+      "candidate": 854,
+      "corroborated": 105,
+      "excluded": 749
+    },
+    {
+      "country": "SA",
+      "type": "given_name",
+      "candidate": 841,
+      "corroborated": 192,
+      "excluded": 649
+    },
+    {
+      "country": "MX",
+      "type": "given_name",
+      "candidate": 1538,
+      "corroborated": 910,
+      "excluded": 628
+    },
+    {
+      "country": "ZA",
+      "type": "surname",
+      "candidate": 1047,
+      "corroborated": 424,
+      "excluded": 623
+    },
+    {
+      "country": "IT",
+      "type": "surname",
+      "candidate": 2935,
+      "corroborated": 2369,
+      "excluded": 566
+    },
+    {
+      "country": "SD",
+      "type": "given_name",
+      "candidate": 664,
+      "corroborated": 98,
+      "excluded": 566
+    },
+    {
+      "country": "TR",
+      "type": "surname",
+      "candidate": 1987,
+      "corroborated": 1462,
+      "excluded": 525
+    },
+    {
+      "country": "YE",
+      "type": "surname",
+      "candidate": 553,
+      "corroborated": 33,
+      "excluded": 520
+    },
+    {
+      "country": "NG",
+      "type": "given_name",
+      "candidate": 1392,
+      "corroborated": 894,
+      "excluded": 498
+    },
+    {
+      "country": "SD",
+      "type": "surname",
+      "candidate": 509,
+      "corroborated": 49,
+      "excluded": 460
+    },
+    {
+      "country": "SG",
+      "type": "given_name",
+      "candidate": 627,
+      "corroborated": 194,
+      "excluded": 433
+    },
+    {
+      "country": "NG",
+      "type": "surname",
+      "candidate": 955,
+      "corroborated": 529,
+      "excluded": 426
+    },
+    {
+      "country": "IN",
+      "type": "given_name",
+      "candidate": 937,
+      "corroborated": 526,
+      "excluded": 411
+    },
+    {
+      "country": "SY",
+      "type": "given_name",
+      "candidate": 617,
+      "corroborated": 213,
+      "excluded": 404
+    },
+    {
+      "country": "YE",
+      "type": "given_name",
+      "candidate": 455,
+      "corroborated": 72,
+      "excluded": 383
+    },
+    {
+      "country": "NL",
+      "type": "given_name",
+      "candidate": 1216,
+      "corroborated": 841,
+      "excluded": 375
+    },
+    {
+      "country": "SY",
+      "type": "surname",
+      "candidate": 497,
+      "corroborated": 122,
+      "excluded": 375
+    },
+    {
+      "country": "LY",
+      "type": "given_name",
+      "candidate": 410,
+      "corroborated": 71,
+      "excluded": 339
+    },
+    {
+      "country": "DK",
+      "type": "given_name",
+      "candidate": 343,
+      "corroborated": 6,
+      "excluded": 337
+    },
+    {
+      "country": "PE",
+      "type": "given_name",
+      "candidate": 1152,
+      "corroborated": 817,
+      "excluded": 335
+    },
+    {
+      "country": "CO",
+      "type": "surname",
+      "candidate": 928,
+      "corroborated": 600,
+      "excluded": 328
+    },
+    {
+      "country": "CH",
+      "type": "given_name",
+      "candidate": 567,
+      "corroborated": 258,
+      "excluded": 309
+    },
+    {
+      "country": "LY",
+      "type": "surname",
+      "candidate": 318,
+      "corroborated": 24,
+      "excluded": 294
+    },
+    {
+      "country": "BO",
+      "type": "given_name",
+      "candidate": 590,
+      "corroborated": 304,
+      "excluded": 286
+    },
+    {
+      "country": "RU",
+      "type": "surname",
+      "candidate": 708,
+      "corroborated": 429,
+      "excluded": 279
+    },
+    {
+      "country": "CR",
+      "type": "given_name",
+      "candidate": 481,
+      "corroborated": 217,
+      "excluded": 264
+    },
+    {
+      "country": "MU",
+      "type": "given_name",
+      "candidate": 268,
+      "corroborated": 15,
+      "excluded": 253
+    },
+    {
+      "country": "IE",
+      "type": "given_name",
+      "candidate": 539,
+      "corroborated": 291,
+      "excluded": 248
+    },
+    {
+      "country": "SE",
+      "type": "given_name",
+      "candidate": 456,
+      "corroborated": 225,
+      "excluded": 231
+    },
+    {
+      "country": "KZ",
+      "type": "given_name",
+      "candidate": 298,
+      "corroborated": 82,
+      "excluded": 216
+    },
+    {
+      "country": "GT",
+      "type": "given_name",
+      "candidate": 370,
+      "corroborated": 162,
+      "excluded": 208
+    },
+    {
+      "country": "CM",
+      "type": "given_name",
+      "candidate": 456,
+      "corroborated": 254,
+      "excluded": 202
+    },
+    {
+      "country": "PA",
+      "type": "given_name",
+      "candidate": 365,
+      "corroborated": 163,
+      "excluded": 202
+    },
+    {
+      "country": "MX",
+      "type": "surname",
+      "candidate": 735,
+      "corroborated": 535,
+      "excluded": 200
+    },
+    {
+      "country": "SG",
+      "type": "surname",
+      "candidate": 286,
+      "corroborated": 93,
+      "excluded": 193
+    },
+    {
+      "country": "DZ",
+      "type": "given_name",
+      "candidate": 299,
+      "corroborated": 109,
+      "excluded": 190
+    },
+    {
+      "country": "AR",
+      "type": "given_name",
+      "candidate": 545,
+      "corroborated": 357,
+      "excluded": 188
+    },
+    {
+      "country": "PT",
+      "type": "given_name",
+      "candidate": 397,
+      "corroborated": 211,
+      "excluded": 186
+    },
+    {
+      "country": "IN",
+      "type": "surname",
+      "candidate": 527,
+      "corroborated": 343,
+      "excluded": 184
+    },
+    {
+      "country": "UY",
+      "type": "given_name",
+      "candidate": 414,
+      "corroborated": 240,
+      "excluded": 174
+    },
+    {
+      "country": "JO",
+      "type": "given_name",
+      "candidate": 272,
+      "corroborated": 100,
+      "excluded": 172
+    },
+    {
+      "country": "CL",
+      "type": "surname",
+      "candidate": 497,
+      "corroborated": 331,
+      "excluded": 166
+    },
+    {
+      "country": "NL",
+      "type": "surname",
+      "candidate": 320,
+      "corroborated": 171,
+      "excluded": 149
+    },
+    {
+      "country": "DZ",
+      "type": "surname",
+      "candidate": 172,
+      "corroborated": 24,
+      "excluded": 148
+    },
+    {
+      "country": "RU",
+      "type": "given_name",
+      "candidate": 280,
+      "corroborated": 138,
+      "excluded": 142
+    },
+    {
+      "country": "DE",
+      "type": "surname",
+      "candidate": 378,
+      "corroborated": 240,
+      "excluded": 138
+    },
+    {
+      "country": "LU",
+      "type": "given_name",
+      "candidate": 146,
+      "corroborated": 10,
+      "excluded": 136
+    },
+    {
+      "country": "PH",
+      "type": "given_name",
+      "candidate": 179,
+      "corroborated": 51,
+      "excluded": 128
+    },
+    {
+      "country": "CZ",
+      "type": "given_name",
+      "candidate": 289,
+      "corroborated": 164,
+      "excluded": 125
+    },
+    {
+      "country": "GH",
+      "type": "given_name",
+      "candidate": 245,
+      "corroborated": 123,
+      "excluded": 122
+    },
+    {
+      "country": "CA",
+      "type": "surname",
+      "candidate": 289,
+      "corroborated": 169,
+      "excluded": 120
+    },
+    {
+      "country": "PS",
+      "type": "given_name",
+      "candidate": 198,
+      "corroborated": 83,
+      "excluded": 115
+    },
+    {
+      "country": "OM",
+      "type": "given_name",
+      "candidate": 141,
+      "corroborated": 27,
+      "excluded": 114
+    },
+    {
+      "country": "MU",
+      "type": "surname",
+      "candidate": 114,
+      "corroborated": 1,
+      "excluded": 113
+    },
+    {
+      "country": "PE",
+      "type": "surname",
+      "candidate": 387,
+      "corroborated": 275,
+      "excluded": 112
+    },
+    {
+      "country": "DK",
+      "type": "surname",
+      "candidate": 111,
+      "corroborated": 1,
+      "excluded": 110
+    },
+    {
+      "country": "BN",
+      "type": "given_name",
+      "candidate": 110,
+      "corroborated": 1,
+      "excluded": 109
+    },
+    {
+      "country": "IE",
+      "type": "surname",
+      "candidate": 185,
+      "corroborated": 76,
+      "excluded": 109
+    },
+    {
+      "country": "PA",
+      "type": "surname",
+      "candidate": 206,
+      "corroborated": 99,
+      "excluded": 107
+    },
+    {
+      "country": "BO",
+      "type": "surname",
+      "candidate": 224,
+      "corroborated": 121,
+      "excluded": 103
+    },
+    {
+      "country": "JO",
+      "type": "surname",
+      "candidate": 132,
+      "corroborated": 31,
+      "excluded": 101
+    },
+    {
+      "country": "CM",
+      "type": "surname",
+      "candidate": 138,
+      "corroborated": 40,
+      "excluded": 98
+    },
+    {
+      "country": "SE",
+      "type": "surname",
+      "candidate": 129,
+      "corroborated": 31,
+      "excluded": 98
+    },
+    {
+      "country": "OM",
+      "type": "surname",
+      "candidate": 103,
+      "corroborated": 7,
+      "excluded": 96
+    },
+    {
+      "country": "CR",
+      "type": "surname",
+      "candidate": 183,
+      "corroborated": 88,
+      "excluded": 95
+    },
+    {
+      "country": "AO",
+      "type": "given_name",
+      "candidate": 116,
+      "corroborated": 22,
+      "excluded": 94
+    },
+    {
+      "country": "AT",
+      "type": "surname",
+      "candidate": 121,
+      "corroborated": 31,
+      "excluded": 90
+    },
+    {
+      "country": "AR",
+      "type": "surname",
+      "candidate": 277,
+      "corroborated": 188,
+      "excluded": 89
+    },
+    {
+      "country": "MT",
+      "type": "given_name",
+      "candidate": 95,
+      "corroborated": 9,
+      "excluded": 86
+    },
+    {
+      "country": "IL",
+      "type": "given_name",
+      "candidate": 312,
+      "corroborated": 227,
+      "excluded": 85
+    },
+    {
+      "country": "AL",
+      "type": "given_name",
+      "candidate": 116,
+      "corroborated": 36,
+      "excluded": 80
+    },
+    {
+      "country": "EC",
+      "type": "given_name",
+      "candidate": 101,
+      "corroborated": 22,
+      "excluded": 79
+    },
+    {
+      "country": "PT",
+      "type": "surname",
+      "candidate": 227,
+      "corroborated": 150,
+      "excluded": 77
+    },
+    {
+      "country": "HR",
+      "type": "given_name",
+      "candidate": 216,
+      "corroborated": 143,
+      "excluded": 73
+    },
+    {
+      "country": "PH",
+      "type": "surname",
+      "candidate": 103,
+      "corroborated": 31,
+      "excluded": 72
+    },
+    {
+      "country": "GH",
+      "type": "surname",
+      "candidate": 112,
+      "corroborated": 41,
+      "excluded": 71
+    },
+    {
+      "country": "GT",
+      "type": "surname",
+      "candidate": 136,
+      "corroborated": 65,
+      "excluded": 71
+    },
+    {
+      "country": "UY",
+      "type": "surname",
+      "candidate": 146,
+      "corroborated": 77,
+      "excluded": 69
+    },
+    {
+      "country": "HU",
+      "type": "given_name",
+      "candidate": 147,
+      "corroborated": 81,
+      "excluded": 66
+    },
+    {
+      "country": "BW",
+      "type": "given_name",
+      "candidate": 63,
+      "corroborated": 0,
+      "excluded": 63
+    },
+    {
+      "country": "LU",
+      "type": "surname",
+      "candidate": 68,
+      "corroborated": 5,
+      "excluded": 63
+    },
+    {
+      "country": "KZ",
+      "type": "surname",
+      "candidate": 80,
+      "corroborated": 20,
+      "excluded": 60
+    },
+    {
+      "country": "PR",
+      "type": "given_name",
+      "candidate": 59,
+      "corroborated": 1,
+      "excluded": 58
+    },
+    {
+      "country": "CZ",
+      "type": "surname",
+      "candidate": 90,
+      "corroborated": 33,
+      "excluded": 57
+    },
+    {
+      "country": "ID",
+      "type": "given_name",
+      "candidate": 78,
+      "corroborated": 24,
+      "excluded": 54
+    },
+    {
+      "country": "JM",
+      "type": "given_name",
+      "candidate": 74,
+      "corroborated": 23,
+      "excluded": 51
+    },
+    {
+      "country": "BN",
+      "type": "surname",
+      "candidate": 49,
+      "corroborated": 1,
+      "excluded": 48
+    },
+    {
+      "country": "LB",
+      "type": "given_name",
+      "candidate": 75,
+      "corroborated": 28,
+      "excluded": 47
+    },
+    {
+      "country": "AO",
+      "type": "surname",
+      "candidate": 62,
+      "corroborated": 18,
+      "excluded": 44
+    },
+    {
+      "country": "MA",
+      "type": "given_name",
+      "candidate": 60,
+      "corroborated": 16,
+      "excluded": 44
+    },
+    {
+      "country": "AE",
+      "type": "given_name",
+      "candidate": 56,
+      "corroborated": 18,
+      "excluded": 38
+    },
+    {
+      "country": "TN",
+      "type": "given_name",
+      "candidate": 48,
+      "corroborated": 13,
+      "excluded": 35
+    },
+    {
+      "country": "IR",
+      "type": "given_name",
+      "candidate": 53,
+      "corroborated": 19,
+      "excluded": 34
+    },
+    {
+      "country": "MT",
+      "type": "surname",
+      "candidate": 39,
+      "corroborated": 6,
+      "excluded": 33
+    },
+    {
+      "country": "RS",
+      "type": "given_name",
+      "candidate": 57,
+      "corroborated": 24,
+      "excluded": 33
+    },
+    {
+      "country": "PR",
+      "type": "surname",
+      "candidate": 32,
+      "corroborated": 0,
+      "excluded": 32
+    },
+    {
+      "country": "HR",
+      "type": "surname",
+      "candidate": 33,
+      "corroborated": 2,
+      "excluded": 31
+    },
+    {
+      "country": "AE",
+      "type": "surname",
+      "candidate": 37,
+      "corroborated": 9,
+      "excluded": 28
+    },
+    {
+      "country": "PS",
+      "type": "surname",
+      "candidate": 51,
+      "corroborated": 23,
+      "excluded": 28
+    },
+    {
+      "country": "LT",
+      "type": "given_name",
+      "candidate": 58,
+      "corroborated": 31,
+      "excluded": 27
+    },
+    {
+      "country": "BH",
+      "type": "given_name",
+      "candidate": 31,
+      "corroborated": 6,
+      "excluded": 25
+    },
+    {
+      "country": "JM",
+      "type": "surname",
+      "candidate": 55,
+      "corroborated": 30,
+      "excluded": 25
+    },
+    {
+      "country": "LB",
+      "type": "surname",
+      "candidate": 49,
+      "corroborated": 24,
+      "excluded": 25
+    },
+    {
+      "country": "TN",
+      "type": "surname",
+      "candidate": 29,
+      "corroborated": 4,
+      "excluded": 25
+    },
+    {
+      "country": "EC",
+      "type": "surname",
+      "candidate": 32,
+      "corroborated": 8,
+      "excluded": 24
+    },
+    {
+      "country": "HU",
+      "type": "surname",
+      "candidate": 44,
+      "corroborated": 21,
+      "excluded": 23
+    },
+    {
+      "country": "MA",
+      "type": "surname",
+      "candidate": 28,
+      "corroborated": 5,
+      "excluded": 23
+    },
+    {
+      "country": "AL",
+      "type": "surname",
+      "candidate": 36,
+      "corroborated": 14,
+      "excluded": 22
+    },
+    {
+      "country": "BW",
+      "type": "surname",
+      "candidate": 23,
+      "corroborated": 1,
+      "excluded": 22
+    },
+    {
+      "country": "AZ",
+      "type": "given_name",
+      "candidate": 27,
+      "corroborated": 7,
+      "excluded": 20
+    },
+    {
+      "country": "EE",
+      "type": "given_name",
+      "candidate": 36,
+      "corroborated": 16,
+      "excluded": 20
+    },
+    {
+      "country": "ID",
+      "type": "surname",
+      "candidate": 27,
+      "corroborated": 9,
+      "excluded": 18
+    },
+    {
+      "country": "IL",
+      "type": "surname",
+      "candidate": 44,
+      "corroborated": 26,
+      "excluded": 18
+    },
+    {
+      "country": "IS",
+      "type": "given_name",
+      "candidate": 20,
+      "corroborated": 2,
+      "excluded": 18
+    },
+    {
+      "country": "BD",
+      "type": "surname",
+      "candidate": 28,
+      "corroborated": 12,
+      "excluded": 16
+    },
+    {
+      "country": "HN",
+      "type": "given_name",
+      "candidate": 18,
+      "corroborated": 2,
+      "excluded": 16
+    },
+    {
+      "country": "LT",
+      "type": "surname",
+      "candidate": 15,
+      "corroborated": 0,
+      "excluded": 15
+    },
+    {
+      "country": "EE",
+      "type": "surname",
+      "candidate": 17,
+      "corroborated": 4,
+      "excluded": 13
+    },
+    {
+      "country": "BH",
+      "type": "surname",
+      "candidate": 14,
+      "corroborated": 3,
+      "excluded": 11
+    },
+    {
+      "country": "IR",
+      "type": "surname",
+      "candidate": 21,
+      "corroborated": 10,
+      "excluded": 11
+    },
+    {
+      "country": "KW",
+      "type": "given_name",
+      "candidate": 12,
+      "corroborated": 1,
+      "excluded": 11
+    },
+    {
+      "country": "KW",
+      "type": "surname",
+      "candidate": 11,
+      "corroborated": 0,
+      "excluded": 11
+    },
+    {
+      "country": "MD",
+      "type": "given_name",
+      "candidate": 18,
+      "corroborated": 8,
+      "excluded": 10
+    },
+    {
+      "country": "RS",
+      "type": "surname",
+      "candidate": 10,
+      "corroborated": 0,
+      "excluded": 10
+    },
+    {
+      "country": "BI",
+      "type": "given_name",
+      "candidate": 13,
+      "corroborated": 4,
+      "excluded": 9
+    },
+    {
+      "country": "DJ",
+      "type": "given_name",
+      "candidate": 9,
+      "corroborated": 0,
+      "excluded": 9
+    },
+    {
+      "country": "QA",
+      "type": "given_name",
+      "candidate": 10,
+      "corroborated": 1,
+      "excluded": 9
+    },
+    {
+      "country": "MD",
+      "type": "surname",
+      "candidate": 9,
+      "corroborated": 1,
+      "excluded": 8
+    },
+    {
+      "country": "TM",
+      "type": "given_name",
+      "candidate": 8,
+      "corroborated": 0,
+      "excluded": 8
+    },
+    {
+      "country": "AF",
+      "type": "surname",
+      "candidate": 14,
+      "corroborated": 7,
+      "excluded": 7
+    },
+    {
+      "country": "BD",
+      "type": "given_name",
+      "candidate": 8,
+      "corroborated": 1,
+      "excluded": 7
+    },
+    {
+      "country": "HT",
+      "type": "given_name",
+      "candidate": 9,
+      "corroborated": 2,
+      "excluded": 7
+    },
+    {
+      "country": "AZ",
+      "type": "surname",
+      "candidate": 9,
+      "corroborated": 3,
+      "excluded": 6
+    },
+    {
+      "country": "AF",
+      "type": "given_name",
+      "candidate": 8,
+      "corroborated": 3,
+      "excluded": 5
+    },
+    {
+      "country": "DJ",
+      "type": "surname",
+      "candidate": 6,
+      "corroborated": 1,
+      "excluded": 5
+    },
+    {
+      "country": "BI",
+      "type": "surname",
+      "candidate": 4,
+      "corroborated": 0,
+      "excluded": 4
+    },
+    {
+      "country": "HN",
+      "type": "surname",
+      "candidate": 5,
+      "corroborated": 1,
+      "excluded": 4
+    },
+    {
+      "country": "IS",
+      "type": "surname",
+      "candidate": 4,
+      "corroborated": 0,
+      "excluded": 4
+    },
+    {
+      "country": "AU",
+      "type": "given_name",
+      "candidate": 7,
+      "corroborated": 4,
+      "excluded": 3
+    },
+    {
+      "country": "BF",
+      "type": "given_name",
+      "candidate": 4,
+      "corroborated": 1,
+      "excluded": 3
+    },
+    {
+      "country": "BG",
+      "type": "surname",
+      "candidate": 4,
+      "corroborated": 1,
+      "excluded": 3
+    },
+    {
+      "country": "QA",
+      "type": "surname",
+      "candidate": 3,
+      "corroborated": 0,
+      "excluded": 3
+    },
+    {
+      "country": "TM",
+      "type": "surname",
+      "candidate": 3,
+      "corroborated": 0,
+      "excluded": 3
+    },
+    {
+      "country": "KR",
+      "type": "surname",
+      "candidate": 100,
+      "corroborated": 98,
+      "excluded": 2
+    },
+    {
+      "country": "UZ",
+      "type": "given_name",
+      "candidate": 2,
+      "corroborated": 0,
+      "excluded": 2
+    },
+    {
+      "country": "VE",
+      "type": "given_name",
+      "candidate": 2,
+      "corroborated": 0,
+      "excluded": 2
+    },
+    {
+      "country": "BF",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 0,
+      "excluded": 1
+    },
+    {
+      "country": "SK",
+      "type": "given_name",
+      "candidate": 3,
+      "corroborated": 2,
+      "excluded": 1
+    },
+    {
+      "country": "UZ",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 0,
+      "excluded": 1
+    },
+    {
+      "country": "VN",
+      "type": "given_name",
+      "candidate": 1,
+      "corroborated": 0,
+      "excluded": 1
+    },
+    {
+      "country": "VN",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 0,
+      "excluded": 1
+    },
+    {
+      "country": "AU",
+      "type": "surname",
+      "candidate": 14,
+      "corroborated": 14,
+      "excluded": 0
+    },
+    {
+      "country": "BG",
+      "type": "given_name",
+      "candidate": 6,
+      "corroborated": 6,
+      "excluded": 0
+    },
+    {
+      "country": "CY",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "CY",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "ET",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "ET",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "GE",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "GE",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "GR",
+      "type": "given_name",
+      "candidate": 4,
+      "corroborated": 4,
+      "excluded": 0
+    },
+    {
+      "country": "GR",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "HK",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "HK",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "HT",
+      "type": "surname",
+      "candidate": 4,
+      "corroborated": 4,
+      "excluded": 0
+    },
+    {
+      "country": "KH",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "KH",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "MO",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "MO",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "MV",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "MV",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "PK",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "PK",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "RO",
+      "type": "given_name",
+      "candidate": 3,
+      "corroborated": 3,
+      "excluded": 0
+    },
+    {
+      "country": "RO",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 1,
+      "excluded": 0
+    },
+    {
+      "country": "SK",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 1,
+      "excluded": 0
+    },
+    {
+      "country": "UA",
+      "type": "given_name",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "UA",
+      "type": "surname",
+      "candidate": 0,
+      "corroborated": 0,
+      "excluded": 0
+    },
+    {
+      "country": "VE",
+      "type": "surname",
+      "candidate": 1,
+      "corroborated": 1,
+      "excluded": 0
+    }
+  ]
+}

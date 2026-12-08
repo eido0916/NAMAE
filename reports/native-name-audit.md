@@ -103,7 +103,7 @@
 |モルドバ (MD)|38/38|23/23|Dragoș / Elena / Marin / Popa / Vasile / Gori|
 |マルタ (MT)|103/103|45/45|Joseph / Elaine / Elena / Borg / Camilleri / Vella|
 |モルディブ (MV)|0/59|0/27||
-|パキスタン (PK)|2/26|0/3|فاطمة / مريم|
+|パキスタン (PK)|26/26|3/3|Ishaq / Akram / Faiz / Akhtar / Deen / Ayaz|
 |プエルトリコ (PR)|79/79|32/32|Jose / Luis / Carlos / Rivera / Rodriguez / Torres|
 |ルーマニア (RO)|21/21|13/13|Bogdan / Dragoș / Ion / Balogh / Popa / Popescu|
 |セルビア (RS)|80/80|20/20|Milivoje / Nikola / Marko / Jana / Le / Степанов|
