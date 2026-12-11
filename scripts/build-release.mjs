@@ -76,7 +76,8 @@ for (const [key, path] of Object.entries(details.shards)) {
   details.shards[key] = cleanedPath;
 }
 writeFileSync(join(outputRoot, 'name-details/manifest.json'), JSON.stringify(details));
-cpSync(join(root, 'public/flags'), join(project, 'public/flags'), { recursive: true });
+for (const directory of ['flags', 'card-art'])
+  cpSync(join(root, 'public', directory), join(project, 'public', directory), { recursive: true });
 cpSync(join(root, 'public/ads.txt'), join(project, 'public/ads.txt'));
 for (const file of ['src', 'package.json', 'tsconfig.json', 'next.config.ts', 'postcss.config.mjs', 'vercel.json'])
   cpSync(join(root, file), join(project, file), { recursive: true, filter: source => !/[\\/]src[\\/](?:data|reference-data)[\\/]/.test(source) });

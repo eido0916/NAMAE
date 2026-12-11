@@ -40,6 +40,8 @@ jobs:
           npm run build:release 2>&1 | tee "$RUNNER_TEMP/namae-release-build.log"
           release_dir=$(sed -n 's/^Static release: //p' "$RUNNER_TEMP/namae-release-build.log")
           test -f "$release_dir/data/manifest.json"
+          test -f "$release_dir/card-art/it.webp"
+          test -f "$release_dir/card-art/plates/classical.webp"
           : > "$release_dir/.nojekyll"
           printf 'directory=%s\n' "$release_dir" >> "$GITHUB_OUTPUT"
       - name: Verify source licenses
