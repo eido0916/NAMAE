@@ -1,7 +1,8 @@
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, symlinkSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { exportApplicationRankings } from './export-application-rankings.mjs';
 import { verifyReleaseRankings } from './verify-release-rankings.mjs';
 
@@ -51,6 +52,17 @@ const version = digest([original.dataVersion, ledger, snapshots, ...['scripts/ap
 const appRankings = await exportApplicationRankings(root, outputRoot, original, { inputRoot, permits, version });
 const sources = ledger.sources.filter(source => source.redistributionStatus === 'permitted');
 const audited = verifyReleaseRankings(outputRoot, appRankings, permits);
+for (const entry of appRankings) {
+  for (const chunk of entry.chunks) {
+    const source = join(outputRoot, chunk.path.slice('/data/'.length));
+    const compressed = gzipSync(readFileSync(source), { level: 6 });
+    writeFileSync(source + '.gz', compressed);
+    rmSync(source);
+    chunk.path += '.gz';
+    chunk.sha256 = createHash('sha256').update(compressed).digest('hex');
+    chunk.bytes = compressed.length;
+  }
+}
 writeFileSync(join(project, 'quality-audit.json'), JSON.stringify({ dataVersion: version, countries: audited }, null, 2) + '\n');
 console.log(`Verified ${appRankings.reduce((total, entry) => total + entry.records, 0)} release ranking rows.`);
 const available = new Set(appRankings.filter(entry => entry.records > 0).map(entry => entry.country + '/' + entry.type));

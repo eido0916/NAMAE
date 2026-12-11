@@ -87,7 +87,12 @@ async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
     const response = await fetch(withBasePath(path), init);
     if (!response.ok)
       throw new Error(`診断データを読み込めませんでした (${response.status})`);
-    return response.json() as Promise<T>;
+    if (path.endsWith('.json.gz') && response.headers.get('content-encoding') !== 'gzip') {
+      if (!response.body || typeof DecompressionStream === 'undefined')
+        throw new Error('このブラウザーは圧縮された診断データを読み込めません。');
+      return await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json() as T;
+    }
+    return await response.json() as T;
   } catch (error) {
     reportOperationalError("data_load_failed", {
       asset: path.includes("manifest") ? "manifest" : "ranking_data",

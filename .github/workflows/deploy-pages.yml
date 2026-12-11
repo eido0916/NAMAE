@@ -42,6 +42,9 @@ jobs:
           test -f "$release_dir/data/manifest.json"
           test -f "$release_dir/card-art/it.webp"
           test -f "$release_dir/card-art/plates/classical.webp"
+          release_bytes=$(du -sb "$release_dir" | cut -f1)
+          echo "Release payload: $release_bytes bytes"
+          test "$release_bytes" -lt 900000000
           : > "$release_dir/.nojekyll"
           printf 'directory=%s\n' "$release_dir" >> "$GITHUB_OUTPUT"
       - name: Verify source licenses
