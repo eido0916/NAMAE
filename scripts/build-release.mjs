@@ -105,11 +105,16 @@ const build = spawnSync(process.execPath, [join(root, 'node_modules/next/dist/bi
 if (build.status !== 0) throw build.error ?? Error('Release build failed');
 renameSync(outputRoot, join(project, 'out/data'));
 // Netlify reads response headers from the publish directory, not vercel.json.
+// AdSense loads scripts and frames from changing Google domains. Keep the
+// directives that do not restrict those resources on the approved domain.
+const cspHeader = url.hostname === 'namaeworld.com'
+  ? "  Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'\n"
+  : "  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'\n";
 writeFileSync(join(project, 'out/_headers'), `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+${cspHeader}
 
 /data/manifest.json
   Cache-Control: public, max-age=0, must-revalidate
