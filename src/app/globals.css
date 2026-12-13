@@ -375,9 +375,10 @@ h1 {
   margin-bottom: 22px;
 }
 .mini-star {
-  font-size: 31px;
+  width: 31px;
+  height: 31px;
   color: var(--accent);
-  line-height: 1;
+  display: block;
 }
 .form-card h2 {
   font-size: 20px;

@@ -1,5 +1,27 @@
 import { test, expect } from "@playwright/test";
 import { readFile } from "node:fs/promises";
+test("iPhone save button offers the PNG to Photos", async ({ page }) => {
+  await page.goto("http://localhost:3000");
+  await page.getByRole("button", { name: "じゅん", exact: true }).click();
+  await page.getByRole("button", { name: "世界の名前を見る" }).click();
+  await expect(page.getByRole("button", { name: "結果を画像保存" })).toBeVisible();
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, "userAgent", {
+      configurable: true,
+      value: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1",
+    });
+    Object.defineProperty(navigator, "canShare", { configurable: true, value: () => true });
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: async (data: ShareData) => {
+        if (data.files?.length !== 1 || data.files[0].name !== "namae-story.png" || data.files[0].type !== "image/png" || data.text || data.url)
+          throw new Error("Expected only the PNG image");
+      },
+    });
+  });
+  await page.getByRole("button", { name: "結果を画像保存" }).click();
+  await expect(page.getByRole("status")).toHaveText("表示されたメニューの「画像を保存」を選ぶと写真に保存できます。");
+});
 test("country results show their real source ranks rather than dictionary suggestions", async ({ page }) => {
   await page.goto("http://localhost:3000/name");
   await page.locator("#name").fill("ああす");

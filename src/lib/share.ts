@@ -65,7 +65,21 @@ export async function createResultImage(result: Diagnosis): Promise<Blob> {
  return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('画像を保存できません')),'image/png'));
 }
 function download(blob:Blob) { const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='namae-story.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000); }
-export async function saveResult(result:Diagnosis) {download(await createResultImage(result));return '画像を保存しました。ダウンロードをご確認ください。';}
+export function isIos() {
+ return /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+export async function saveResult(result:Diagnosis): Promise<'share-sheet' | 'download'> {
+ const blob = await createResultImage(result);
+ if (isIos() && navigator.share) {
+  const file = new File([blob], 'namae-story.png', {type:'image/png'});
+  if (navigator.canShare?.({files:[file]})) {
+   await navigator.share({files:[file]});
+   return 'share-sheet';
+  }
+ }
+ download(blob);
+ return 'download';
+}
 export async function shareResult(result:Diagnosis) { const blob=await createResultImage(result);const file=new File([blob],'namae-story.png',{type:'image/png'});const scope=result.meta.rankingScope === 'app' ? appRankNote('ja') : result.meta.rankingScope === 'public_people' ? '公開人物データ内の順位（全国人口・出生の順位ではありません）' : result.matches.length ? '各資料の対象内の順位' : '順位データなし';const copy=getUiCopy(result.input.sourceCountry);const sourceName=result.record?formatName(result.record):result.input.name;const names=result.matches.map(m=>`${m.country.flag} ${formatName(m.record)}`).join(' / ');const text=result.input.sourceCountry && result.input.sourceCountry !== 'JP' ? `${copy.tagline} ${sourceName} → ${names}. #NAMAE (${result.matches.length ? copy.rank : copy.noData})` : `もし海外で生まれていたら、${sourceName}は ${names}。#NAMAE（${scope}）`;
  const summary = result.meta.rankingScope === 'app' ? text + ' · ' + appRankNote(copy.lang) : result.meta.rankingScope === 'public_people' ? text + ' · ' + getRankingScopeCopy(copy.lang).hint : text;
  const sharedText = summary + '\n' + window.location.origin + '/';
