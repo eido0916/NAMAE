@@ -31,7 +31,7 @@ import { isIos, saveResult, shareResult } from "@/lib/share";
 import { formatName } from "@/lib/name-presentation";
 import type { Diagnosis, DiagnosisInput, Gender, NameType, RankingScope } from "@/lib/types";
 import { NameDetailsDialog } from "./name-details";
-import { countryNativeNames, formatEquivalentRank, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
+import { countryNativeNames, formatEquivalentRank, getSaveSheetHint, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
 import { getRankingScopeCopy } from "@/lib/ranking-scope-copy";
 import { withBasePath } from "@/lib/base-path";
 import { getCountryCardTheme } from "@/lib/country-card-theme";
@@ -506,9 +506,9 @@ export function Results() {
     setBusy(true);
     try {
       if (kind === "save") {
-        if (isIos()) setStatus(copy.saveSheetHint);
+        if (isIos()) setStatus(getSaveSheetHint(sourceCountry));
         const method = await saveResult(result);
-        setStatus(method === "share-sheet" ? copy.saveSheetHint : copy.saved);
+        setStatus(method === "share-sheet" ? getSaveSheetHint(sourceCountry) : copy.saved);
       } else {
         const message = await shareResult(result);
         setStatus(sourceCountry === "JP" ? message : copy.shared);
@@ -701,7 +701,7 @@ export function Results() {
           </article>
           );
         })}
-        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} aliases={detailMatch.record.usageEvidence?.kind === 'published' ? detailMatch.record.aliases : undefined} close={() => setDetailMatch(null)} />}
+        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} aliases={detailMatch.record.aliases} close={() => setDetailMatch(null)} />}
         {result.unavailableCountries?.map(({ country, reason }, i) => {
           const cardTheme = getCountryCardTheme(country.code);
           const cardStyle = cardTheme ? {

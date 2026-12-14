@@ -1,5 +1,6 @@
 import { test, expect as baseExpect, type Page } from "@playwright/test";
 import { getUiCopy } from "../src/lib/ui-copy";
+import { latinReading } from "../src/lib/latin-reading";
 const expect = baseExpect.configure({ timeout: 30000 });
 test.describe.configure({ timeout: 120000 });
 async function chooseCountry(page: Page, country: string) {
@@ -7,6 +8,23 @@ async function chooseCountry(page: Page, country: string) {
   await page.locator(".country-select").getByRole("combobox").fill(country);
   await page.getByRole("option").filter({ hasText: country }).first().click();
 }
+
+test("foreign-country results show Latin readings for Japanese and Korean names", async ({ page }) => {
+  await page.goto("http://localhost:3000/name");
+  await chooseCountry(page, "United States");
+  await page.locator("#name").fill("Liam");
+  await page.getByRole("button", { name: "Find my world names" }).click();
+  for (const country of ["Japan", "South Korea"]) {
+    const card = page.locator(".match-card").filter({ hasText: country });
+    await expect(card).toBeVisible();
+    const name = (await card.locator("h3").textContent())!;
+    const expected = latinReading(country === "Japan" ? "JP" : "KR", name);
+    expect(expected).toBeTruthy();
+    await card.getByRole("button").click();
+    await expect(page.getByRole("dialog").locator(".detail-reading")).toContainText(expected!);
+    await page.getByRole("dialog").getByRole("button", { name: "Close details" }).click();
+  }
+});
 
 test("country selection updates input and US results can include Japan", async ({ page }) => {
   test.setTimeout(120000);

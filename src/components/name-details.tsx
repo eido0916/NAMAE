@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { withBasePath } from '@/lib/base-path';
 import { loadNameDetails, collectNameDetails, type NameDetails, type DetailEntity } from '@/lib/name-details';
 import { nameReadingHint } from '@/lib/name-reading.mjs';
+import { latinReading } from '@/lib/latin-reading';
 import { sourcedPinyin, wikidataNameSearch, wikipediaNameSearch } from '@/lib/name-detail-search.mjs';
 import { getDetailCopy, getDetailReadingCopy, detailUiLanguage } from '@/lib/detail-copy';
 import { localizedCountryName } from '@/lib/ui-copy';
@@ -51,6 +52,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, aliases,
   const [lookup, setLookup] = useState<NameDetails['lookup']>();
   const hint = nameReadingHint(country.code, name);
   const pinyin = sourcedPinyin(country.code, aliases);
+  const latinHint = sourceCountry === 'JP' ? undefined : latinReading(country.code, name, aliases, details?.reading?.text, hint?.text);
   const staticRelease = process.env.NEXT_PUBLIC_NAMAE_RELEASE === '1';
   useEffect(() => {
     const element = dialog.current!;
@@ -101,6 +103,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, aliases,
     <h2 id="name-detail-title">{name}</h2>
     {language === 'ja' && details?.reading ? <p className="detail-reading">{readingCopy.reading}: {details.reading.text} <a href={details.reading.source} target="_blank" rel="noopener noreferrer" aria-label={copy.source}>↗</a></p>
       : pinyin ? <p className="detail-reading">Pinyin: {pinyin}</p>
+      : latinHint ? <p className="detail-reading">{readingCopy.hint} (Latin): {latinHint}</p>
       : language === 'ja' && hint ? <p className="detail-reading">{readingCopy.hint}: {hint.text}</p>
       : (details || error) && <p className="detail-reading">{readingCopy.missing}</p>}
     {!details && !error && <p role="status">{copy.loading}</p>}
