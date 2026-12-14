@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import { readFile } from "node:fs/promises";
 test("iPhone save button offers the PNG to Photos", async ({ page }) => {
   await page.goto("http://localhost:3000");
-  await page.getByRole("button", { name: "じゅん", exact: true }).click();
+  await page.locator("#name").fill("じゅん");
   await page.getByRole("button", { name: "世界の名前を見る" }).click();
   await expect(page.getByRole("button", { name: "結果を画像保存" })).toBeVisible();
   await page.evaluate(() => {
