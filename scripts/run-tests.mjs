@@ -12,6 +12,7 @@ await import("../tests/observed-name-rankings.test.ts");
 await import("../tests/mass-name-expansion.test.ts");
 await import("../tests/us-historical-names.test.mjs");
 await import("../tests/detail-localization.test.mjs");
+await import("../tests/latin-reading.test.ts");
 await import("../tests/language-expansion.test.ts");
 await import("../tests/source-country.test.ts");
 await import("../tests/rank-alternatives.test.ts");

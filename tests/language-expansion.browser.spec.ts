@@ -1,6 +1,7 @@
 import { test, expect as baseExpect } from '@playwright/test';
 import { countryNativeNames, getUiCopy, getCountryPickerCopy } from '../src/lib/ui-copy';
 import { getDetailCopy, getDetailReadingCopy } from '../src/lib/detail-copy';
+import { latinReading } from '../src/lib/latin-reading';
 
 const additions = ['IT','ES','PT','BR','CN','TW','NL','SE','DK','NO','FI','PL','RU','TR'];
 const expect = baseExpect.configure({ timeout: 30000 });
@@ -43,7 +44,9 @@ test('new languages persist through results and Japan detail errors', async ({ p
     const dialog = page.getByRole('dialog');
     await expect(dialog).toHaveAttribute('lang', copy.lang);
     await expect(dialog.getByRole('alert')).toContainText(getDetailCopy(code).error);
-    await expect(dialog.locator('.detail-reading')).toHaveText(getDetailReadingCopy(code).missing);
+    const latin = latinReading('JP', await dialog.locator('h2').innerText());
+    if (latin) await expect(dialog.locator('.detail-reading')).toContainText(latin);
+    else await expect(dialog.locator('.detail-reading')).toHaveText(getDetailReadingCopy(code).missing);
     await expect(dialog.getByRole('button', { name: getDetailCopy(code).retry })).toBeVisible();
     if (code === 'TW') await dialog.screenshot({ path: 'test-results/traditional-chinese-details.png', animations: 'disabled' });
   }

@@ -144,3 +144,14 @@ export function localizeInputError(message: string, country: string) {
   if (message.includes("データ") || message.includes("読み込")) return copy.dataError;
   return copy.diagnosisError;
 }
+
+export function getSaveSheetHint(country: string) {
+  const hints: Record<string, string> = {
+    ja: '表示されたメニューの「画像を保存」を選ぶと写真に保存できます。',
+    en: 'Choose Save Image in the menu to add it to Photos.',
+    fr: 'Choisissez Enregistrer l’image dans le menu pour l’ajouter à Photos.',
+    ko: '메뉴에서 이미지 저장을 선택하면 사진 앱에 저장됩니다.',
+    de: 'Wähle im Menü Bild sichern, um es in Fotos zu speichern.',
+  };
+  return hints[countryLanguage(country)] ?? hints.en;
+}

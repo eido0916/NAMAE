@@ -27,11 +27,11 @@ import {
   resolveJapaneseAppGivenNameReading,
 } from "@/lib/engine";
 import { loadAppInputName, loadDiagnosisData, loadInputData, loadInputReferenceName } from "@/lib/data-loader";
-import { saveResult, shareResult } from "@/lib/share";
+import { isIos, saveResult, shareResult } from "@/lib/share";
 import { formatName } from "@/lib/name-presentation";
 import type { Diagnosis, DiagnosisInput, Gender, NameType, RankingScope } from "@/lib/types";
 import { NameDetailsDialog } from "./name-details";
-import { countryNativeNames, formatEquivalentRank, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
+import { countryNativeNames, formatEquivalentRank, getSaveSheetHint, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
 import { getRankingScopeCopy } from "@/lib/ranking-scope-copy";
 import { withBasePath } from "@/lib/base-path";
 import { getCountryCardTheme } from "@/lib/country-card-theme";
@@ -275,7 +275,9 @@ function NameForm({ initialType }: { initialType: NameType }) {
   return (
     <form onSubmit={submit} className="glass form-card" lang={copy.lang}>
       <div className="form-heading">
-        <span className="mini-star">✳</span>
+        <svg className="mini-star" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 2v28M2 16h28M6 6l20 20M26 6 6 26" stroke="currentColor" strokeWidth="1.7" />
+        </svg>
       </div>
       <h2>{copy.title}</h2>
       {sourceCountry !== "JP" && <p className="muted">{copy.intro}</p>}
@@ -503,8 +505,14 @@ export function Results() {
     if (!result) return;
     setBusy(true);
     try {
-      const message = await (kind === "save" ? saveResult(result) : shareResult(result));
-      setStatus(sourceCountry === "JP" ? message : kind === "save" ? copy.saved : copy.shared);
+      if (kind === "save") {
+        if (isIos()) setStatus(getSaveSheetHint(sourceCountry));
+        const method = await saveResult(result);
+        setStatus(method === "share-sheet" ? getSaveSheetHint(sourceCountry) : copy.saved);
+      } else {
+        const message = await shareResult(result);
+        setStatus(sourceCountry === "JP" ? message : copy.shared);
+      }
     } catch (e) {
       setStatus(
         e instanceof Error && e.name === "AbortError"
@@ -693,7 +701,7 @@ export function Results() {
           </article>
           );
         })}
-        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} aliases={detailMatch.record.usageEvidence?.kind === 'published' ? detailMatch.record.aliases : undefined} close={() => setDetailMatch(null)} />}
+        {detailMatch && <NameDetailsDialog key={`${sourceCountry}/${detailMatch.country.code}/${detailMatch.record.type}/${detailMatch.record.name}`} country={detailMatch.country} sourceCountry={sourceCountry} name={detailMatch.record.name} type={detailMatch.record.type} aliases={detailMatch.record.aliases} close={() => setDetailMatch(null)} />}
         {result.unavailableCountries?.map(({ country, reason }, i) => {
           const cardTheme = getCountryCardTheme(country.code);
           const cardStyle = cardTheme ? {
