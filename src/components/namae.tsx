@@ -53,18 +53,22 @@ export function DiagnosisProvider({ children }: { children: ReactNode }) {
     </ResultContext.Provider>
   );
 }
+export function CountryStart({code,name}:{code:string;name:string}){
+  return <div className="guide-actions country-start">{["name","surname"].map(type=><a key={type} href={withBasePath("/"+type+"/?country="+code)}>{name}の{type==="name"?"名":"姓"}を診断する ↗</a>)}</div>
+}
 export function Header() {
   const { sourceCountry } = useContext(ResultContext);
-  const copy = getUiCopy(sourceCountry);
   return (
     <header>
-      <Link className="wordmark" href="/" aria-label="NAMAE ホーム">
+      <a className="wordmark" href={withBasePath("/")} aria-label="NAMAE ホーム">
         NAMAE
-      </Link>
+      </a>
       <span className="header-note">SAME YOU. ANOTHER WORLD.</span>
       <nav className="header-nav" aria-label={sourceCountry === "JP" ? "主要メニュー" : "Main navigation"}>
+        <Link className="header-link" href="/atlas">{sourceCountry==="JP"?"名前図鑑":"Atlas"}</Link>
+        <Link className="header-link" href="/stories">{sourceCountry==="JP"?"読み物":"Stories"}</Link>
         <Link className="header-link" href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
-        <Link className="header-link" href="/about">{copy.about}</Link>
+        <Link className="header-link" href="/about">{sourceCountry==="JP"?"運営情報":"About"}</Link>
       </nav>
     </header>
   );
@@ -74,15 +78,16 @@ export function Footer() {
   const copy = getUiCopy(sourceCountry);
   return (
     <footer>
-      <Link className="wordmark small" href="/">
+      <a className="wordmark small" href={withBasePath("/")}>
         NAMAE
-      </Link>
+      </a>
       <span>{copy.tagline}</span>
       <span>
         © {new Date().getFullYear()} NAMAE ·{" "}
         <a href={withBasePath("/flags/ATTRIBUTION.txt")}>Flags: Twemoji / CC BY 4.0</a>
       </span>
       <span className="footer-links">
+        <Link href="/atlas">名前図鑑</Link><Link href="/stories">読み物</Link>
         <Link href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
         <Link href="/about">{copy.about}</Link>
         <Link href="/sources">{copy.sources}</Link>
@@ -183,6 +188,10 @@ function NameForm({ initialType }: { initialType: NameType }) {
   const rankingScope: RankingScope = "app";
   const copy = getUiCopy(sourceCountry);
   const [type, setType] = useState(initialType);
+  useEffect(()=>{
+    const country=new URLSearchParams(window.location.search).get("country");
+    if(country && getCountryConfig().some(c=>c.code===country)) setSourceCountry(country);
+  },[setSourceCountry]);
   const [name, setName] = useState("");
   const [gender, setGender] = useState<Gender>("male");
   const [error, setError] = useState("");
@@ -549,6 +558,10 @@ export function Results() {
         <h1>{copy.resultTitle}</h1>
         <Link className="result-guide-link" href="/guide">{sourceCountry === "JP" ? "順位と読み方の見方 ↗" : "How to read this result ↗"}</Link>
       </div>
+      {appRanking && result.record && <aside className="rank-context">
+        {sourceCountry==="JP" ? <>{result.record.totalEntries.toLocaleString("ja-JP")}件の表記の中での位置です。{result.record.isEstimated?"複数の資料を整理して割り当てた統合順位です。":""}全国の人口や出生数の順位とは異なります。</> : "Position in the app list, which may combine multiple sources."}
+        {result.record.usageEvidence && <small>{sourceCountry==="JP"?"使用資料":"Source"} · {result.record.usageEvidence.source}</small>}
+      </aside>}
       {publicPeople && <p className="mode-notice public-people-notice" role="status">{scopeCopy.hint}</p>}
       {!result.record && (
         <p className="mode-notice" role="status">
@@ -571,7 +584,7 @@ export function Results() {
         </div>
         <div className={`rank${appRanking ? " app-ranking-value" : ""}`}>
           <span>
-            {publicPeople ? scopeCopy.rank : sourceCountry === "JP" ? `${sourceConfig.nameJa}の順位` : `${countryName(sourceCountry)} · ${copy.rank}`}{" "}
+            {publicPeople ? scopeCopy.rank : sourceCountry === "JP" ? `${sourceConfig.nameJa}のアプリ内順位` : `${countryName(sourceCountry)} · ${copy.rank}`}{" "}
             <small hidden={result.meta.rankingScope === "app"}>
               {publicPeople ? "" : sourceCountry !== "JP" ? (result.meta.isSample ? copy.sample : "") : result.meta.isSample
                 ? "サンプル"
@@ -702,7 +715,7 @@ export function Results() {
             {meta.rankingScope === "public_people" && <p className="observed-rank-label">{scopeCopy.rank}</p>}
             <div className="match-bottom">
               <span>
-                {record.rank === undefined ? evidence ? <>{copy.rank} <b>{evidence.tiedNames > 1 ? "= " : ""}#{evidence.rank}</b></> : copy.noData : <>{meta.isOfficial ? copy.localRank : copy.rank} <b>{record.observation && record.observation.tiedNames > 1 ? "= " : ""}#{record.rank}</b></>}
+                {record.rank === undefined ? evidence ? <>{copy.rank} <b>{evidence.tiedNames > 1 ? "= " : ""}#{evidence.rank}</b></> : copy.noData : <>{meta.isOfficial ? copy.localRank : appRanking && record.isEstimated && sourceCountry==="JP" ? "統合順位" : copy.rank} <b>{record.observation && record.observation.tiedNames > 1 ? "= " : ""}#{record.rank}</b></>}
               </span>
               {result.record && !evidence && <span>
                 {equivalentRank !== undefined

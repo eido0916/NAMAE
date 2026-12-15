@@ -1,3 +1,4 @@
+import { atlas } from "./atlas.mjs";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { isDeepStrictEqual } from "node:util";
@@ -19,6 +20,11 @@ if (releaseDirectory) {
     !Array.isArray(manifest.sources) || !manifest.sources.length
   ) {
     throw new Error("Expected a public release manifest with ranked datasets and no legacy datasets or references.");
+  }
+  // Keep the edited readings, tables and attributions aligned with the release data.
+  const snapshot = JSON.parse(readFileSync(resolve(root, "src/lib/atlas.json"), "utf8"));
+  if (!isDeepStrictEqual(atlas(resolve(releaseDirectory, "data"), manifest), snapshot)) {
+    throw new Error("Atlas data changed. Run node scripts/atlas.mjs <release-directory>/data and review readings, comparisons and sources before publishing.");
   }
   const permitted = new Map(ledger.sources
     .filter((source) => source.redistributionStatus === "permitted")

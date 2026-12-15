@@ -31,7 +31,7 @@ export default function AboutPage() {
         <p>公開されてもよい技術的な問題は <a href="https://github.com/eido0916/NAMAE/issues/new" target="_blank" rel="noopener noreferrer">GitHub の課題報告</a>でも受け付けています。サイトのコードと更新履歴は <a href="https://github.com/eido0916/NAMAE" target="_blank" rel="noopener noreferrer">GitHub リポジトリ</a>で確認できます。</p>
       </section>
 
-      <section lang="en">
+      <section><h2>更新履歴</h2><p>2026年12月15日　<Link href="/atlas">10か国の名前図鑑</Link>と<Link href="/stories">比較記事10本</Link>を公開。診断画面に入力元の出典と統合順位の説明を追加しました。</p></section><section lang="en">
         <h2>About this project</h2>
         <p>NAMAE is an interactive guide to names recorded in different countries and regions. It compares positions in available lists and links to the underlying sources. A matching rank is not a translation, an equal population share, or proof that a name is common everywhere.</p>
         <p>For the method and limits, see the <Link href="/guide">result guide</Link> and <Link href="/sources">data sources</Link>. For corrections or site questions, email <a href="mailto:eido217420@gmail.com">eido217420@gmail.com</a>. Please do not send personal information that is unnecessary for the request.</p>
