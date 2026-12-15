@@ -1,3 +1,4 @@
+import { sample } from "./reading-sample.mjs";
 import { atlas } from "./atlas.mjs";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -26,6 +27,8 @@ if (releaseDirectory) {
   if (!isDeepStrictEqual(atlas(resolve(releaseDirectory, "data"), manifest), snapshot)) {
     throw new Error("Atlas data changed. Run node scripts/atlas.mjs <release-directory>/data and review readings, comparisons and sources before publishing.");
   }
+  const reviewed=JSON.parse(readFileSync(resolve(root,"src/lib/reading-sample.json"),"utf8"));
+  if(!isDeepStrictEqual(sample(resolve(releaseDirectory,"data"),manifest),reviewed))throw Error("Review article examples against the new ranking files.");
   const permitted = new Map(ledger.sources
     .filter((source) => source.redistributionStatus === "permitted")
     .map((source) => [source.id, source]));

@@ -9,6 +9,7 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useSyncExternalStore,
   useRef,
   useState,
   type ReactNode,
@@ -35,49 +36,72 @@ import { countryNativeNames, formatEquivalentRank, getSaveSheetHint, getUiCopy, 
 import { getRankingScopeCopy } from "@/lib/ranking-scope-copy";
 import { withBasePath } from "@/lib/base-path";
 import { getCountryCardTheme } from "@/lib/country-card-theme";
+const ReadingContext = createContext({en:false,toggle:()=>{}});
+export function useReading(){return useContext(ReadingContext)}
+export function LanguageButton(){
+  const {en,toggle}=useReading();
+  return <button type="button" className="reading-toggle" onClick={toggle} lang={en?"ja":"en"}>{en?"日本語":"English"}</button>
+}
 const ResultContext = createContext<{
   result: Diagnosis | null;
   setResult: (value: Diagnosis) => void;
   sourceCountry: string;
   setSourceCountry: (country: string) => void;
 }>({ result: null, setResult: () => {}, sourceCountry: "JP", setSourceCountry: () => {} });
+const noEvents=()=>()=>{};
+function savedLanguage(){
+  try{return sessionStorage.getItem("namae-reading")==="en"}catch{return false}
+}
 export function DiagnosisProvider({ children }: { children: ReactNode }) {
   const [result, setResult] = useState<Diagnosis | null>(null);
-  const [sourceCountry, setSourceCountry] = useState("JP");
+  const [sourceCountry, selectCountry] = useState("JP");
+  const saved=useSyncExternalStore(noEvents,savedLanguage,()=>false);
+  const [choice,setEn]=useState<boolean>();
+  const en=choice??saved;
+  function remember(next:boolean){
+    setEn(next);
+    try {sessionStorage.setItem("namae-reading",next?"en":"ja")} catch {}
+  }
+  const setSourceCountry = useMemo(()=> (code:string)=>{
+    selectCountry(code);
+    remember(code!=="JP");
+  },[]);
+
   useEffect(() => {
     document.documentElement.lang = getUiCopy(sourceCountry).lang;
   }, [sourceCountry]);
   return (
-    <ResultContext.Provider value={{ result, setResult, sourceCountry, setSourceCountry }}>
+    <ReadingContext.Provider value={{en,toggle:()=>remember(!en)}}><ResultContext.Provider value={{ result, setResult, sourceCountry, setSourceCountry }}>
       {children}
-    </ResultContext.Provider>
+    </ResultContext.Provider></ReadingContext.Provider>
   );
 }
 export function CountryStart({code,name}:{code:string;name:string}){
-  return <div className="guide-actions country-start">{["name","surname"].map(type=><a key={type} href={withBasePath("/"+type+"/?country="+code)}>{name}の{type==="name"?"名":"姓"}を診断する ↗</a>)}</div>
+  const {en}=useReading();
+  return <div className="guide-actions country-start">{["name","surname"].map(type=><a key={type} href={withBasePath("/"+type+"/?country="+code)}>{en?(type==="name"?"Try given names":"Try surnames")+" · "+name:name+"の"+(type==="name"?"名":"姓")+"を診断する"} ↗</a>)}</div>
 }
 export function Header() {
-  const { sourceCountry } = useContext(ResultContext);
+  const {en}=useReading();
   return (
-    <header>
-      <a className="wordmark" href={withBasePath("/")} aria-label="NAMAE ホーム">
+    <header lang={en?"en":"ja"}>
+      <a className="wordmark" href={withBasePath("/")} aria-label={en?"NAMAE home":"NAMAE ホーム"}>
         NAMAE
       </a>
       <span className="header-note">SAME YOU. ANOTHER WORLD.</span>
-      <nav className="header-nav" aria-label={sourceCountry === "JP" ? "主要メニュー" : "Main navigation"}>
-        <Link className="header-link" href="/atlas">{sourceCountry==="JP"?"名前図鑑":"Atlas"}</Link>
-        <Link className="header-link" href="/stories">{sourceCountry==="JP"?"読み物":"Stories"}</Link>
-        <Link className="header-link" href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
-        <Link className="header-link" href="/about">{sourceCountry==="JP"?"運営情報":"About"}</Link>
+      <nav className="header-nav" aria-label={!en ? "主要メニュー" : "Main navigation"}>
+        <Link className="header-link" href="/atlas">{!en?"名前図鑑":"Atlas"}</Link>
+        <Link className="header-link" href="/stories">{!en?"読み物":"Stories"}</Link>
+        <Link className="header-link" href={en?"/guide#english":"/guide"}>{!en ? "結果の見方" : "Guide"}</Link>
+        <Link className="header-link" href="/about">{!en?"運営情報":"About"}</Link>
       </nav>
     </header>
   );
 }
 export function Footer() {
-  const { sourceCountry } = useContext(ResultContext);
-  const copy = getUiCopy(sourceCountry);
+  const {en}=useReading();
+  const copy = getUiCopy(en?"US":"JP");
   return (
-    <footer>
+    <footer lang={en?"en":"ja"}>
       <a className="wordmark small" href={withBasePath("/")}>
         NAMAE
       </a>
@@ -87,13 +111,13 @@ export function Footer() {
         <a href={withBasePath("/flags/ATTRIBUTION.txt")}>Flags: Twemoji / CC BY 4.0</a>
       </span>
       <span className="footer-links">
-        <Link href="/atlas">名前図鑑</Link><Link href="/stories">読み物</Link>
-        <Link href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
+        <Link href="/atlas">{en?"Atlas":"名前図鑑"}</Link><Link href="/stories">{en?"Stories":"読み物"}</Link>
+        <Link href="/guide">{!en ? "結果の見方" : "Guide"}</Link>
         <Link href="/about">{copy.about}</Link>
         <Link href="/sources">{copy.sources}</Link>
         <Link href="/privacy">{copy.privacy}</Link>
         <Link href="/legal">{copy.legal}</Link>
-        <a href="mailto:eido217420@gmail.com">{sourceCountry === "JP" ? "お問い合わせ" : "Contact"}</a>
+        <a href="mailto:eido217420@gmail.com">{!en ? "お問い合わせ" : "Contact"}</a>
       </span>
     </footer>
   );
@@ -169,7 +193,7 @@ export function Home({
           <p>{sourceCountry === "JP"
             ? "同じ順位は、同じ人数や同じ意味を表しません。資料の対象年や収録件数を確かめると、結果の見え方が変わります。"
             : "The same rank does not mean the same number of people or the same meaning. Check each source's year and coverage before comparing names."}</p>
-          <Link className="home-guide-link" href="/guide">{sourceCountry === "JP" ? "診断結果の読み方を見る ↗" : "Read the result guide ↗"}</Link>
+          <Link className="home-guide-link" href={sourceCountry==="JP"?"/guide":"/guide#english"}>{sourceCountry === "JP" ? "診断結果の読み方を見る ↗" : "Read the result guide ↗"}</Link>
         </div>
         <div className="home-guide-points">
           <article><strong>01</strong><h3>{sourceCountry === "JP" ? "アプリ内順位" : "App rank"}</h3><p>{sourceCountry === "JP" ? "資料に載った名前を整理したリスト内の位置。国全体の人口順位とは限りません。" : "A position in the available name list, not necessarily a national population rank."}</p></article>
