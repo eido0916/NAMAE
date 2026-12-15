@@ -329,3 +329,19 @@ test('the loader fetches the percentile chunk when it differs from the last dest
     globalThis.fetch = originalFetch;
   }
 });
+
+test('JP reading survey takes precedence over a public-person spelling and sets the destination position', () => {
+  const input: DiagnosisInput = { sourceCountry: 'JP', name: 'はると', type: 'given_name', gender: 'male', rankingScope: 'app', destinationCountries: ['US'] };
+  const meta = { type: 'given_name', source: 'NAMAE', dataYear: 2026, isOfficial: false, isSample: false, rankingScope: 'app' } as const;
+  configureEngine({appDatasets:[
+    {meta:{...meta,country:'JP'}, records:[{country:'JP',type:'given_name',gender:'male',name:'はると',rank:1413,totalEntries:7065}]},
+    {meta:{...meta,country:'US'}, records:[{country:'US',type:'given_name',gender:'male',name:'James',rank:1,totalEntries:2000},{country:'US',type:'given_name',gender:'male',name:'Haywood',rank:1413,totalEntries:2000}]}
+  ]});
+  const result = diagnose(input);
+  assert.equal(result.record?.rank, 1);
+  assert.equal(result.record?.rankingBasis, 'reading');
+  assert.equal(result.matches[0]?.record.name, 'James');
+  assert.equal(diagnose({...input,name:'そうた'}).record?.rank, 5);
+  assert.equal(diagnose({...input,name:'ひなた'}).record?.rank, 5);
+  assert.equal(diagnose({...input,name:'みお',gender:'female'}).record?.rank, 1);
+});

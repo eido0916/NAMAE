@@ -492,6 +492,7 @@ export function Results() {
   const scopeCopy = getRankingScopeCopy(copy.lang);
   const publicPeople = result?.meta.rankingScope === "public_people";
   const appRanking = result?.meta.rankingScope === "app";
+  const readingRank = appRanking && result?.record?.rankingBasis === "reading" && result.record.usageEvidence?.kind === "published" && sourceCountry === "JP";
   const countryName = (code: string) => localizedCountryName(code, sourceCountry);
   const selectedCountries = result
     ? (result.input.destinationCountries?.filter((code) => code !== sourceCountry) ??
@@ -582,8 +583,9 @@ export function Results() {
         <h1>{copy.resultTitle}</h1>
         <Link className="result-guide-link" href="/guide">{sourceCountry === "JP" ? "順位と読み方の見方 ↗" : "How to read this result ↗"}</Link>
       </div>
-      {appRanking && result.record && <aside className="rank-context">
-        {sourceCountry==="JP" ? <>{result.record.totalEntries.toLocaleString("ja-JP")}件の表記の中での位置です。{result.record.isEstimated?"複数の資料を整理して割り当てた統合順位です。":""}全国の人口や出生数の順位とは異なります。</> : "Position in the app list, which may combine multiple sources."}
+      {readingRank && result.record && <aside className="rank-context">船橋市の2025年度の出生届で「{result.record.name}」は{result.record.count}人。{result.record.totalEntries}種類の読みの中で{result.record.rank}位です。<small><a style={{textDecoration:"underline"}} href={result.record.usageEvidence?.url} target="_blank" rel="noopener noreferrer">船橋市の読み別集計を見る ↗</a>　比較先は各国のアプリ内順位です。</small></aside>}
+      {appRanking && !readingRank && result.record && <aside className="rank-context">
+        {sourceCountry==="JP" ? <>{result.record.totalEntries.toLocaleString("ja-JP")}件の表記の中での位置です。{result.input.type==="given_name"?"船橋市の読み別上位表にないため、アプリ内の表記順位を使っています。":""}{result.record.isEstimated?"複数の資料を整理して割り当てた統合順位です。":""}全国の人口や出生数の順位とは異なります。</> : "Position in the app list, which may combine multiple sources."}
         {result.record.usageEvidence && <small>{sourceCountry==="JP"?"使用資料":"Source"} · {result.record.usageEvidence.source}</small>}
       </aside>}
       {publicPeople && <p className="mode-notice public-people-notice" role="status">{scopeCopy.hint}</p>}
@@ -608,7 +610,7 @@ export function Results() {
         </div>
         <div className={`rank${appRanking ? " app-ranking-value" : ""}`}>
           <span>
-            {publicPeople ? scopeCopy.rank : sourceCountry === "JP" ? `${sourceConfig.nameJa}のアプリ内順位` : `${countryName(sourceCountry)} · ${copy.rank}`}{" "}
+            {readingRank ? "船橋市の読み方順位（2025年度）" : publicPeople ? scopeCopy.rank : sourceCountry === "JP" ? `${sourceConfig.nameJa}のアプリ内順位` : `${countryName(sourceCountry)} · ${copy.rank}`}{" "}
             <small hidden={result.meta.rankingScope === "app"}>
               {publicPeople ? "" : sourceCountry !== "JP" ? (result.meta.isSample ? copy.sample : "") : result.meta.isSample
                 ? "サンプル"
@@ -748,7 +750,7 @@ export function Results() {
                   ? copy.reference
                   : result.record
                   ? record.rank === result.record.rank
-                    ? publicPeople ? `#${result.record.rank} = #${record.rank}` : sourceCountry === "JP" ? `${sourceConfig.nameJa}と同じ順位` : copy.sameRank
+                    ? readingRank ? "読み方順位と同じ位置" : publicPeople ? `#${result.record.rank} = #${record.rank}` : sourceCountry === "JP" ? `${sourceConfig.nameJa}と同じ順位` : copy.sameRank
                     : `#${result.record.rank} → #${record.rank}`
                   : copy.reference}
               </span>}

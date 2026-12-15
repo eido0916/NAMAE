@@ -23,6 +23,7 @@ export default function GuidePage() {
       </nav>
 
       <section id="rank">
+        <h2>日本の下の名前を調べるとき</h2><p>日本から下の名前を調べるときは、<a href="https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf">船橋市の2025年度の男女別読みベスト10</a>（同順位を含む）を優先します。例えば「はると」は男子の読み方1位です。市内の出生児が対象です。上位表にない読みは、収録されていればアプリ内の表記順位を使います。比較先や図鑑の表は表記ごとのアプリ内順位です。</p>
         <h2>順位は「その資料に載った名前」の順番</h2>
         <p>結果に表示する「アプリ内順位」は、公開された出生・住民統計や名前の使用記録などをNAMAEが整理したリスト内の位置です。国全体の現在の人口順位や、すべての赤ちゃんの出生順位と同じものとして扱わないでください。資料によって対象地域、調査年、名と姓の区分、性別の分け方が異なります。</p>
         <p>優先資料の順位を残せるところは先に確保し、残る枠を他の記録で順に埋めます。このとき割り当てた位置を「統合順位」と表記します。<Link href="/stories/kim">名前の比較記事を読む</Link></p><p>結果のカードから名前の詳細を開き、順位の出典と対象を確認できます。公表資料そのものの順位がある場合と、複数の資料を合わせたアプリ内順位の場合は意味が違います。公開人物の記録から得た順位は、その人物群の中での使用例を示し、一般人口を代表しません。</p>
@@ -63,7 +64,7 @@ export default function GuidePage() {
       </section>
 
       <section id="english" lang="en">
-        <h2>How to interpret NAMAE</h2>
+        <h2>How to interpret NAMAE</h2><p>Japanese given-name searches use the published top ten readings by gender from Funabashi, fiscal 2025, including ties, when available. Other matches and the atlas use app positions.</p>
         <p>NAMAE compares positions in country and region name lists. An app rank is a position in the data NAMAE can use, not a claim about the whole population. Equal ranks do not imply equal numbers of people, meanings or pronunciations. When an exact rank is missing, the tool chooses the closest position relative to each list&apos;s length.</p>
         <p>A missing result means the available data could not support a match. Latin reading guides are approximations and may differ from a person&apos;s own pronunciation. Open each result card for its scope and source, and see the <Link href="/sources">data sources</Link> before drawing conclusions.</p>
       </section>
