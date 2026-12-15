@@ -53,7 +53,7 @@ export default function SourcesPage() {
         <h2>データの訂正 / Data corrections</h2>
         <p>誤りを見つけた場合は、結果に出た国・地域、名か姓か、候補の表記と出典をお知らせください。入力した名前や読み方は不要です。</p>
         <p lang="en">Include the destination, name type, spelling shown and source. Leave out your own name and reading.</p>
-        <p><a href="https://github.com/eido0916/NAMAE/issues/new">GitHubで報告 / Report on GitHub ↗</a></p>
+        <p><a href="mailto:eido217420@gmail.com">メールで報告 / Report by email</a> · <a href="https://github.com/eido0916/NAMAE/issues/new">GitHubで報告 / Report on GitHub ↗</a></p>
       </section>
     </main>
   );

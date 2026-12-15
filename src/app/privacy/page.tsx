@@ -16,7 +16,8 @@ export default function PrivacyPage() {
         <p>If optional monitoring is enabled, it sends failure categories, time and page path, excluding names, readings, results, error messages and stack traces.</p>
         {staticRelease ? <p>Opening name details loads reviewed public data. Following a source link opens an external website. Reading suggestions are generated in your browser.</p> : <p>Opening name details loads stored public data. If live collection is enabled and details are missing, the destination country, name type and converted name are sent to our collector and looked up on Wikidata. Collected public information and matching status are stored for reuse. Images connect to their providers. Reading suggestions are generated locally.</p>}
         <p>If Google AdSense advertising is enabled, Google and other third-party vendors may use cookies, device identifiers, web beacons and IP addresses to serve and measure ads, including ads based on your visits to this and other websites. You can turn off personalized Google ads in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">My Ad Center</a>. Some other vendors offer opt-outs at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">AboutAds</a>. This does not affect how your entered name is processed.</p>
-        <p>Updated: 7 December 2026. This policy may change as the service changes.</p>
+        <p>Questions about this policy: <a href="mailto:eido217420@gmail.com">eido217420@gmail.com</a>.</p>
+        <p>Updated: 15 December 2026. This policy may change as the service changes.</p>
       </section>
       <section>
         <h2>入力した名前</h2>
@@ -50,8 +51,12 @@ export default function PrivacyPage() {
         <p>Google AdSense による広告配信を有効にした場合、Google やその他の第三者配信事業者が Cookie、端末識別子、ウェブビーコン、IP アドレスを利用し、当サイトや他のサイトへのアクセスに基づく広告の配信・効果測定を行うことがあります。Google のパーソナライズ広告は <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">マイ アド センター</a>で無効にできます。その他の事業者の一部については <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">AboutAds</a>から選択できます。入力した名前の診断処理には影響しません。</p>
       </section>
       <section>
+        <h2>お問い合わせ</h2>
+        <p>この方針に関するお問い合わせは <a href="mailto:eido217420@gmail.com">eido217420@gmail.com</a> へお送りください。</p>
+      </section>
+      <section>
         <h2>改定</h2>
-        <p>サービス内容の変更に応じて本方針を更新します。制定日：2026年9月7日／最終改定：2026年12月7日</p>
+        <p>サービス内容の変更に応じて本方針を更新します。制定日：2026年9月7日／最終改定：2026年12月15日</p>
       </section>
     </main>
   );

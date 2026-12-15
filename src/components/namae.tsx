@@ -62,9 +62,10 @@ export function Header() {
         NAMAE
       </Link>
       <span className="header-note">SAME YOU. ANOTHER WORLD.</span>
-      <Link className="header-link" href="/#how">
-        {copy.about} ↗
-      </Link>
+      <nav className="header-nav" aria-label={sourceCountry === "JP" ? "主要メニュー" : "Main navigation"}>
+        <Link className="header-link" href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
+        <Link className="header-link" href="/about">{copy.about}</Link>
+      </nav>
     </header>
   );
 }
@@ -82,9 +83,12 @@ export function Footer() {
         <a href={withBasePath("/flags/ATTRIBUTION.txt")}>Flags: Twemoji / CC BY 4.0</a>
       </span>
       <span className="footer-links">
+        <Link href="/guide">{sourceCountry === "JP" ? "結果の見方" : "Guide"}</Link>
+        <Link href="/about">{copy.about}</Link>
         <Link href="/sources">{copy.sources}</Link>
         <Link href="/privacy">{copy.privacy}</Link>
         <Link href="/legal">{copy.legal}</Link>
+        <a href="mailto:eido217420@gmail.com">{sourceCountry === "JP" ? "お問い合わせ" : "Contact"}</a>
       </span>
     </footer>
   );
@@ -151,6 +155,21 @@ export function Home({
           <p>
             {copy.step3Body}
           </p>
+        </div>
+      </section>
+      <section className="home-guide" aria-labelledby="home-guide-title">
+        <div>
+          <span className="eyebrow">BEHIND THE RESULT</span>
+          <h2 id="home-guide-title">{sourceCountry === "JP" ? "順位の意味を知って、名前をもっと楽しむ。" : "Understand the rank behind each name."}</h2>
+          <p>{sourceCountry === "JP"
+            ? "同じ順位は、同じ人数や同じ意味を表しません。資料の対象年や収録件数を確かめると、結果の見え方が変わります。"
+            : "The same rank does not mean the same number of people or the same meaning. Check each source's year and coverage before comparing names."}</p>
+          <Link className="home-guide-link" href="/guide">{sourceCountry === "JP" ? "診断結果の読み方を見る ↗" : "Read the result guide ↗"}</Link>
+        </div>
+        <div className="home-guide-points">
+          <article><strong>01</strong><h3>{sourceCountry === "JP" ? "アプリ内順位" : "App rank"}</h3><p>{sourceCountry === "JP" ? "資料に載った名前を整理したリスト内の位置。国全体の人口順位とは限りません。" : "A position in the available name list, not necessarily a national population rank."}</p></article>
+          <article><strong>02</strong><h3>{sourceCountry === "JP" ? "近い位置" : "Similar position"}</h3><p>{sourceCountry === "JP" ? "同順位がないときは、リストの長さに対する位置が近い名前を表示します。" : "When an exact rank is absent, the closest position relative to each list's length is shown."}</p></article>
+          <article><strong>03</strong><h3>{sourceCountry === "JP" ? "出典を確認" : "Check the source"}</h3><p>{sourceCountry === "JP" ? "結果の詳細と出典ページで、資料の対象や読み方の扱いを確認できます。" : "Check result details and data sources for coverage and how readings are presented."}</p></article>
         </div>
       </section>
       <p className="data-note">
@@ -528,6 +547,7 @@ export function Results() {
       <div className="result-heading">
         <span className="eyebrow">YOUR PARALLEL NAME</span>
         <h1>{copy.resultTitle}</h1>
+        <Link className="result-guide-link" href="/guide">{sourceCountry === "JP" ? "順位と読み方の見方 ↗" : "How to read this result ↗"}</Link>
       </div>
       {publicPeople && <p className="mode-notice public-people-notice" role="status">{scopeCopy.hint}</p>}
       {!result.record && (
