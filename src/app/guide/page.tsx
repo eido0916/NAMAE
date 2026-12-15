@@ -26,7 +26,8 @@ export default function GuidePage() {
         <h2>日本の下の名前は、全国調査の読み方から</h2>
         <p>日本からの名の診断では、<a href="https://baby-calendar.jp/nazuke/">ベビーカレンダー</a>の全国の利用者を対象にした年別調査を使います。2025年の調査は103,194件です。調査参加者の赤ちゃんの傾向であり、全年齢の人口や全国の全出生届を集計したものではありません。</p>
         <p>2017〜2025年の記録のうち、読み・性別ごとに確認できた直近3年分（2年分だけなら2年分）の順位を等しい重みで平均し、四捨五入します。例えば「じゅん」（男子）の2023〜2025年の平均は約338位です。未収録の年を最下位として補うことはしません。対象年は結果に表示します。上位からの割合は平均順位を各年の総順位数の平均（四捨五入）で割った目安です。</p>
-        <p>調査年が異なる名前同士では、流行の時期も違います。複数年の記録がない読みにはアプリ内順位を使います。日本が比較先のときは、同じ平均順位に2025年を含む候補が一つだけあればその読みを使い、それ以外は従来の表記リストから探します。図鑑は引き続き表記別です。</p>
+        <p>もう一つの目安として、<a href="https://www.meijiyasuda.co.jp/enjoy/ranking/">明治安田の名前調査</a>で2024〜2026年の3年とも男女別の読み方ベスト50に載った場合は、その3年の平均順位も併記します。調査対象と集計期間が違うため、2社の結果は別々に表示します。海外の名前を探す基準にはベビーカレンダーの平均を使います。</p>
+        <p>調査年が異なる名前同士では、流行の時期も違います。複数年の記録がない読みには、船橋市の出生児の表記例やWikidataの人物記録を整理したアプリ内順位を使います。例えば、人物記録に多い名前でも、最近生まれた赤ちゃんに多いとは限りません。日本が比較先のときは、同じ平均順位に2025年を含む候補が一つだけあればその読みを使い、それ以外は従来の表記リストから探します。図鑑は引き続き表記別です。</p>
         <h2>同じ資料内の件数順とは？</h2>
         <p>公表資料で件数が確認できる場合、収録分を国・名と姓・性別・記録年・出典ごとに分け、自分より件数が多い表記の数に1を加えます。100件、80件、80件、50件なら1位、2位、2位、4位です。表示は収録した範囲に限られ、原資料の掲載範囲や公表順位と異なることがあります。比較用のアプリ内順位では一つずつ別の位置を割り当てます。</p>
         <h2>順位は「その資料に載った名前」の順番</h2>
@@ -69,7 +70,7 @@ export default function GuidePage() {
       </section>
 
       <section id="english" lang="en">
-        <h2>How to interpret NAMAE</h2><p>For Japanese given names, we average the latest two or three available annual reading ranks in Baby Calendar’s 2017–2025 survey data, rounded to a whole rank. This sample covers participating families across Japan. When fewer than two years are available, we use the app list. For Japan as a destination we prefer a unique matching average with 2025 coverage. Where comparable counts are available, details also show the rank among entries from the same source and group, with equal counts tied.</p>
+        <h2>How to interpret NAMAE</h2><p>For Japanese given names, we average the latest two or three available annual reading ranks in Baby Calendar’s 2017–2025 survey data, rounded to a whole rank. This sample covers participating families across Japan. We separately show a Meiji Yasuda average for readings in the top 50 in all three years from 2024 to 2026. When fewer than two Baby Calendar years are available, we use the app list of Funabashi examples and Wikidata records. For Japan as a destination we prefer a unique matching average with 2025 coverage. Where comparable counts are available, details also show the rank among entries from the same source and group, with equal counts tied.</p>
         <p>NAMAE compares positions in country and region name lists. An app rank is a position in the data NAMAE can use, not a claim about the whole population. Equal ranks do not imply equal numbers of people, meanings or pronunciations. When an exact rank is missing, the tool chooses the closest position relative to each list&apos;s length.</p>
         <p>A missing result means the available data could not support a match. Latin reading guides are approximations and may differ from a person&apos;s own pronunciation. Open each result card for its scope and source, and see the <Link href="/sources">data sources</Link> before drawing conclusions.</p>
       </section>

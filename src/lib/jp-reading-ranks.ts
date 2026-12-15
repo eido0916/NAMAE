@@ -1,12 +1,15 @@
+import supplement from "./reading-supplement.json";
 import averages from "./reading-averages.json";
 import type { DiagnosisInput, NameRecord } from "./types";
 
 type Average = { rank: number; total: number; years: number[] };
-const byReading: Record<string, Average> = averages;
+const byReading: Record<string, Average> = { ...averages, ...supplement.added };
+const meiji: Record<string, number> = supplement.meiji;
 
 function recordFor(gender: "male" | "female", reading: string, row: Average): NameRecord {
   return {
     country: "JP", type: "given_name", name: reading, gender,
+    meijiMean: meiji[gender[0] + reading],
     rank: row.rank, totalEntries: row.total, readingYears: row.years,
     rankingBasis: "reading", isEstimated: true, applicationRank: true,
     usageEvidence: {

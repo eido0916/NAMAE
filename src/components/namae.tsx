@@ -31,7 +31,7 @@ import { loadAppInputName, loadDiagnosisData, loadInputData, loadInputReferenceN
 import { isIos, saveResult, shareResult } from "@/lib/share";
 import { formatName } from "@/lib/name-presentation";
 import type { Diagnosis, DiagnosisInput, Gender, NameType, RankingScope } from "@/lib/types";
-import { RankEvidence } from "./rank-evidence";
+import { RankEvidence, SurveyComparison } from "./rank-evidence";
 import { NameDetailsDialog } from "./name-details";
 import { countryNativeNames, formatEquivalentRank, getSaveSheetHint, getUiCopy, localizedCountryName, localizeInputError } from "@/lib/ui-copy";
 import { getRankingScopeCopy } from "@/lib/ranking-scope-copy";
@@ -585,12 +585,13 @@ export function Results() {
         <Link className="result-guide-link" href="/guide">{sourceCountry === "JP" ? "順位と読み方の見方 ↗" : "How to read this result ↗"}</Link>
       </div>
       {readingRank && result.record && <aside className="rank-context">
-        「{result.record.name}」は全国の赤ちゃんを対象にした民間調査の読み別順位を平均すると、約{result.record.rank}位です。
+        「{result.record.name}」は全国の赤ちゃんを対象にしたベビーカレンダーの調査の読み別順位を平均すると、約{result.record.rank}位です。
         <small>対象年　{readingRank.join("・")}年（{readingRank.length}年分）　全国の全出生届を集計した順位ではありません。</small>
         <small><a style={{textDecoration:"underline"}} href={result.record.usageEvidence?.url} target="_blank" rel="noopener noreferrer">ベビーカレンダーの調査 ↗</a>　比較先は各国のアプリ内順位です。</small>
+        <SurveyComparison record={result.record} ja/>
       </aside>}
       {appRanking && !readingRank && result.record && <aside className="rank-context">
-        {sourceCountry==="JP" ? <>{result.record.totalEntries.toLocaleString("ja-JP")}件の表記の中での位置です。{result.input.type==="given_name"?"全国調査で複数年の順位を確認できないため、アプリ内の表記順位を使っています。":""}{result.record.isEstimated?"複数の資料を整理して割り当てた統合順位です。":""}全国の人口や出生数の順位とは異なります。</> : "Position in the app list, which may combine multiple sources."}
+        {sourceCountry==="JP" ? <>{result.record.totalEntries.toLocaleString("ja-JP")}件の表記の中での位置です。{result.input.type==="given_name"?"収録した全国調査で複数年の読み別順位を確認できないため、アプリ内の表記順位を使っています。":""}{result.record.isEstimated?"複数の資料を整理して割り当てた統合順位です。":""}全国の人口や出生数の順位とは異なります。</> : "Position in the app list, which may combine multiple sources."}
         <RankEvidence record={result.record} ja={sourceCountry==="JP"}/>
       </aside>}
       {publicPeople && <p className="mode-notice public-people-notice" role="status">{scopeCopy.hint}</p>}

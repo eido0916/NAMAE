@@ -341,6 +341,12 @@ test('JP reading survey takes precedence over a public-person spelling and sets 
   assert.equal(result.record?.rank, 1);
   assert.equal(result.record?.rankingBasis, 'reading');
   assert.deepEqual(result.record?.readingYears,[2023,2024,2025]);
+  assert.equal(result.record?.meijiMean,1);
+  const kentaro=diagnose({...input,name:'けんたろう'}).record;
+  assert.equal(kentaro?.rank,578);
+  assert.equal(kentaro?.meijiMean,undefined);
+  assert.deepEqual(kentaro?.readingYears,[2023,2024,2025]);
+  assert.equal(diagnose({...input,name:'ゆり',gender:'female'}).record?.rank,176);
   assert.equal(diagnose({...input,name:'じゅん'}).record?.rank,338);
   assert.equal(result.matches[0]?.record.name, 'James');
   assert.equal(diagnose({...input,name:'そうた'}).record?.rank, 8);
