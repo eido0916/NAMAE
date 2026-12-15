@@ -18,6 +18,7 @@ export type NameRecord = {
   rankingBasis?: RankingBasis;
   isEstimated?: boolean;
   applicationRank?: boolean;
+  readingYears?: number[];
   usageEvidence?: { kind: "published" | "country_frequency" | "public_people" | "country_association" | "name_corpus"; source: string; url?: string };
   observation?: { totalPeople: number; tiedNames: number; asOf: string; sourceId: string };
 };

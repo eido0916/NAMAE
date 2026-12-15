@@ -1482,3 +1482,9 @@ footer{gap:18px;flex-wrap:wrap}
 .article>p{max-width:43em;line-height:2}
 .article h1{font-size:clamp(1.7rem,4vw,2.95rem)}
 @media(max-width:540px){.article>p{font-size:1rem;line-height:1.95}}
+
+.source-position{display:grid;gap:6px;margin:14px auto;max-width:44rem;line-height:1.6;font-size:.9rem;overflow-wrap:anywhere}
+.source-position strong{color:var(--accent)}
+.source-position small{color:#c0cabe}
+.source-position a{text-decoration:underline;text-underline-offset:3px}
+.rank-context small{line-height:1.85}

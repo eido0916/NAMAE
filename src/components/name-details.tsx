@@ -9,7 +9,8 @@ import { latinReading } from '@/lib/latin-reading';
 import { sourcedPinyin, wikidataNameSearch, wikipediaNameSearch } from '@/lib/name-detail-search.mjs';
 import { getDetailCopy, getDetailReadingCopy, detailUiLanguage } from '@/lib/detail-copy';
 import { localizedCountryName } from '@/lib/ui-copy';
-import type { CountryConfig, NameType } from '@/lib/types';
+import { RankEvidence } from './rank-evidence';
+import type { CountryConfig, NameType, NameRecord, ReferenceNameRecord } from '@/lib/types';
 
 function licenseLink(license: string) {
   const match = /^CC (BY(?:-SA)?) (2\.0|2\.5|3\.0|4\.0)$/.exec(license);
@@ -38,7 +39,8 @@ function Entity({ entity, sourceCountry }: { entity: DetailEntity; sourceCountry
     </div>
   </article>;
 }
-export function NameDetailsDialog({ country, sourceCountry, name, type, aliases, close }: {
+export function NameDetailsDialog({ country, sourceCountry, name, type, aliases, record, close }: {
+  record?: NameRecord | ReferenceNameRecord;
   country: CountryConfig; sourceCountry: string; name: string; type: NameType; aliases?: string[]; close: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -101,6 +103,7 @@ export function NameDetailsDialog({ country, sourceCountry, name, type, aliases,
     <div className="detail-toolbar"><span className="eyebrow">WORLD NAME STORIES</span><button type="button" className="detail-close" onClick={close} aria-label={copy.close} autoFocus>×</button></div>
     <p className="detail-country"><Image className="country-flag" src={withBasePath(`/flags/${country.code}.svg`)} alt={`${countryName} ${copy.flag}`} width={32} height={32} unoptimized /> {countryName} <small>{country.nameEn}</small></p>
     <h2 id="name-detail-title">{name}</h2>
+    {record && <RankEvidence record={record} ja={sourceCountry==="JP"}/>}
     {language === 'ja' && details?.reading ? <p className="detail-reading">{readingCopy.reading}: {details.reading.text} <a href={details.reading.source} target="_blank" rel="noopener noreferrer" aria-label={copy.source}>↗</a></p>
       : pinyin ? <p className="detail-reading">Pinyin: {pinyin}</p>
       : latinHint ? <p className="detail-reading">{readingCopy.hint} (Latin): {latinHint}</p>

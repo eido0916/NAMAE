@@ -61,7 +61,7 @@ export async function createResultImage(result: Diagnosis): Promise<Blob> {
  const sourceFlag = flags.get(sourceCountry);
  if (sourceFlag) ctx.drawImage(sourceFlag,930,260,70,70);
  else text(sourceConfig.flag,930,320,60,'#f5f6ee',75);
- text(readingRank?'船橋市 2025年度・読み方順位 ／ 比較先はアプリ内順位':copy.tagline,80,1750,32);
+ text(readingRank?'全国調査の平均順位（'+result.record?.readingYears?.join('・')+'年）／ 比較先はアプリ内順位':copy.tagline,80,1750,32);
  text('NAMAE',80,1870,26,'#c9ed9d');text('Flags: Twemoji · CC BY 4.0',600,1870,16,'#a5aba6',400);
  return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('画像を保存できません')),'image/png'));
 }
@@ -81,7 +81,7 @@ export async function saveResult(result:Diagnosis): Promise<'share-sheet' | 'dow
  download(blob);
  return 'download';
 }
-export async function shareResult(result:Diagnosis) { const blob=await createResultImage(result);const file=new File([blob],'namae-story.png',{type:'image/png'});const scope=result.meta.rankingScope === 'app' && result.record?.rankingBasis==='reading' ? '船橋市 2025年度の読み方順位・比較先はアプリ内順位' : result.meta.rankingScope === 'app' ? appRankNote('ja') : result.meta.rankingScope === 'public_people' ? '公開人物データ内の順位（全国人口・出生の順位ではありません）' : result.matches.length ? '各資料の対象内の順位' : '順位データなし';const copy=getUiCopy(result.input.sourceCountry);const sourceName=result.record?formatName(result.record):result.input.name;const names=result.matches.map(m=>`${m.country.flag} ${formatName(m.record)}`).join(' / ');const text=result.input.sourceCountry && result.input.sourceCountry !== 'JP' ? `${copy.tagline} ${sourceName} → ${names}. #NAMAE (${result.matches.length ? copy.rank : copy.noData})` : `もし海外で生まれていたら、${sourceName}は ${names}。#NAMAE（${scope}）`;
+export async function shareResult(result:Diagnosis) { const blob=await createResultImage(result);const file=new File([blob],'namae-story.png',{type:'image/png'});const scope=result.meta.rankingScope === 'app' && result.record?.rankingBasis==='reading' ? '全国調査の読み別平均順位（参考）・比較先はアプリ内順位' : result.meta.rankingScope === 'app' ? appRankNote('ja') : result.meta.rankingScope === 'public_people' ? '公開人物データ内の順位（全国人口・出生の順位ではありません）' : result.matches.length ? '各資料の対象内の順位' : '順位データなし';const copy=getUiCopy(result.input.sourceCountry);const sourceName=result.record?formatName(result.record):result.input.name;const names=result.matches.map(m=>`${m.country.flag} ${formatName(m.record)}`).join(' / ');const text=result.input.sourceCountry && result.input.sourceCountry !== 'JP' ? `${copy.tagline} ${sourceName} → ${names}. #NAMAE (${result.matches.length ? copy.rank : copy.noData})` : `もし海外で生まれていたら、${sourceName}は ${names}。#NAMAE（${scope}）`;
  const summary = result.meta.rankingScope === 'app' && result.record?.rankingBasis!=='reading' ? text + ' · ' + appRankNote(copy.lang) : result.meta.rankingScope === 'public_people' ? text + ' · ' + getRankingScopeCopy(copy.lang).hint : text;
  const sharedText = summary + '\n' + window.location.origin + '/';
  try {
