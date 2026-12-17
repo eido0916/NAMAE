@@ -1488,3 +1488,32 @@ footer{gap:18px;flex-wrap:wrap}
 .source-position small{color:#c0cabe}
 .source-position a{text-decoration:underline;text-underline-offset:3px}
 .rank-context small{line-height:1.85}
+
+/* Keep the ad separate from country cards and the save/share controls. */
+.display-placement {
+  box-sizing: border-box;
+  width: min(100%, 970px);
+  min-width: 0;
+  margin: 48px auto;
+  padding: 14px 0 22px;
+  border-block: 1px solid #ffffff20;
+  text-align: center;
+}
+.display-placement > span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: .06em;
+  color: var(--muted);
+}
+.display-placement:has(ins[data-ad-status="unfilled"]) { display: none; }
+.placement-inline {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin-block: 24px;
+}
+.placement-footer { margin: 64px auto 0; }
+@media (max-width: 760px) {
+  .placement-inline { margin-block: 28px; }
+}

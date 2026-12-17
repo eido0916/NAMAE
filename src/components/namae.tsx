@@ -1,4 +1,5 @@
 "use client";
+import { DisplayAd } from "./display-ad";
 import Link from "next/link";
 import { CountryFlag as Flag } from "./country-flag";
 import { formatListPosition } from "@/lib/app-ranking-copy";
@@ -187,6 +188,7 @@ export function Home({
           </p>
         </div>
       </section>
+      <DisplayAd placement="home" ja={sourceCountry === "JP"} />
       <section className="home-guide" aria-labelledby="home-guide-title">
         <div>
           <span className="eyebrow">BEHIND THE RESULT</span>
@@ -717,6 +719,7 @@ export function Results() {
         )}
       </details>
       <div className="match-grid">
+        {result.record && result.matches.length >= 5 && <DisplayAd placement="inline" ja={sourceCountry === "JP"} />}
         {result.matches.map(({ country, record, meta, equivalentRank }, i) => {
           const evidence = record.rank === undefined ? record.evidenceRank : undefined;
           const cardTheme = getCountryCardTheme(country.code);
@@ -827,6 +830,9 @@ export function Results() {
       <p className="status" role="status">
         {status || copy.saveHint}
       </p>
+      {result.record && result.matches.length >= 2 && (result.matches.length < 5 || result.matches.length >= 8) && (
+        <DisplayAd placement="footer" ja={sourceCountry === "JP"} />
+      )}
     </main>
   );
 }
