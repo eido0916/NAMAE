@@ -1508,12 +1508,4 @@ footer{gap:18px;flex-wrap:wrap}
   color: var(--muted);
 }
 .display-placement:has(ins[data-ad-status="unfilled"]) { display: none; }
-.placement-inline {
-  grid-column: 1 / -1;
-  grid-row: 2;
-  margin-block: 24px;
-}
 .placement-footer { margin: 64px auto 0; }
-@media (max-width: 760px) {
-  .placement-inline { margin-block: 28px; }
-}

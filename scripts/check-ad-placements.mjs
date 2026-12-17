@@ -30,29 +30,33 @@ import assert from 'node:assert/strict';
  await p.goto(base+'/');await check('home','1285768601');
  await p.locator('.country-select-trigger:enabled').waitFor();await p.locator('#name').fill('はると');await p.locator('form button[type=submit]').click();
  await p.locator('.rank-context').waitFor();
- await check('inline','3261049462');
- assert.equal(await p.locator('.display-placement').count(),1);
- assert.equal(scripts,1);
- const b=await p.locator('.placement-inline').boundingBox();
- const cards=await p.locator('.match-card').all();
- const positions=await Promise.all(cards.map(c=>c.boundingBox()));
- assert.equal(positions.filter(r=>r.y+r.height<=b.y).length,width===375?2:3);
- assert(positions.every(r=>r.y+r.height<=b.y-20||r.y>=b.y+b.height+20));
+ const checkResults = async () => {
+   await check('footer','1094196919');
+   assert.equal(await p.locator('.display-placement').count(),1);
+   assert.equal(await p.locator('.match-grid ins').count(),0);
+   const ad = await p.locator('.placement-footer').boundingBox();
+   for (const item of await p.locator('.match-card, .result-actions, .status').all()) {
+     const box = await item.boundingBox();
+     if (box) assert(box.y + box.height <= ad.y - 20, 'Keep all results and actions above the advertisement');
+   }
+   assert.equal(scripts,1);
+ };
+ await checkResults();
  const summary=p.locator('.result-country-picker summary');
  await summary.click();
  await p.locator('.result-country-options input:checked').first().evaluate(x=>x.click());
- await p.locator('.placement-footer').waitFor();
- await summary.click();await check('footer','1094196919');
- await p.locator('.placement-footer ins').evaluate(el=>el.dataset.adStatus='unfilled');
- assert(!await p.locator('.placement-footer').isVisible());
+ await p.waitForFunction(()=>document.querySelectorAll('.result-country-options input:checked').length===4);
+ await summary.click();
+ await checkResults();
  await summary.click();
  for(let n=5;n<=8;n++){
    await p.locator('.result-country-options input:not(:checked):enabled').first().evaluate(x=>x.click());
    await p.waitForFunction(n=>document.querySelectorAll('.result-country-options input:checked').length===n,n);
  }
  await summary.click();
- await check('inline','3261049462');await check('footer','1094196919');
- assert.equal(await p.locator('.display-placement').count(),2);
+ await checkResults();
+ await p.locator('.placement-footer ins').evaluate(el=>el.dataset.adStatus='unfilled');
+ assert(!await p.locator('.placement-footer').isVisible());
  assert.deepEqual(errors,[]);
  await p.goto(base+'/result/');assert.equal(await p.locator('.display-placement').count(),0);
  await p.close();

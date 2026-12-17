@@ -5,7 +5,6 @@ import { EditorialAds } from "./editorial-ads";
 
 const slots = {
   home: "1285768601",
-  inline: "3261049462",
   footer: "1094196919",
 } as const;
 

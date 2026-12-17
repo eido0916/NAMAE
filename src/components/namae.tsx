@@ -719,7 +719,6 @@ export function Results() {
         )}
       </details>
       <div className="match-grid">
-        {result.record && result.matches.length >= 5 && <DisplayAd placement="inline" ja={sourceCountry === "JP"} />}
         {result.matches.map(({ country, record, meta, equivalentRank }, i) => {
           const evidence = record.rank === undefined ? record.evidenceRank : undefined;
           const cardTheme = getCountryCardTheme(country.code);
@@ -830,7 +829,7 @@ export function Results() {
       <p className="status" role="status">
         {status || copy.saveHint}
       </p>
-      {result.record && result.matches.length >= 2 && (result.matches.length < 5 || result.matches.length >= 8) && (
+      {result.record && result.matches.length >= 2 && (
         <DisplayAd placement="footer" ja={sourceCountry === "JP"} />
       )}
     </main>
