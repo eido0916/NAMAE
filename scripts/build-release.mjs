@@ -1,3 +1,4 @@
+import { sourceRanks } from "./source-ranks.mjs";
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
@@ -93,6 +94,7 @@ for (const directory of ['flags', 'card-art'])
 cpSync(join(root, 'public/ads.txt'), join(project, 'public/ads.txt'));
 for (const file of ['src', 'package.json', 'tsconfig.json', 'next.config.ts', 'postcss.config.mjs', 'vercel.json'])
   cpSync(join(root, file), join(project, file), { recursive: true, filter: source => !/[\\/]src[\\/](?:data|reference-data)[\\/]/.test(source) });
+writeFileSync(join(project, 'src/lib/source-ranks.json'), JSON.stringify(sourceRanks(outputRoot,manifest)));
 mkdirSync(join(project, 'src/data'), { recursive: true });
 writeFileSync(join(project, 'src/data/countries.json'), JSON.stringify(countries));
 writeFileSync(join(project, 'src/data/native-name-index.json'), '{}');

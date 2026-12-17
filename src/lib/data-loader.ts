@@ -101,6 +101,8 @@ async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
   }
 }
 
+export async function releaseVersion() { return (await getManifest()).dataVersion; }
+
 function getManifest() {
   manifestPromise ??= fetchJson<Manifest>("/data/manifest.json", { cache: "no-store" })
     .then((manifest) => {

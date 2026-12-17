@@ -1,0 +1,1072 @@
+{
+  "JP": [
+    {
+      "total": 7065,
+      "items": [
+        {
+          "name": "陽翔",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "陽斗",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "晴翔",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "悠斗",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "遥斗",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        }
+      ]
+    },
+    {
+      "total": 2652,
+      "items": [
+        {
+          "name": "澪",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "美桜",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "美緒",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "未桜",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        },
+        {
+          "name": "実桜",
+          "combined": true,
+          "source": "船橋市 — 出生児の名前統計（2025年度）",
+          "url": "https://www.city.funabashi.lg.jp/shisei/kouhou/004/01/p147132_d/fil/osirase7.pdf"
+        }
+      ]
+    },
+    {
+      "total": 9749,
+      "items": [
+        {
+          "name": "佐藤",
+          "combined": true,
+          "source": "Japanese Personal Name Dataset — surname frequencies",
+          "url": "https://github.com/shuheilocale/japanese-personal-name-dataset"
+        },
+        {
+          "name": "鈴木",
+          "combined": true,
+          "source": "Japanese Personal Name Dataset — surname frequencies",
+          "url": "https://github.com/shuheilocale/japanese-personal-name-dataset"
+        },
+        {
+          "name": "高橋",
+          "combined": true,
+          "source": "Japanese Personal Name Dataset — surname frequencies",
+          "url": "https://github.com/shuheilocale/japanese-personal-name-dataset"
+        },
+        {
+          "name": "田中",
+          "combined": true,
+          "source": "Japanese Personal Name Dataset — surname frequencies",
+          "url": "https://github.com/shuheilocale/japanese-personal-name-dataset"
+        },
+        {
+          "name": "伊藤",
+          "combined": true,
+          "source": "Japanese Personal Name Dataset — surname frequencies",
+          "url": "https://github.com/shuheilocale/japanese-personal-name-dataset"
+        }
+      ]
+    }
+  ],
+  "US": [
+    {
+      "total": 51552,
+      "items": [
+        {
+          "name": "James",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "John",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Robert",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Michael",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "William",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        }
+      ]
+    },
+    {
+      "total": 75788,
+      "items": [
+        {
+          "name": "Mary",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Elizabeth",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Patricia",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Jennifer",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        },
+        {
+          "name": "Linda",
+          "combined": false,
+          "source": "U.S. Social Security Administration",
+          "url": "https://www.ssa.gov/oact/babynames/limits.html"
+        }
+      ]
+    },
+    {
+      "total": 186584,
+      "items": [
+        {
+          "name": "Smith",
+          "combined": false,
+          "source": "U.S. Census Bureau 2010 Census Surname Data",
+          "url": "https://www.census.gov/topics/population/genealogy/data/2010_surnames.html"
+        },
+        {
+          "name": "Johnson",
+          "combined": false,
+          "source": "U.S. Census Bureau 2010 Census Surname Data",
+          "url": "https://www.census.gov/topics/population/genealogy/data/2010_surnames.html"
+        },
+        {
+          "name": "Williams",
+          "combined": false,
+          "source": "U.S. Census Bureau 2010 Census Surname Data",
+          "url": "https://www.census.gov/topics/population/genealogy/data/2010_surnames.html"
+        },
+        {
+          "name": "Brown",
+          "combined": false,
+          "source": "U.S. Census Bureau 2010 Census Surname Data",
+          "url": "https://www.census.gov/topics/population/genealogy/data/2010_surnames.html"
+        },
+        {
+          "name": "Jones",
+          "combined": false,
+          "source": "U.S. Census Bureau 2010 Census Surname Data",
+          "url": "https://www.census.gov/topics/population/genealogy/data/2010_surnames.html"
+        }
+      ]
+    }
+  ],
+  "GB": [
+    {
+      "total": 21547,
+      "items": [
+        {
+          "name": "Jack",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Thomas",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Oliver",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Joshua",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Harry",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        }
+      ]
+    },
+    {
+      "total": 25372,
+      "items": [
+        {
+          "name": "Olivia",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Emily",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Chloe",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Jessica",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        },
+        {
+          "name": "Sophie",
+          "combined": false,
+          "source": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
+        }
+      ]
+    },
+    {
+      "total": 81545,
+      "items": [
+        {
+          "name": "SMITH",
+          "combined": false,
+          "source": "Office for National Statistics — baby surnames 1996–2025",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/adhocs/3674babysurnamesbirthsregisteredineachyearenglandandwales1996to2025"
+        },
+        {
+          "name": "JONES",
+          "combined": false,
+          "source": "Office for National Statistics — baby surnames 1996–2025",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/adhocs/3674babysurnamesbirthsregisteredineachyearenglandandwales1996to2025"
+        },
+        {
+          "name": "WILLIAMS",
+          "combined": false,
+          "source": "Office for National Statistics — baby surnames 1996–2025",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/adhocs/3674babysurnamesbirthsregisteredineachyearenglandandwales1996to2025"
+        },
+        {
+          "name": "KHAN",
+          "combined": false,
+          "source": "Office for National Statistics — baby surnames 1996–2025",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/adhocs/3674babysurnamesbirthsregisteredineachyearenglandandwales1996to2025"
+        },
+        {
+          "name": "TAYLOR",
+          "combined": false,
+          "source": "Office for National Statistics — baby surnames 1996–2025",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/adhocs/3674babysurnamesbirthsregisteredineachyearenglandandwales1996to2025"
+        }
+      ]
+    }
+  ],
+  "FR": [
+    {
+      "total": 26047,
+      "items": [
+        {
+          "name": "JEAN",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "PIERRE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "MICHEL",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "ANDRÉ",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "LOUIS",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        }
+      ]
+    },
+    {
+      "total": 28786,
+      "items": [
+        {
+          "name": "MARIE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "JEANNE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "FRANÇOISE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "MONIQUE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        },
+        {
+          "name": "CATHERINE",
+          "combined": false,
+          "source": "Insee — Fichier des prénoms",
+          "url": "https://www.insee.fr/fr/statistiques/8894961"
+        }
+      ]
+    },
+    {
+      "total": 246332,
+      "items": [
+        {
+          "name": "MARTIN",
+          "combined": false,
+          "source": "Insee — Fichier des noms",
+          "url": "https://www.insee.fr/fr/statistiques/3536630"
+        },
+        {
+          "name": "BERNARD",
+          "combined": false,
+          "source": "Insee — Fichier des noms",
+          "url": "https://www.insee.fr/fr/statistiques/3536630"
+        },
+        {
+          "name": "THOMAS",
+          "combined": false,
+          "source": "Insee — Fichier des noms",
+          "url": "https://www.insee.fr/fr/statistiques/3536630"
+        },
+        {
+          "name": "PETIT",
+          "combined": false,
+          "source": "Insee — Fichier des noms",
+          "url": "https://www.insee.fr/fr/statistiques/3536630"
+        },
+        {
+          "name": "ROBERT",
+          "combined": false,
+          "source": "Insee — Fichier des noms",
+          "url": "https://www.insee.fr/fr/statistiques/3536630"
+        }
+      ]
+    }
+  ],
+  "DE": [
+    {
+      "total": 9968,
+      "items": [
+        {
+          "name": "Paul",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Alexander",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Noah",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Elias",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Emil",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        }
+      ]
+    },
+    {
+      "total": 8028,
+      "items": [
+        {
+          "name": "Marie",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Sophie",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Charlotte",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Emilia",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        },
+        {
+          "name": "Emma",
+          "combined": true,
+          "source": "BerlinOnline / LABO — Berlin birth registrations",
+          "url": "https://github.com/berlin/haeufige-vornamen-berlin"
+        }
+      ]
+    },
+    {
+      "total": 76265,
+      "items": [
+        {
+          "name": "Müller",
+          "combined": false,
+          "source": "Onomaverse Global Surname Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Schmidt",
+          "combined": false,
+          "source": "Onomaverse Global Surname Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Schneider",
+          "combined": false,
+          "source": "Onomaverse Global Surname Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Wagner",
+          "combined": false,
+          "source": "Onomaverse Global Surname Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Fischer",
+          "combined": false,
+          "source": "Onomaverse Global Surname Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        }
+      ]
+    }
+  ],
+  "KR": [
+    {
+      "total": 4410,
+      "items": [
+        {
+          "name": "지훈",
+          "combined": true,
+          "source": "Wikidata — observed people with recorded names",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Data_access"
+        },
+        {
+          "name": "동현",
+          "combined": true,
+          "source": "Wikidata — observed people with recorded names",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Data_access"
+        },
+        {
+          "name": "준호",
+          "combined": true,
+          "source": "Wikidata — observed people with recorded names",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Data_access"
+        },
+        {
+          "name": "성민",
+          "combined": true,
+          "source": "Wikidata — observed people with recorded names",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Data_access"
+        },
+        {
+          "name": "성호",
+          "combined": true,
+          "source": "Wikidata — observed people with recorded names",
+          "url": "https://www.wikidata.org/wiki/Wikidata:Data_access"
+        }
+      ]
+    },
+    {
+      "total": 1796,
+      "items": [
+        {
+          "name": "이서",
+          "combined": true,
+          "source": "대한민국 대법원 — 2024년 지역별 출생신고 이름",
+          "url": "https://stfamily.scourt.go.kr/st/StFrrStatcsView.do?pgmId=090000000025"
+        },
+        {
+          "name": "서아",
+          "combined": true,
+          "source": "대한민국 대법원 — 2024년 지역별 출생신고 이름",
+          "url": "https://stfamily.scourt.go.kr/st/StFrrStatcsView.do?pgmId=090000000025"
+        },
+        {
+          "name": "시아",
+          "combined": true,
+          "source": "대한민국 대법원 — 2024년 지역별 출생신고 이름",
+          "url": "https://stfamily.scourt.go.kr/st/StFrrStatcsView.do?pgmId=090000000025"
+        },
+        {
+          "name": "하린",
+          "combined": true,
+          "source": "대한민국 대법원 — 2024년 지역별 출생신고 이름",
+          "url": "https://stfamily.scourt.go.kr/st/StFrrStatcsView.do?pgmId=090000000025"
+        },
+        {
+          "name": "지안",
+          "combined": true,
+          "source": "대한민국 대법원 — 2024년 지역별 출생신고 이름",
+          "url": "https://stfamily.scourt.go.kr/st/StFrrStatcsView.do?pgmId=090000000025"
+        }
+      ]
+    },
+    {
+      "total": 296,
+      "items": [
+        {
+          "name": "김",
+          "combined": true,
+          "source": "KOSIS — 2015 census surname totals",
+          "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN15SD"
+        },
+        {
+          "name": "이",
+          "combined": true,
+          "source": "KOSIS — 2015 census surname totals",
+          "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN15SD"
+        },
+        {
+          "name": "박",
+          "combined": true,
+          "source": "KOSIS — 2015 census surname totals",
+          "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN15SD"
+        },
+        {
+          "name": "정",
+          "combined": true,
+          "source": "KOSIS — 2015 census surname totals",
+          "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN15SD"
+        },
+        {
+          "name": "최",
+          "combined": true,
+          "source": "KOSIS — 2015 census surname totals",
+          "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1IN15SD"
+        }
+      ]
+    }
+  ],
+  "CN": [
+    {
+      "total": 26271,
+      "items": [
+        {
+          "name": "沐宸",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "浩宇",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "沐辰",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "茗泽",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "奕辰",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        }
+      ]
+    },
+    {
+      "total": 25525,
+      "items": [
+        {
+          "name": "若汐",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "一诺",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "艺涵",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "依诺",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        },
+        {
+          "name": "梓涵",
+          "combined": false,
+          "source": "公安部《全国姓名报告》2020・2021年 新生儿名字",
+          "url": "https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html"
+        }
+      ]
+    },
+    {
+      "total": 826,
+      "items": [
+        {
+          "name": "王",
+          "combined": false,
+          "source": "公安部户政管理研究中心《二〇二〇年全国姓名报告》表1：2020年百家姓",
+          "url": "https://www.xinhuanet.com/politics/2021-02/08/c_1127079509.htm"
+        },
+        {
+          "name": "李",
+          "combined": false,
+          "source": "公安部户政管理研究中心《二〇二〇年全国姓名报告》表1：2020年百家姓",
+          "url": "https://www.xinhuanet.com/politics/2021-02/08/c_1127079509.htm"
+        },
+        {
+          "name": "张",
+          "combined": false,
+          "source": "公安部户政管理研究中心《二〇二〇年全国姓名报告》表1：2020年百家姓",
+          "url": "https://www.xinhuanet.com/politics/2021-02/08/c_1127079509.htm"
+        },
+        {
+          "name": "刘",
+          "combined": false,
+          "source": "公安部户政管理研究中心《二〇二〇年全国姓名报告》表1：2020年百家姓",
+          "url": "https://www.xinhuanet.com/politics/2021-02/08/c_1127079509.htm"
+        },
+        {
+          "name": "陈",
+          "combined": false,
+          "source": "公安部户政管理研究中心《二〇二〇年全国姓名报告》表1：2020年百家姓",
+          "url": "https://www.xinhuanet.com/politics/2021-02/08/c_1127079509.htm"
+        }
+      ]
+    }
+  ],
+  "IT": [
+    {
+      "total": 63188,
+      "items": [
+        {
+          "name": "LEONARDO",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "EDOARDO",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "TOMMASO",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "FRANCESCO",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "ALESSANDRO",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        }
+      ]
+    },
+    {
+      "total": 58903,
+      "items": [
+        {
+          "name": "SOFIA",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "AURORA",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "GINEVRA",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "VITTORIA",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        },
+        {
+          "name": "GIULIA",
+          "combined": false,
+          "source": "Istat — Conta nomi",
+          "url": "https://www.istat.it/dati/calcolatori/contanomi/"
+        }
+      ]
+    },
+    {
+      "total": 44392,
+      "items": [
+        {
+          "name": "Rossi",
+          "combined": false,
+          "source": "Onomaverse Global Name Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Russo",
+          "combined": false,
+          "source": "Onomaverse Global Name Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Esposito",
+          "combined": false,
+          "source": "Onomaverse Global Name Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Romano",
+          "combined": false,
+          "source": "Onomaverse Global Name Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        },
+        {
+          "name": "Ferrari",
+          "combined": false,
+          "source": "Onomaverse Global Name Frequency",
+          "url": "https://onomaverse.com/datasets/surname-frequency"
+        }
+      ]
+    }
+  ],
+  "ES": [
+    {
+      "total": 32947,
+      "items": [
+        {
+          "name": "ANTONIO",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "MANUEL",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "JOSE",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "FRANCISCO",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "DAVID",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        }
+      ]
+    },
+    {
+      "total": 33401,
+      "items": [
+        {
+          "name": "MARIA CARMEN",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "MARIA",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "CARMEN",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "ANA MARIA",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "LAURA",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        }
+      ]
+    },
+    {
+      "total": 92558,
+      "items": [
+        {
+          "name": "GARCIA",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "RODRIGUEZ",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "GONZALEZ",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "FERNANDEZ",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        },
+        {
+          "name": "LOPEZ",
+          "combined": false,
+          "source": "Instituto Nacional de Estadística (INE)",
+          "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+        }
+      ]
+    }
+  ],
+  "BR": [
+    {
+      "total": 61959,
+      "items": [
+        {
+          "name": "jose",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "joao",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "antonio",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "francisco",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "pedro",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        }
+      ]
+    },
+    {
+      "total": 73828,
+      "items": [
+        {
+          "name": "maria",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "ana",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "francisca",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "julia",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "antonia",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        }
+      ]
+    },
+    {
+      "total": 203408,
+      "items": [
+        {
+          "name": "silva",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "santos",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "oliveira",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "souza",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        },
+        {
+          "name": "pereira",
+          "combined": false,
+          "source": "IBGE Censo 2022 / Gabriel Lobo compilation",
+          "url": "https://huggingface.co/datasets/olob0/ibge-nomes-no-brasil-2022"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import {gunzipSync} from "node:zlib";
+import {join} from "node:path";
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const output = "data-sources/rankings/jp-baby-calendar.json";
 const base = "https://baby-calendar.jp/nazuke/result";
@@ -60,7 +62,9 @@ async function fetchRanking(reading, sex) {
         },
       });
       if (!response.ok) throw Error(`${response.status} ${response.statusText}`);
-      return parseRows(await response.text(), reading, sex);
+      const html = await response.text();
+      if (!html.includes("<title>" + reading + "のランキング結果")) throw Error("Unexpected results page");
+      return parseRows(html, reading, sex);
     } catch (error) {
       if (attempt === 3) throw error;
       await sleep(400 * attempt);
@@ -92,6 +96,32 @@ const groups = [
     ],
   },
 ];
+
+// Supplement the original dictionary from a built release. Keep responses private.
+if (process.argv[2] === "--supplement") {
+  const root = process.argv[3];
+  const cache = ".tmp/extra.jsonl";
+  const seen = new Set(JSON.parse(readFileSync(output,"utf8")).records.map(r => r.sex+r.reading));
+  for (const {sex,names} of groups) for (const name of names) seen.add(sex+name);
+  if (existsSync(cache)) {
+    for (const line of readFileSync(cache,"utf8").split(/\r?\n/)) if (line) seen.add(JSON.parse(line).key);
+  }
+  const {appRankings} = JSON.parse(readFileSync(join(root,"data/manifest.json"),"utf8"));
+  const jp = appRankings.find(r=>r.country==="JP" && r.type==="given_name");
+  for (const {path} of jp.chunks) {
+    const {records} = JSON.parse(gunzipSync(readFileSync(join(root,path))));
+    for (const {name,gender} of records) {
+      if (!["male","female"].includes(gender) || !/^[ぁ-ゖー]+$/u.test(name)) continue;
+      const key = gender[0]+name;
+      if (seen.has(key)) continue;
+      const entries = await fetchRanking(name,gender[0]);
+      appendFileSync(cache,JSON.stringify({key,records:entries})+"\n");
+      seen.add(key);
+      await sleep(300);
+    }
+  }
+  process.exit(0);
+}
 
 const records = [];
 for (const group of groups) {

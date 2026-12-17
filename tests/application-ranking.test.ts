@@ -168,17 +168,17 @@ test('unlisted spellings have no app ranking or destination names', () => {
   assert.deepEqual(diagnose({ ...input, destinationCountries: ['KR'] }).matches, []);
 });
 
-test('Japanese app given names accept a reading without asking for a spelling', () => {
+test('Japanese app given names retain a reading outside national coverage without asking for a spelling', () => {
   const japanese: Dataset = {
     meta: { country: 'JP', type: 'given_name', source: 'Published', dataYear: 2025, isOfficial: true, isSample: false },
     records: [
-      { country: 'JP', type: 'given_name', name: 'じゅん', gender: 'male', rank: 1, totalEntries: 2 },
-      { country: 'JP', type: 'given_name', name: 'ジュン', gender: 'male', rank: 2, totalEntries: 2 },
+      { country: 'JP', type: 'given_name', name: 'じゅんのすけまる', gender: 'male', rank: 1, totalEntries: 2 },
+      { country: 'JP', type: 'given_name', name: 'ジュンノスケマル', gender: 'male', rank: 2, totalEntries: 2 },
     ],
   };
   configureEngine({ appDatasets: [japanese] });
-  const result = diagnose({ sourceCountry: 'JP', name: 'じゅん', type: 'given_name', gender: 'male', rankingScope: 'app', destinationCountries: ['US'] });
-  assert.equal(result.record?.name, 'じゅん');
+  const result = diagnose({ sourceCountry: 'JP', name: 'じゅんのすけまる', type: 'given_name', gender: 'male', rankingScope: 'app', destinationCountries: ['US'] });
+  assert.equal(result.record?.name, 'じゅんのすけまる');
   assert.equal(result.record?.rank, 1);
 });
 test('Japanese app given names use hiragana and never guess ambiguous kanji', () => {
@@ -328,4 +328,28 @@ test('the loader fetches the percentile chunk when it differs from the last dest
   } finally {
     globalThis.fetch = originalFetch;
   }
+});
+
+test('JP reading survey takes precedence over a public-person spelling and sets the destination position', () => {
+  const input: DiagnosisInput = { sourceCountry: 'JP', name: 'はると', type: 'given_name', gender: 'male', rankingScope: 'app', destinationCountries: ['US'] };
+  const meta = { type: 'given_name', source: 'NAMAE', dataYear: 2026, isOfficial: false, isSample: false, rankingScope: 'app' } as const;
+  configureEngine({appDatasets:[
+    {meta:{...meta,country:'JP'}, records:[{country:'JP',type:'given_name',gender:'male',name:'はると',rank:1413,totalEntries:7065}]},
+    {meta:{...meta,country:'US'}, records:[{country:'US',type:'given_name',gender:'male',name:'James',rank:1,totalEntries:2000},{country:'US',type:'given_name',gender:'male',name:'Haywood',rank:1413,totalEntries:2000}]}
+  ]});
+  const result = diagnose(input);
+  assert.equal(result.record?.rank, 1);
+  assert.equal(result.record?.rankingBasis, 'reading');
+  assert.deepEqual(result.record?.readingYears,[2023,2024,2025]);
+  assert.equal(result.record?.meijiMean,1);
+  const kentaro=diagnose({...input,name:'けんたろう'}).record;
+  assert.equal(kentaro?.rank,578);
+  assert.equal(kentaro?.meijiMean,undefined);
+  assert.deepEqual(kentaro?.readingYears,[2023,2024,2025]);
+  assert.equal(diagnose({...input,name:'ゆり',gender:'female'}).record?.rank,176);
+  assert.equal(diagnose({...input,name:'じゅん'}).record?.rank,338);
+  assert.equal(result.matches[0]?.record.name, 'James');
+  assert.equal(diagnose({...input,name:'そうた'}).record?.rank, 8);
+  assert.equal(diagnose({...input,name:'ひなた'}).record?.rank, 7);
+  assert.equal(diagnose({...input,name:'みお',gender:'female'}).record?.rank, 4);
 });

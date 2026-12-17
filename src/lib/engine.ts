@@ -1,3 +1,4 @@
+import { japaneseMatch, nationalReading } from "./jp-reading-ranks";
 import { canonicalizeNativeName, isNativeName, hasRankEvidence } from "./native-names";
 import countries from "@/data/countries.json";
 import { normalizeInputName } from "./reference-lookup.mjs";
@@ -222,8 +223,10 @@ export function getNameRecord(
   country = input.sourceCountry ?? "JP",
 ): NameRecord | undefined {
   if (input.rankingScope === 'app') {
-    const cohort = getCohort(input, country);
     const normalized = normalizeName(input.name);
+    const reading = country === 'JP' && nationalReading(input, normalized);
+    if (reading) return reading;
+    const cohort = getCohort(input, country);
     const exact = cohort.find(row => normalizeName(row.name) === normalized);
     if (exact) return exact;
     const keys = new Set([normalized, ...(country === 'JP' && input.reading ? [normalizeName(input.reading)] : [])]);
@@ -464,7 +467,7 @@ export function diagnose(input: DiagnosisInput): Diagnosis {
       continue;
     }
     try {
-      const exact = getCohort(clean, country.code).find(row => row.rank === record.rank);
+      const exact = (country.code === "JP" ? japaneseMatch(clean, record.rank) : undefined) ?? getCohort(clean, country.code).find(row => row.rank === record.rank);
       if (!exact && input.rankingScope !== "public_people" && input.rankingScope !== "app") {
         const alternative = rankAlternatives.get(`${country.code}/${input.type}`);
         const alternateMatch = alternative?.records.find((r) => r.rank === record.rank &&

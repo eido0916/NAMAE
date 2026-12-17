@@ -17,6 +17,7 @@ export default function SourcesPage() {
         <p lang="en">The sources below list attribution, covered datasets and licensing links. “利用条件を確認済み” means conditions reviewed; “再配布条件を確認中” means redistribution review is pending. Pending sources require review before public release.</p>
       </section>
       <div className="source-list">
+        <section className="glass source-item"><h2>日本の読み別平均順位 / Japan · Reading averages</h2><p>集計元　<a href="https://baby-calendar.jp/nazuke/">ベビーカレンダー「赤ちゃんの名づけ」</a>。2017〜2025年の年別記録からNAMAEが独自に算出した複数年の参考値です。各年の公表ランキングとは異なります。比較用に、<a href="https://www.meijiyasuda.co.jp/enjoy/ranking/">明治安田「名前ランキング」</a>の読み方ベスト50に2024〜2026年の3年とも掲載された読みの平均も算出しています。</p><p lang="en">NAMAE independently averages available annual reading positions in the Baby Calendar survey, using the most recent two or three observations per reading and gender. The separate Meiji Yasuda average requires a top-50 entry in each year from 2024 through 2026.</p></section>
         <section className="glass source-item">
           <h2>名前の詳細情報：Wikidata</h2>
           <p>人物・キャラクターと名前の関係、日本語の読み方の一例に利用しています。構造化データはCC0で提供され、各項目に出典リンクを表示します。未確認の関連付けは公開しません。</p>
@@ -53,7 +54,7 @@ export default function SourcesPage() {
         <h2>データの訂正 / Data corrections</h2>
         <p>誤りを見つけた場合は、結果に出た国・地域、名か姓か、候補の表記と出典をお知らせください。入力した名前や読み方は不要です。</p>
         <p lang="en">Include the destination, name type, spelling shown and source. Leave out your own name and reading.</p>
-        <p><a href="https://github.com/eido0916/NAMAE/issues/new">GitHubで報告 / Report on GitHub ↗</a></p>
+        <p><a href="mailto:eido217420@gmail.com">メールで報告 / Report by email</a> · <a href="https://github.com/eido0916/NAMAE/issues/new">GitHubで報告 / Report on GitHub ↗</a></p>
       </section>
     </main>
   );

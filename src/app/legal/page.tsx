@@ -10,8 +10,8 @@ export default function LegalPage() {
       <section lang="en">
         <h2>Terms in English</h2>
         <p>NAMAE is an entertainment service for exploring names across cultures. Do not use it for identity verification, official records, naming decisions or professional advice.</p>
-        <p>NAMAE uses app rankings that include estimates. Published positions are prioritized, and gaps are filled using public name records and dictionaries. Unlisted local-script inputs may receive a deterministic estimated position that is not a measured frequency. If no matching position is available, we show no data. The method and credits are explained on the data sources page. Equal ranks do not guarantee equal popularity or population shares. Accuracy, completeness and continued availability are not guaranteed.</p>
-        <p>We may correct, change or suspend the service due to source conditions, maintenance or failures. Updated: 18 October 2026.</p>
+        <p>NAMAE uses app rankings that include estimates. The app keeps eligible source positions and fills open positions using documented usage records. If no matching position is available, we show no data. The method and credits are explained on the data sources page. Equal ranks do not guarantee equal popularity or population shares. Accuracy, completeness and continued availability are not guaranteed.</p>
+        <p>We may correct, change or suspend the service due to source conditions, maintenance or failures. Updated: 15 December 2026.</p>
       </section>
       <section>
         <h2>サービスの性質</h2>
@@ -31,7 +31,7 @@ export default function LegalPage() {
           データの訂正、提供元の条件変更、保守または障害に応じて、サービスの内容を変更または停止する場合があります。
         </p>
       </section>
-      <p>制定日：2026年9月7日／最終改定：2026年10月18日</p>
+      <p>制定日：2026年9月7日／最終改定：2026年12月15日</p>
     </main>
   );
 }
